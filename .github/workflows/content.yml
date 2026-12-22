@@ -1,0 +1,47 @@
+name: Content robot
+# Fetches city facts and photos from free open sources and builds the city data files.
+# Runs when content/requests.txt or content/cities.json changes, every Monday, or by hand (Actions tab > Run workflow).
+on:
+  push:
+    branches: [main]
+    paths: ["content/requests.txt", "content/cities.json"]
+  schedule:
+    - cron: "30 21 * * 0"
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "City ids separated by spaces (empty = all draft and live auto cities)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: content-robot
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests mwparserfromhell pillow
+      - name: Fetch raw data
+        run: |
+          CITIES="${{ github.event.inputs.cities }}"
+          if [ -z "$CITIES" ] && [ "${{ github.event_name }}" = "push" ]; then CITIES="$(grep -v '^#' content/requests.txt | tr '\n' ' ')"; fi
+          python content/fetch.py $CITIES 2>&1 | tee content/fetch-log.txt
+      - name: Build city files
+        run: |
+          if [ -f content/build.py ]; then python content/build.py 2>&1 | tee content/build-log.txt; fi
+      - name: Save results
+        run: |
+          git config user.name "musafir-content-robot"
+          git config user.email "robot@users.noreply.github.com"
+          # Raw downloads go to the raw-data branch; built city files and maps go to main.
+          mkdir -p /tmp/raw && cp -r content/raw /tmp/raw/ && cp content/*-log.txt /tmp/raw/ 2>/dev/null || true
+          git add public/data public/photos content/*-log.txt 2>/dev/null || true
+          git commit -m "Content robot: update city data" || echo "nothing to commit"
+          git pull --rebase origin main && git push origin HEAD:main
+          git checkout --orphan raw-data && git rm -rq --cached . && git clean -fdq -e /tmp
+          cp -r /tmp/raw/* . && git add -A && git commit -qm "raw $(date -u +%F)" && git push -f origin raw-data

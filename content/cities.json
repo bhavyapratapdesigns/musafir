@@ -1,0 +1,24 @@
+{
+ "_help": "One entry per city. status: live (in the app), draft (only with ?preview), soon (grey pin on the India map). auto:false = hand-written city; the robot only fills gaps.",
+ "cities": [
+  {"id":"jaipur","name":"Jaipur","state":"Rajasthan","status":"live","auto":false,"lat":26.9124,"lng":75.7873,"wv":["Jaipur"],"wp":"Jaipur","cuisine":["Rajasthani cuisine"],"lang":"hi"},
+  {"id":"ahmedabad","name":"Ahmedabad","state":"Gujarat","status":"live","auto":false,"lat":23.0225,"lng":72.5714,"wv":["Ahmedabad"],"wp":"Ahmedabad","cuisine":["Gujarati cuisine"],"lang":"gu"},
+  {"id":"mumbai","name":"Mumbai","state":"Maharashtra","status":"live","auto":false,"lat":18.9388,"lng":72.8354,"wv":["Mumbai"],"wp":"Mumbai","cuisine":["Maharashtrian cuisine"],"lang":"mr"},
+  {"id":"delhi","name":"Delhi","state":"Delhi","status":"live","auto":false,"lat":28.6139,"lng":77.209,"wv":["Delhi"],"wp":"Delhi","cuisine":["Cuisine of Delhi"],"lang":"hi"},
+  {"id":"bengaluru","name":"Bengaluru","state":"Karnataka","status":"live","auto":false,"lat":12.9716,"lng":77.5946,"wv":["Bangalore"],"wp":"Bengaluru","cuisine":["Cuisine of Karnataka"],"lang":"kn"},
+  {"id":"chennai","name":"Chennai","state":"Tamil Nadu","status":"live","auto":false,"lat":13.0827,"lng":80.2707,"wv":["Chennai"],"wp":"Chennai","cuisine":["Tamil cuisine"],"lang":"ta"},
+  {"id":"surat","name":"Surat","state":"Gujarat","status":"live","auto":false,"lat":21.1702,"lng":72.8311,"wv":["Surat"],"wp":"Surat","cuisine":["Gujarati cuisine"],"lang":"gu"},
+  {"id":"vadodara","name":"Vadodara","state":"Gujarat","status":"live","auto":false,"lat":22.3072,"lng":73.1812,"wv":["Vadodara"],"wp":"Vadodara","cuisine":["Gujarati cuisine"],"lang":"gu"},
+
+  {"id":"kolkata","name":"Kolkata","state":"West Bengal","status":"draft","lat":22.5726,"lng":88.3639,"radius":15,"wv":["Kolkata"],"wp":"Kolkata","cuisine":["Bengali cuisine","Cuisine of Kolkata"],"lang":"bn"},
+  {"id":"hyderabad","name":"Hyderabad","state":"Telangana","status":"draft","lat":17.385,"lng":78.4867,"radius":18,"wv":["Hyderabad"],"wp":"Hyderabad","cuisine":["Hyderabadi cuisine"],"lang":"te"},
+  {"id":"pune","name":"Pune","state":"Maharashtra","status":"draft","lat":18.5204,"lng":73.8567,"radius":20,"wv":["Pune"],"wp":"Pune","cuisine":["Maharashtrian cuisine"],"lang":"mr"},
+  {"id":"varanasi","name":"Varanasi","state":"Uttar Pradesh","status":"draft","lat":25.3176,"lng":82.9739,"radius":14,"wv":["Varanasi","Sarnath"],"wp":"Varanasi","cuisine":["Cuisine of Uttar Pradesh","Bhojpuri cuisine"],"lang":"hi"},
+  {"id":"amritsar","name":"Amritsar","state":"Punjab","status":"draft","lat":31.634,"lng":74.8723,"radius":32,"wv":["Amritsar"],"wp":"Amritsar","cuisine":["Punjabi cuisine"],"lang":"pa"},
+  {"id":"udaipur","name":"Udaipur","state":"Rajasthan","status":"draft","lat":24.5854,"lng":73.7125,"radius":14,"wv":["Udaipur"],"wp":"Udaipur","cuisine":["Rajasthani cuisine"],"lang":"hi"},
+  {"id":"jodhpur","name":"Jodhpur","state":"Rajasthan","status":"draft","lat":26.2389,"lng":73.0243,"radius":15,"wv":["Jodhpur"],"wp":"Jodhpur","cuisine":["Rajasthani cuisine"],"lang":"hi"},
+  {"id":"jaisalmer","name":"Jaisalmer","state":"Rajasthan","status":"draft","lat":26.9157,"lng":70.9083,"radius":45,"wv":["Jaisalmer"],"wp":"Jaisalmer","cuisine":["Rajasthani cuisine"],"lang":"hi"},
+  {"id":"indore","name":"Indore","state":"Madhya Pradesh","status":"draft","lat":22.7196,"lng":75.8577,"radius":22,"wv":["Indore"],"wp":"Indore","cuisine":["Cuisine of Madhya Pradesh"],"lang":"hi"},
+  {"id":"panjim","name":"Goa","state":"Goa","status":"draft","lat":15.4909,"lng":73.8278,"radius":22,"wv":["Panaji","Old Goa"],"wp":"Panaji","cuisine":["Goan cuisine"],"lang":"kok"}
+ ]
+}
