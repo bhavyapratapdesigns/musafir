@@ -245,6 +245,16 @@ def build_city(cfg, raw):
         if len(picked) >= 30:
             break
 
+    # thin cities: rather than an empty guide, keep well-described sights even without a photo (the app shows its art tile)
+    if len(picked) < 15:
+        for c in cands:
+            if len(picked) >= 15:
+                break
+            if c in picked or any(_dist(c, o) < 0.06 for o in picked):
+                continue
+            if (summaries.get(c['title']) or {}).get('extract') or len((c.get('wv') or {}).get('content', '')) > 60:
+                picked.append(c)
+
     places = []
     unesco = {}
     uq = {u['qid']: u for u in raw.get('unesco', [])}
