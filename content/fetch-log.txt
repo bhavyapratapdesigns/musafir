@@ -1,0 +1,13 @@
+=== kolkata
+listings 1817
+wikidata places 600
+dish candidates 48
+photos 980
+saved kolkata
+=== udaipur
+listings 114
+wikidata places 55
+dish candidates 14
+photos 79
+overpass failed Expecting value: line 1 column 1 (char 0)
+saved udaipur
