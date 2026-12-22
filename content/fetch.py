@@ -18,18 +18,30 @@ S = requests.Session()
 S.headers.update(UA)
 
 
-def get(url, params=None, tries=4, timeout=60, **kw):
+def get(url, params=None, tries=6, timeout=60, **kw):
+    """GET with patient retries: waits on rate limits (429) and server errors, raises if it never succeeds."""
+    last = None
     for i in range(tries):
         try:
             r = S.get(url, params=params, timeout=timeout, **kw)
             if r.status_code == 429 or r.status_code >= 500:
-                time.sleep(3 * (i + 1)); continue
+                wait = int(r.headers.get('Retry-After', '0') or 0) or 5 * 2 ** i
+                last = f'HTTP {r.status_code}'
+                time.sleep(min(wait, 120)); continue
             r.raise_for_status()
             return r
         except requests.RequestException as e:
-            if i == tries - 1:
-                raise
-            time.sleep(3 * (i + 1))
+            last = e
+            time.sleep(4 * (i + 1))
+    raise RuntimeError(f'gave up on {url}: {last}')
+
+
+def safe(label, fn, default):
+    try:
+        return fn()
+    except Exception as e:
+        log(f'step failed: {label}: {e}')
+        return default
 
 
 def chunks(seq, n):
@@ -268,11 +280,25 @@ def commons_info(files):
             md = ii.get('extmetadata', {})
             artist = clean(re.sub(r'<[^>]+>', '', md.get('Artist', {}).get('value', '')))
             lic = md.get('LicenseShortName', {}).get('value', '')
-            out[p['title'][5:]] = {'url': ii.get('thumburl') or ii.get('url', ''), 'page': ii.get('descriptionurl', ''),
+            out[p['title'][5:]] = {'url': (ii.get('thumburl') or ii.get('url', '')).split('?')[0], 'page': ii.get('descriptionurl', ''),
                                    'credit': ', '.join(x for x in [artist[:80], lic, 'Wikimedia Commons'] if x),
                                    'w': ii.get('width', 0), 'h': ii.get('height', 0)}
         time.sleep(0.3)
     return out
+
+
+def commons_near(lat, lng, name, radius=300):
+    """A Commons photo taken within `radius` metres whose file name shares a word with the place name."""
+    r = get('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'list': 'geosearch', 'gsnamespace': 6, 'gscoord': f'{lat}|{lng}',
+                                                       'gsradius': radius, 'gslimit': 25, 'format': 'json'}, tries=3)
+    words = [w for w in re.findall(r'[a-z]{4,}', name.lower()) if w not in ('temple', 'mandir', 'road', 'market', 'park', 'garden', 'museum', 'palace', 'city', 'lake', 'india')]
+    for g in r.json().get('query', {}).get('geosearch', []):
+        t = g['title'][5:]
+        if not re.search(r'\.(jpe?g|png)$', t, re.I):
+            continue
+        if words and any(w in t.lower() for w in words):
+            return t
+    return ''
 
 
 def file_from_url(u):
@@ -411,14 +437,14 @@ def fetch_city(cfg):
     log('listings', len(listings))
 
     # Wikidata around the city
-    places = around_places(lat, lng, radius)
+    places = safe('wikidata places', lambda: around_places(lat, lng, radius), [])
     raw['around'] = places
     log('wikidata places', len(places))
-    raw['unesco'] = unesco_near(lat, lng, radius + 40)
-    raw['airport'] = airport_near(lat, lng)
+    raw['unesco'] = safe('unesco', lambda: unesco_near(lat, lng, radius + 40), [])
+    raw['airport'] = safe('airport', lambda: airport_near(lat, lng), [])
 
     # Entities for listings that name a Wikidata item
-    ents = wd_entities([l['wikidata'] for l in listings if l.get('wikidata')])
+    ents = safe('entities', lambda: wd_entities([l['wikidata'] for l in listings if l.get('wikidata')]), {})
     raw['entities'] = {q: {'label': e.get('labels', {}).get('en', {}).get('value', ''), 'desc': e.get('descriptions', {}).get('en', {}).get('value', ''),
                            'enwiki': e.get('sitelinks', {}).get('enwiki', {}).get('title', ''),
                            'image': (claim(e, 'P18') or [''])[0], 'coord': (claim(e, 'P625') or [None])[0],
@@ -433,7 +459,7 @@ def fetch_city(cfg):
             log('cuisine links failed', art, e)
     links = [l for l in dict.fromkeys(links) if not l.startswith(('List of', 'Cuisine', 'Category'))]
     links = [l for l in links if len(l) < 40 and not re.search(r'\b(cuisine|culture|history|people|language|state|district|festival|religion|caste|river|dynasty|empire)\b', l, re.I)][:450]
-    dishes = dish_filter(links)
+    dishes = safe('dish filter', lambda: dish_filter(links), {})
     raw['dishes'] = dishes
     raw['dish_links'] = links
     log('dish candidates', len(links), 'wikidata dishes', len(dishes))
@@ -443,6 +469,10 @@ def fetch_city(cfg):
     titles += [e['enwiki'] for e in raw['entities'].values() if e['enwiki']]
     titles += links
     titles += [l['wikipedia'] for l in listings if l.get('wikipedia')]
+    # listings with no Wikidata link: try their names as Wikipedia titles too
+    for l in listings:
+        if l['kind'] in ('see', 'do') and not l.get('wikidata') and not l.get('wikipedia'):
+            titles += [l['name'], f"{l['name']}, {cfg['name']}"]
     # hand-written cities: also look up their own places and dishes so missing photos can be filled
     own = os.path.join(ROOT, '..', 'public', 'data', 'cities', f'{cid}.json')
     if os.path.exists(own) and not cfg.get('auto', True):
@@ -456,9 +486,9 @@ def fetch_city(cfg):
     raw['pageviews'] = wp_pageviews(titles)
 
     # City article: history and facts
-    text, cq = wp_plaintext(cfg.get('wp', cfg['name']))
+    text, cq = safe('city article', lambda: wp_plaintext(cfg.get('wp', cfg['name'])), ('', ''))
     raw['city_article'] = text[:40000]
-    cent = wd_entities([cq]).get(cq, {}) if cq else {}
+    cent = safe('city entity', lambda: wd_entities([cq]).get(cq, {}), {}) if cq else {}
     raw['city_wd'] = {'qid': cq, 'population': [v.get('amount') for v in claim(cent, 'P1082') if isinstance(v, dict)],
                       'inception': [v.get('time') for v in claim(cent, 'P571') if isinstance(v, dict)][:1],
                       'area': [v.get('amount') for v in claim(cent, 'P2046') if isinstance(v, dict)][:1],
@@ -470,11 +500,25 @@ def fetch_city(cfg):
     files += [file_from_url(d['image']) for d in dishes.values()]
     files += [file_from_url(s['image']) for s in raw['summaries'].values() if s.get('image')]
     files += [l['image'] for l in listings if l.get('image')]
-    raw['commons'] = commons_info([f for f in files if f])
+    raw['osm_hours'] = safe('osm hours', lambda: osm_hours(lat, lng, radius), {})
+    log('located on OSM', safe('osm locate', lambda: osm_locate(listings, lat, lng, radius), 0))
+    # photos taken at the spot, for sights that have coordinates but no photo yet
+    geo = {}
+    cand = [(l['name'], _num(l['lat']), _num(l['lng'])) for l in listings if l['kind'] in ('see', 'do') and not l.get('image')]
+    cand += [(p['name'], p['lat'], p['lng']) for p in places if not p.get('image') and p['sitelinks'] >= 3]
+    for name, la, ln in cand[:120]:
+        if la is None or ln is None:
+            continue
+        f = safe('commons near', lambda: commons_near(la, ln, name), '')
+        if f:
+            geo[re.sub(r'[^a-z0-9]', '', name.lower())] = f
+        time.sleep(0.2)
+    raw['geo_images'] = geo
+    files += list(geo.values())
+    log('photos found at the spot', len(geo))
+    raw['commons'] = safe('commons', lambda: commons_info([f for f in files if f]), {})
     log('photos', len(raw['commons']))
 
-    raw['osm_hours'] = osm_hours(lat, lng, radius)
-    log('located on OSM', osm_locate(listings, lat, lng, radius))
     try:
         raw['climate'] = climate(lat, lng)
     except Exception as e:
@@ -488,6 +532,13 @@ def fetch_city(cfg):
     os.makedirs(os.path.join(ROOT, 'raw'), exist_ok=True)
     json.dump(raw, open(os.path.join(ROOT, 'raw', f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     log('saved', cid)
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
 
 
 if __name__ == '__main__':

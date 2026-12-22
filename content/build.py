@@ -114,7 +114,7 @@ NOTSIGHT = re.compile(r'legislat|residential|locality|neighbourhood|suburb|resea
 CATS = [
     ('spiritual', r'temple|mandir|gurdwara|mosque|masjid|church|cathedral|basilica|dargah|shrine|ghat|monastery|stupa|jain|place of worship|religious|chapel|convent'),
     ('art', r'museum|gallery|art|theatre|cultural|library|planetarium|science centre'),
-    ('experiences', r'stadium|cricket ground|amusement|water park|promenade|film city|race course|racecourse'),
+    ('experiences', r'stadium|cricket ground|cricket field|arena|amusement|water park|promenade|film city|race course|racecourse'),
     ('heritage', r'fort|palace|tomb|mausoleum|monument|haveli|stepwell|gate|tower|memorial|heritage|ruin|archaeolog|observatory|minaret|cenotaph|bridge|castle|historic|colonial|baoli|chhatri'),
     ('nature', r'lake|garden|park|zoo|beach|hill|waterfall|sanctuary|reserve|island|dune|desert|nature|botanical|forest|reservoir|valley|viewpoint|aquarium'),
     ('markets', r'market|bazaar|mall|shopping|street market'),
@@ -231,6 +231,14 @@ def build_city(cfg, raw):
     for c in cands:
         if any(_dist(c, o) < 0.06 or re.sub(r'[^a-z]', '', c['name'].lower())[:10] == re.sub(r'[^a-z]', '', o['name'].lower())[:10] for o in picked):
             continue
+        if not c['image']:
+            nk = re.sub(r'[^a-z0-9]', '', c['name'].lower())
+            sm = summaries.get(c['title']) or summaries.get(f"{c['name']}, {cfg['name']}") or summaries.get(c['name']) or {}
+            if not c['title'] and not re.search(re.escape(cfg['name']) + '|' + re.escape(cfg['state']), sm.get('extract', '')):
+                sm = {}   # a same-named article about somewhere else
+            c['image'] = sm.get('image') or raw.get('geo_images', {}).get(nk, '')
+            if not c.get('title') and sm.get('extract') and re.search(re.escape(cfg['name']), sm['extract']):
+                c['title'] = sm.get('title') or c['name']
         if not photo_for(raw, c['image'] or (summaries.get(c['title']) or {}).get('image', '')):
             continue
         picked.append(c)
