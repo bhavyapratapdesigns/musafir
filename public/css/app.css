@@ -1277,3 +1277,5 @@ img{-webkit-user-drag:none}
 .phrase .local.pa{font-family:"Noto Sans Gurmukhi","Nirmala UI",Raavi,sans-serif}
 .phrase .local.kok,.phrase .local.hi-raj{font-family:var(--deva)}
 .phrase .local.ml{font-family:"Noto Sans Malayalam","Nirmala UI",Kartika,sans-serif}
+.phrase .local.ne{font-family:var(--deva)}
+.phrase .local.or{font-family:"Noto Sans Oriya","Nirmala UI",Kalinga,sans-serif}

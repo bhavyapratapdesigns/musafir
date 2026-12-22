@@ -365,6 +365,279 @@
     "Goan",
     "Konkan"
    ]
+  },
+  {
+   "id": "agra",
+   "name": "Agra",
+   "state": "Uttar Pradesh",
+   "status": "draft",
+   "lat": 27.1767,
+   "lng": 78.0081,
+   "radius": 40,
+   "wv": [
+    "Agra"
+   ],
+   "wp": "Agra",
+   "cuisine": [
+    "Mughlai cuisine",
+    "Cuisine of Uttar Pradesh"
+   ],
+   "lang": "hi",
+   "regionWords": [
+    "Agra",
+    "Mughal",
+    "Uttar Pradesh"
+   ]
+  },
+  {
+   "id": "lucknow",
+   "name": "Lucknow",
+   "state": "Uttar Pradesh",
+   "status": "draft",
+   "lat": 26.8467,
+   "lng": 80.9462,
+   "radius": 15,
+   "wv": [
+    "Lucknow"
+   ],
+   "wp": "Lucknow",
+   "cuisine": [
+    "Awadhi cuisine"
+   ],
+   "lang": "hi",
+   "regionWords": [
+    "Lucknow",
+    "Awadh",
+    "Awadhi",
+    "Nawab"
+   ]
+  },
+  {
+   "id": "rishikesh",
+   "name": "Rishikesh",
+   "state": "Uttarakhand",
+   "status": "draft",
+   "lat": 30.0869,
+   "lng": 78.2676,
+   "radius": 22,
+   "wv": [
+    "Rishikesh",
+    "Haridwar"
+   ],
+   "wp": "Rishikesh",
+   "cuisine": [
+    "Garhwali cuisine",
+    "Kumaoni cuisine"
+   ],
+   "lang": "hi",
+   "regionWords": [
+    "Uttarakhand",
+    "Garhwal",
+    "Rishikesh",
+    "Haridwar"
+   ]
+  },
+  {
+   "id": "mysuru",
+   "name": "Mysuru",
+   "state": "Karnataka",
+   "status": "draft",
+   "lat": 12.2958,
+   "lng": 76.6394,
+   "radius": 18,
+   "wv": [
+    "Mysore"
+   ],
+   "wp": "Mysore",
+   "cuisine": [
+    "Cuisine of Karnataka"
+   ],
+   "lang": "kn",
+   "regionWords": [
+    "Mysore",
+    "Mysuru",
+    "Karnataka"
+   ]
+  },
+  {
+   "id": "kochi",
+   "name": "Kochi",
+   "state": "Kerala",
+   "status": "draft",
+   "lat": 9.9312,
+   "lng": 76.2673,
+   "radius": 15,
+   "wv": [
+    "Kochi"
+   ],
+   "wp": "Kochi",
+   "cuisine": [
+    "Cuisine of Kerala"
+   ],
+   "lang": "ml",
+   "regionWords": [
+    "Kerala",
+    "Kochi",
+    "Cochin",
+    "Malabar"
+   ]
+  },
+  {
+   "id": "shimla",
+   "name": "Shimla",
+   "state": "Himachal Pradesh",
+   "status": "draft",
+   "lat": 31.1048,
+   "lng": 77.1734,
+   "radius": 15,
+   "wv": [
+    "Shimla"
+   ],
+   "wp": "Shimla",
+   "cuisine": [
+    "Himachali cuisine"
+   ],
+   "lang": "hi",
+   "regionWords": [
+    "Himachal",
+    "Shimla",
+    "Pahari"
+   ]
+  },
+  {
+   "id": "darjeeling",
+   "name": "Darjeeling",
+   "state": "West Bengal",
+   "status": "draft",
+   "lat": 27.041,
+   "lng": 88.2663,
+   "radius": 15,
+   "wv": [
+    "Darjeeling"
+   ],
+   "wp": "Darjeeling",
+   "cuisine": [
+    "Nepali cuisine",
+    "Tibetan cuisine"
+   ],
+   "lang": "ne",
+   "regionWords": [
+    "Darjeeling",
+    "Nepali",
+    "Tibetan",
+    "Himalaya"
+   ]
+  },
+  {
+   "id": "madurai",
+   "name": "Madurai",
+   "state": "Tamil Nadu",
+   "status": "draft",
+   "lat": 9.9252,
+   "lng": 78.1198,
+   "radius": 12,
+   "wv": [
+    "Madurai"
+   ],
+   "wp": "Madurai",
+   "cuisine": [
+    "Tamil cuisine"
+   ],
+   "lang": "ta",
+   "regionWords": [
+    "Madurai",
+    "Tamil",
+    "Chettinad"
+   ]
+  },
+  {
+   "id": "puducherry",
+   "name": "Puducherry",
+   "state": "Puducherry",
+   "status": "draft",
+   "lat": 11.9416,
+   "lng": 79.8083,
+   "radius": 12,
+   "wv": [
+    "Pondicherry"
+   ],
+   "wp": "Pondicherry",
+   "cuisine": [
+    "Pondicherry cuisine",
+    "Tamil cuisine"
+   ],
+   "lang": "ta",
+   "regionWords": [
+    "Pondicherry",
+    "Puducherry",
+    "French"
+   ]
+  },
+  {
+   "id": "bhubaneswar",
+   "name": "Bhubaneswar",
+   "state": "Odisha",
+   "status": "draft",
+   "lat": 20.2961,
+   "lng": 85.8245,
+   "radius": 20,
+   "wv": [
+    "Bhubaneswar"
+   ],
+   "wp": "Bhubaneswar",
+   "cuisine": [
+    "Odia cuisine"
+   ],
+   "lang": "or",
+   "regionWords": [
+    "Odisha",
+    "Odia",
+    "Kalinga"
+   ]
+  },
+  {
+   "id": "chandigarh",
+   "name": "Chandigarh",
+   "state": "Chandigarh",
+   "status": "draft",
+   "lat": 30.7333,
+   "lng": 76.7794,
+   "radius": 15,
+   "wv": [
+    "Chandigarh"
+   ],
+   "wp": "Chandigarh",
+   "cuisine": [
+    "Punjabi cuisine"
+   ],
+   "lang": "pa",
+   "regionWords": [
+    "Chandigarh",
+    "Punjab",
+    "Punjabi"
+   ]
+  },
+  {
+   "id": "bhopal",
+   "name": "Bhopal",
+   "state": "Madhya Pradesh",
+   "status": "draft",
+   "lat": 23.2599,
+   "lng": 77.4126,
+   "radius": 20,
+   "wv": [
+    "Bhopal"
+   ],
+   "wp": "Bhopal",
+   "cuisine": [
+    "Cuisine of Madhya Pradesh"
+   ],
+   "lang": "hi",
+   "regionWords": [
+    "Bhopal",
+    "Madhya Pradesh",
+    "Bhopali"
+   ]
   }
  ]
 }

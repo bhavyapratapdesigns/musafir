@@ -1,69 +1,651 @@
 {
  "_help": "Phrases shown in each city's guide, by language code. A city picks its book with \"lang\" in cities.json. \"name\" is shown as the city's language line.",
- "hi": {"name": "Hindi", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "नमस्ते", "tr": "Namaste"},
-  {"g": "Greetings", "en": "Thank you", "local": "धन्यवाद / शुक्रिया", "tr": "Dhanyavaad / Shukriya"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "क्या यह शाकाहारी है?", "tr": "Kya yeh shakahari hai?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "कम तीखा बनाना", "tr": "Kam teekha banana"},
-  {"g": "Food", "en": "No onion or garlic, please", "local": "प्याज़-लहसुन मत डालना", "tr": "Pyaaz-lahsun mat daalna"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ कहाँ है?", "tr": "___ kahan hai?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "मीटर से चलिए", "tr": "Meter se chaliye"},
-  {"g": "Shopping", "en": "How much is this?", "local": "यह कितने का है?", "tr": "Yeh kitne ka hai?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "थोड़ा कम कीजिए", "tr": "Thoda kam kijiye"}]},
- "hi-raj": {"name": "Hindi, with Rajasthani greetings", "phrases": [
-  {"g": "Greetings", "en": "Hello (respectful Rajasthani greeting)", "local": "खम्मा घणी", "tr": "Khamma ghani"},
-  {"g": "Greetings", "en": "Thank you", "local": "धन्यवाद / शुक्रिया", "tr": "Dhanyavaad / Shukriya"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "क्या यह शाकाहारी है?", "tr": "Kya yeh shakahari hai?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "कम तीखा बनाना", "tr": "Kam teekha banana"},
-  {"g": "Food", "en": "No onion or garlic, please", "local": "प्याज़-लहसुन मत डालना", "tr": "Pyaaz-lahsun mat daalna"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ कहाँ है?", "tr": "___ kahan hai?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "मीटर से चलिए", "tr": "Meter se chaliye"},
-  {"g": "Shopping", "en": "How much is this?", "local": "यह कितने का है?", "tr": "Yeh kitne ka hai?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "थोड़ा कम कीजिए", "tr": "Thoda kam kijiye"}]},
- "mr": {"name": "Marathi, with Hindi spoken everywhere", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "नमस्कार", "tr": "Namaskar"},
-  {"g": "Greetings", "en": "Thank you", "local": "धन्यवाद", "tr": "Dhanyavaad"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "हे शाकाहारी आहे का?", "tr": "He shakahari aahe ka?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "कमी तिखट करा", "tr": "Kami tikhat kara"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ कुठे आहे?", "tr": "___ kuthe aahe?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "मीटरने चला", "tr": "Meterne chala"},
-  {"g": "Shopping", "en": "How much is this?", "local": "हे किती रुपयांना आहे?", "tr": "He kiti rupayanna aahe?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "थोडं कमी करा", "tr": "Thoda kami kara"}]},
- "bn": {"name": "Bengali, with Hindi and English widely understood", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "নমস্কার", "tr": "Nomoshkar"},
-  {"g": "Greetings", "en": "Thank you", "local": "ধন্যবাদ", "tr": "Dhonnobad"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "এটা কি নিরামিষ?", "tr": "Eta ki niramish?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "একটু কম ঝাল দেবেন", "tr": "Ektu kom jhal deben"},
-  {"g": "Food", "en": "No onion or garlic, please", "local": "পেঁয়াজ-রসুন দেবেন না", "tr": "Peyaj-roshun deben na"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ কোথায়?", "tr": "___ kothay?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "মিটারে চলুন", "tr": "Meetare cholun"},
-  {"g": "Shopping", "en": "How much is this?", "local": "এটার দাম কত?", "tr": "Etar dam koto?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "একটু কম করুন", "tr": "Ektu kom korun"}]},
- "te": {"name": "Telugu and Dakhni Urdu, with Hindi widely spoken", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "నమస్కారం", "tr": "Namaskaram"},
-  {"g": "Greetings", "en": "Thank you", "local": "ధన్యవాదాలు", "tr": "Dhanyavaadaalu"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "ఇది శాకాహారమా?", "tr": "Idi shaakaahaaramaa?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "కారం తక్కువగా వేయండి", "tr": "Kaaram takkuvagaa veyandi"},
-  {"g": "Food", "en": "No onion or garlic, please", "local": "ఉల్లిపాయ, వెల్లుల్లి వేయకండి", "tr": "Ullipaaya, vellulli veyakandi"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ ఎక్కడ ఉంది?", "tr": "___ ekkada undi?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "మీటర్ ప్రకారం వెళ్ళండి", "tr": "Meter prakaaram vellandi"},
-  {"g": "Shopping", "en": "How much is this?", "local": "దీని ధర ఎంత?", "tr": "Deeni dhara entha?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "కొంచెం తగ్గించండి", "tr": "Konchem thagginchandi"}]},
- "pa": {"name": "Punjabi, with Hindi widely spoken", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "tr": "Sat Sri Akal"},
-  {"g": "Greetings", "en": "Thank you", "local": "ਧੰਨਵਾਦ", "tr": "Dhanvaad"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "ਕੀ ਇਹ ਸ਼ਾਕਾਹਾਰੀ ਹੈ?", "tr": "Ki eh shakahari hai?"},
-  {"g": "Food", "en": "Please make it less spicy", "local": "ਘੱਟ ਮਿਰਚ ਪਾਇਓ", "tr": "Ghatt mirch paayo"},
-  {"g": "Food", "en": "No onion or garlic, please", "local": "ਪਿਆਜ਼-ਲਸਣ ਨਾ ਪਾਇਓ", "tr": "Piaaz-lasan na paayo"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ ਕਿੱਥੇ ਹੈ?", "tr": "___ kitthe hai?"},
-  {"g": "Getting around", "en": "Please go by the meter", "local": "ਮੀਟਰ ਨਾਲ ਚੱਲੋ", "tr": "Meter naal chalo"},
-  {"g": "Shopping", "en": "How much is this?", "local": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?", "tr": "Eh kinne da hai?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "ਥੋੜ੍ਹਾ ਘੱਟ ਕਰੋ", "tr": "Thoda ghatt karo"}]},
- "kok": {"name": "Konkani, with English and Hindi widely spoken", "phrases": [
-  {"g": "Greetings", "en": "Hello", "local": "नमस्कार", "tr": "Namaskar"},
-  {"g": "Greetings", "en": "Thank you", "local": "देव बरें करूं", "tr": "Dev borem korum"},
-  {"g": "Food", "en": "Is this vegetarian?", "local": "हें शाकाहारी आसा?", "tr": "Hem shakahari asa?"},
-  {"g": "Getting around", "en": "Where is ___?", "local": "___ खंय आसा?", "tr": "___ khoim asa?"},
-  {"g": "Shopping", "en": "How much is this?", "local": "हाचें मोल कितलें?", "tr": "Hachem mol kitlem?"},
-  {"g": "Shopping", "en": "Please lower the price a little", "local": "थोडें उणें करात", "tr": "Thodem unnem korat"}]}
+ "hi": {
+  "name": "Hindi",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "नमस्ते",
+    "tr": "Namaste"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "धन्यवाद / शुक्रिया",
+    "tr": "Dhanyavaad / Shukriya"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "क्या यह शाकाहारी है?",
+    "tr": "Kya yeh shakahari hai?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "कम तीखा बनाना",
+    "tr": "Kam teekha banana"
+   },
+   {
+    "g": "Food",
+    "en": "No onion or garlic, please",
+    "local": "प्याज़-लहसुन मत डालना",
+    "tr": "Pyaaz-lahsun mat daalna"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ कहाँ है?",
+    "tr": "___ kahan hai?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "मीटर से चलिए",
+    "tr": "Meter se chaliye"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "यह कितने का है?",
+    "tr": "Yeh kitne ka hai?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "थोड़ा कम कीजिए",
+    "tr": "Thoda kam kijiye"
+   }
+  ]
+ },
+ "hi-raj": {
+  "name": "Hindi, with Rajasthani greetings",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello (respectful Rajasthani greeting)",
+    "local": "खम्मा घणी",
+    "tr": "Khamma ghani"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "धन्यवाद / शुक्रिया",
+    "tr": "Dhanyavaad / Shukriya"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "क्या यह शाकाहारी है?",
+    "tr": "Kya yeh shakahari hai?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "कम तीखा बनाना",
+    "tr": "Kam teekha banana"
+   },
+   {
+    "g": "Food",
+    "en": "No onion or garlic, please",
+    "local": "प्याज़-लहसुन मत डालना",
+    "tr": "Pyaaz-lahsun mat daalna"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ कहाँ है?",
+    "tr": "___ kahan hai?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "मीटर से चलिए",
+    "tr": "Meter se chaliye"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "यह कितने का है?",
+    "tr": "Yeh kitne ka hai?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "थोड़ा कम कीजिए",
+    "tr": "Thoda kam kijiye"
+   }
+  ]
+ },
+ "mr": {
+  "name": "Marathi, with Hindi spoken everywhere",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "नमस्कार",
+    "tr": "Namaskar"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "धन्यवाद",
+    "tr": "Dhanyavaad"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "हे शाकाहारी आहे का?",
+    "tr": "He shakahari aahe ka?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "कमी तिखट करा",
+    "tr": "Kami tikhat kara"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ कुठे आहे?",
+    "tr": "___ kuthe aahe?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "मीटरने चला",
+    "tr": "Meterne chala"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "हे किती रुपयांना आहे?",
+    "tr": "He kiti rupayanna aahe?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "थोडं कमी करा",
+    "tr": "Thoda kami kara"
+   }
+  ]
+ },
+ "bn": {
+  "name": "Bengali, with Hindi and English widely understood",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "নমস্কার",
+    "tr": "Nomoshkar"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "ধন্যবাদ",
+    "tr": "Dhonnobad"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "এটা কি নিরামিষ?",
+    "tr": "Eta ki niramish?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "একটু কম ঝাল দেবেন",
+    "tr": "Ektu kom jhal deben"
+   },
+   {
+    "g": "Food",
+    "en": "No onion or garlic, please",
+    "local": "পেঁয়াজ-রসুন দেবেন না",
+    "tr": "Peyaj-roshun deben na"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ কোথায়?",
+    "tr": "___ kothay?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "মিটারে চলুন",
+    "tr": "Meetare cholun"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "এটার দাম কত?",
+    "tr": "Etar dam koto?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "একটু কম করুন",
+    "tr": "Ektu kom korun"
+   }
+  ]
+ },
+ "te": {
+  "name": "Telugu and Dakhni Urdu, with Hindi widely spoken",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "నమస్కారం",
+    "tr": "Namaskaram"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "ధన్యవాదాలు",
+    "tr": "Dhanyavaadaalu"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "ఇది శాకాహారమా?",
+    "tr": "Idi shaakaahaaramaa?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "కారం తక్కువగా వేయండి",
+    "tr": "Kaaram takkuvagaa veyandi"
+   },
+   {
+    "g": "Food",
+    "en": "No onion or garlic, please",
+    "local": "ఉల్లిపాయ, వెల్లుల్లి వేయకండి",
+    "tr": "Ullipaaya, vellulli veyakandi"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ ఎక్కడ ఉంది?",
+    "tr": "___ ekkada undi?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "మీటర్ ప్రకారం వెళ్ళండి",
+    "tr": "Meter prakaaram vellandi"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "దీని ధర ఎంత?",
+    "tr": "Deeni dhara entha?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "కొంచెం తగ్గించండి",
+    "tr": "Konchem thagginchandi"
+   }
+  ]
+ },
+ "pa": {
+  "name": "Punjabi, with Hindi widely spoken",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+    "tr": "Sat Sri Akal"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "ਧੰਨਵਾਦ",
+    "tr": "Dhanvaad"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "ਕੀ ਇਹ ਸ਼ਾਕਾਹਾਰੀ ਹੈ?",
+    "tr": "Ki eh shakahari hai?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "ਘੱਟ ਮਿਰਚ ਪਾਇਓ",
+    "tr": "Ghatt mirch paayo"
+   },
+   {
+    "g": "Food",
+    "en": "No onion or garlic, please",
+    "local": "ਪਿਆਜ਼-ਲਸਣ ਨਾ ਪਾਇਓ",
+    "tr": "Piaaz-lasan na paayo"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ ਕਿੱਥੇ ਹੈ?",
+    "tr": "___ kitthe hai?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "ਮੀਟਰ ਨਾਲ ਚੱਲੋ",
+    "tr": "Meter naal chalo"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+    "tr": "Eh kinne da hai?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "ਥੋੜ੍ਹਾ ਘੱਟ ਕਰੋ",
+    "tr": "Thoda ghatt karo"
+   }
+  ]
+ },
+ "kok": {
+  "name": "Konkani, with English and Hindi widely spoken",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "नमस्कार",
+    "tr": "Namaskar"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "देव बरें करूं",
+    "tr": "Dev borem korum"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "हें शाकाहारी आसा?",
+    "tr": "Hem shakahari asa?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ खंय आसा?",
+    "tr": "___ khoim asa?"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "हाचें मोल कितलें?",
+    "tr": "Hachem mol kitlem?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "थोडें उणें करात",
+    "tr": "Thodem unnem korat"
+   }
+  ]
+ },
+ "ta": {
+  "name": "Tamil",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "வணக்கம்",
+    "tr": "Vanakkam"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "நன்றி",
+    "tr": "Nandri"
+   },
+   {
+    "g": "Greetings",
+    "en": "How are you?",
+    "local": "எப்படி இருக்கீங்க?",
+    "tr": "Eppadi irukeenga?"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "இது சைவமா?",
+    "tr": "Idhu saivama?"
+   },
+   {
+    "g": "Food",
+    "en": "Less spicy, please",
+    "local": "காரம் கம்மியா",
+    "tr": "Kaaram kammiya"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ எங்கே?",
+    "tr": "___ enge?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "மீட்டர் போடுங்க",
+    "tr": "Meter podunga"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "இது எவ்வளவு?",
+    "tr": "Idhu evvalavu?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "கொஞ்சம் குறைங்க",
+    "tr": "Konjam kuraiynga"
+   }
+  ]
+ },
+ "kn": {
+  "name": "Kannada",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "ನಮಸ್ಕಾರ",
+    "tr": "Namaskara"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "ಧನ್ಯವಾದಗಳು",
+    "tr": "Dhanyavaadagalu"
+   },
+   {
+    "g": "Greetings",
+    "en": "How are you?",
+    "local": "ಹೇಗಿದ್ದೀರಾ?",
+    "tr": "Hegiddira?"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "ಇದು ಸಸ್ಯಾಹಾರಿನಾ?",
+    "tr": "Idu sasyaharina?"
+   },
+   {
+    "g": "Food",
+    "en": "Less spicy, please",
+    "local": "ಕಡಿಮೆ ಖಾರ",
+    "tr": "Kadime khaara"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ ಎಲ್ಲಿದೆ?",
+    "tr": "___ ellide?"
+   },
+   {
+    "g": "Getting around",
+    "en": "Please go by the meter",
+    "local": "ಮೀಟರ್ ಹಾಕಿ",
+    "tr": "Meter haaki"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "ಇದು ಎಷ್ಟು?",
+    "tr": "Idu eshtu?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ",
+    "tr": "Swalpa kadime maadi"
+   }
+  ]
+ },
+ "ml": {
+  "name": "Malayalam, with English widely spoken",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "നമസ്കാരം",
+    "tr": "Namaskaram"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "നന്ദി",
+    "tr": "Nanni"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "ഇത് വെജിറ്റേറിയൻ ആണോ?",
+    "tr": "Ithu vegetarian aano?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "എരിവ് കുറച്ച് മതി",
+    "tr": "Erivu kurachu mathi"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ എവിടെയാണ്?",
+    "tr": "___ evideyaanu?"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "ഇതിന് എത്ര രൂപയാണ്?",
+    "tr": "Ithinu ethra roopayaanu?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "കുറച്ച് കുറയ്ക്കാമോ?",
+    "tr": "Kurachu kuraykkaamo?"
+   }
+  ]
+ },
+ "ne": {
+  "name": "Nepali, with Hindi and English widely spoken",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "नमस्ते",
+    "tr": "Namaste"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "धन्यवाद",
+    "tr": "Dhanyabaad"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "यो शाकाहारी हो?",
+    "tr": "Yo shakahari ho?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "कम पिरो बनाउनुहोस्",
+    "tr": "Kam piro banaunuhos"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ कहाँ छ?",
+    "tr": "___ kahaan chha?"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "यो कति हो?",
+    "tr": "Yo kati ho?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "अलि कम गर्नुहोस्",
+    "tr": "Ali kam garnuhos"
+   }
+  ]
+ },
+ "or": {
+  "name": "Odia, with Hindi widely understood",
+  "phrases": [
+   {
+    "g": "Greetings",
+    "en": "Hello",
+    "local": "ନମସ୍କାର",
+    "tr": "Namaskara"
+   },
+   {
+    "g": "Greetings",
+    "en": "Thank you",
+    "local": "ଧନ୍ୟବାଦ",
+    "tr": "Dhanyabaada"
+   },
+   {
+    "g": "Food",
+    "en": "Is this vegetarian?",
+    "local": "ଏହା ନିରାମିଷ କି?",
+    "tr": "Eha niramisha ki?"
+   },
+   {
+    "g": "Food",
+    "en": "Please make it less spicy",
+    "local": "କମ୍ ରାଗ ଦିଅନ୍ତୁ",
+    "tr": "Kam raaga diantu"
+   },
+   {
+    "g": "Getting around",
+    "en": "Where is ___?",
+    "local": "___ କେଉଁଠି?",
+    "tr": "___ keunthi?"
+   },
+   {
+    "g": "Shopping",
+    "en": "How much is this?",
+    "local": "ଏହାର ଦାମ କେତେ?",
+    "tr": "Ehaara daama kete?"
+   },
+   {
+    "g": "Shopping",
+    "en": "Please lower the price a little",
+    "local": "ଟିକେ କମ କରନ୍ତୁ",
+    "tr": "Tike kama karantu"
+   }
+  ]
+ }
 }

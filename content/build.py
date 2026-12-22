@@ -19,7 +19,7 @@ NATIVE = {
     'amritsar': ['ਅੰਮ੍ਰਿਤਸਰ', 'pa'], 'udaipur': ['उदयपुर', 'deva'], 'jodhpur': ['जोधपुर', 'deva'], 'jaisalmer': ['जैसलमेर', 'deva'],
     'indore': ['इंदौर', 'deva'], 'panjim': ['गोंय', 'deva'], 'agra': ['आगरा', 'deva'], 'lucknow': ['लखनऊ', 'deva'],
     'mysuru': ['ಮೈಸೂರು', 'kn'], 'kochi': ['കൊച്ചി', 'ml'], 'rishikesh': ['ऋषिकेश', 'deva'], 'shimla': ['शिमला', 'deva'],
-    'bhopal': ['भोपाल', 'deva'], 'madurai': ['மதுரை', 'ta'], 'bhubaneswar': ['ଭୁବନେଶ୍ୱର', 'or'], 'chandigarh': ['ਚੰਡੀਗੜ੍ਹ', 'pa'],
+    'bhopal': ['भोपाल', 'deva'], 'darjeeling': ['दार्जिलिङ', 'deva'], 'puducherry': ['புதுச்சேரி', 'ta'], 'madurai': ['மதுரை', 'ta'], 'bhubaneswar': ['ଭୁବନେଶ୍ୱର', 'or'], 'chandigarh': ['ਚੰਡੀਗੜ੍ਹ', 'pa'],
 }
 RAJ = {'Rajasthan'}
 
@@ -229,7 +229,7 @@ def build_city(cfg, raw):
     cands.sort(key=lambda c: c['score'], reverse=True)
     picked = []
     for c in cands:
-        if any(_dist(c, o) < 0.06 or re.sub(r'[^a-z]', '', c['name'].lower())[:10] == re.sub(r'[^a-z]', '', o['name'].lower())[:10] for o in picked):
+        if any(_same_place(c, o) for o in picked):
             continue
         if not c['image']:
             nk = re.sub(r'[^a-z0-9]', '', c['name'].lower())
@@ -250,7 +250,7 @@ def build_city(cfg, raw):
         for c in cands:
             if len(picked) >= 15:
                 break
-            if c in picked or any(_dist(c, o) < 0.06 for o in picked):
+            if c in picked or any(_same_place(c, o) for o in picked):
                 continue
             if (summaries.get(c['title']) or {}).get('extract') or len((c.get('wv') or {}).get('content', '')) > 60:
                 picked.append(c)
@@ -553,6 +553,19 @@ def _f(x):
 
 def _dist(a, b):
     return math.hypot((a['lat'] - b['lat']) * 111, (a['lng'] - b['lng']) * 111 * math.cos(math.radians(a['lat'])))
+
+
+def _same_place(a, b):
+    from difflib import SequenceMatcher
+    na = re.sub(r'[^a-z]', '', re.sub(r'\b(palace|temple|mandir|fort|the|museum|ghat|lake|park)\b', '', a['name'].lower()))
+    nb = re.sub(r'[^a-z]', '', re.sub(r'\b(palace|temple|mandir|fort|the|museum|ghat|lake|park)\b', '', b['name'].lower()))
+    d = _dist(a, b)
+    if d < 0.06:
+        return True
+    r = SequenceMatcher(None, na, nb).ratio() if na and nb else 0
+    if na and nb and (na[:10] == nb[:10] or (d < 1.5 and r > 0.78) or (d < 6 and r > 0.9)):
+        return True
+    return False
 
 
 def _nice(n):
