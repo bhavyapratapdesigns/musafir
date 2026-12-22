@@ -1,8 +1,8 @@
 /* Musafir service worker: works offline after the first visit.
    App files: network first, so new versions show up straight away.
-   Photos and fonts: cache first, since they rarely change.
+   Photos (ours and Wikimedia's) and fonts: cache first, since they rarely change, so saved trips keep their pictures offline.
    Bump VERSION when you want every phone to drop its old cache. */
-const VERSION = "musafir-v3";
+const VERSION = "musafir-v4";
 const SHELL = ["/", "/index.html", "/css/app.css", "/js/boot.js", "/js/data.js", "/js/app.js",
   "/js/01-native-names.js", "/js/02-cards-and-splash.js", "/js/03-trip-and-city.js",
   "/js/04-profile.js", "/js/05-onboarding-and-nav.js", "/manifest.webmanifest", "/icons/icon-192.png"];
@@ -19,7 +19,8 @@ self.addEventListener("fetch", e => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   const cacheFirst = url.pathname.startsWith("/photos/") || url.pathname.startsWith("/icons/") ||
-    url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com";
+    url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com" ||
+    url.hostname === "upload.wikimedia.org" || url.hostname === "thumb.wikimedia.org";
   if (cacheFirst) {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
       if (res.ok || res.type === "opaque") { const copy = res.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
