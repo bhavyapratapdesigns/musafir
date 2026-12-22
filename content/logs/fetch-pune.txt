@@ -1,0 +1,22 @@
+=== pune
+listings 205
+wikidata places 262
+dish candidates 340 wikidata dishes 30
+summary failed Ruby Hall Clinic metro station 'NoneType' object has no attribute 'json'
+summary failed RTO Pune metro station 'NoneType' object has no attribute 'json'
+summary failed Swargate 'NoneType' object has no attribute 'json'
+summary failed Koregaon Park 'NoneType' object has no attribute 'json'
+summary failed Baner Hill 'NoneType' object has no attribute 'json'
+summary failed National War Memorial Southern Command 'NoneType' object has no attribute 'json'
+summary failed Garnish (food) 'NoneType' object has no attribute 'json'
+summary failed Gas stove 'NoneType' object has no attribute 'json'
+summary failed Geography of Maharashtra 'NoneType' object has no attribute 'json'
+summary failed Goat meat 'NoneType' object has no attribute 'json'
+summary failed Gongura 'NoneType' object has no attribute 'json'
+summary failed Sociology of food 'NoneType' object has no attribute 'json'
+summary failed Solkadhi 'NoneType' object has no attribute 'json'
+summary failed Sorghum bicolor 'NoneType' object has no attribute 'json'
+summary failed Sorrel 'NoneType' object has no attribute 'json'
+summary failed Darshan Museum 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Darshan_Museum
+FAILED pune AttributeError("'NoneType' object has no attribute 'json'")
+failed cities: ['pune']

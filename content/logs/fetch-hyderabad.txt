@@ -1,0 +1,46 @@
+=== hyderabad
+listings 383
+wikidata places 549
+dish candidates 450 wikidata dishes 6
+summary failed Nizam's Institute of Medical Sciences 'NoneType' object has no attribute 'json'
+summary failed Sultan Bazar 'NoneType' object has no attribute 'json'
+summary failed Punjagutta 'NoneType' object has no attribute 'json'
+summary failed Puppalguda 'NoneType' object has no attribute 'json'
+summary failed CARE Hospitals 'NoneType' object has no attribute 'json'
+summary failed Jamiat Ul Mominat 'NoneType' object has no attribute 'json'
+summary failed Neredmet 'NoneType' object has no attribute 'json'
+summary failed Padmarao Nagar 'NoneType' object has no attribute 'json'
+summary failed RTC X Roads 'NoneType' object has no attribute 'json'
+summary failed Sainikpuri 'NoneType' object has no attribute 'json'
+summary failed Sindhi Colony, Secunderabad 'NoneType' object has no attribute 'json'
+summary failed Bazarghat 'NoneType' object has no attribute 'json'
+summary failed Secunderabad Assembly constituency 'NoneType' object has no attribute 'json'
+summary failed Uppal Assembly constituency 'NoneType' object has no attribute 'json'
+summary failed Amberpet Assembly constituency 'NoneType' object has no attribute 'json'
+summary failed Consulate General of the United States, Hyderabad 'NoneType' object has no attribute 'json'
+summary failed State Gallery of Art, Chitramayee 'NoneType' object has no attribute 'json'
+summary failed Khairatabad Mosque 'NoneType' object has no attribute 'json'
+summary failed Ramoji Film City 'NoneType' object has no attribute 'json'
+summary failed Biryani and Tahari 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Biryani_and_Tahari
+summary failed Coastal India 'NoneType' object has no attribute 'json'
+summary failed Coinage of India 'NoneType' object has no attribute 'json'
+summary failed Colonial India 'NoneType' object has no attribute 'json'
+summary failed Commander-in-Chief, India 'NoneType' object has no attribute 'json'
+summary failed Communism in India 'NoneType' object has no attribute 'json'
+summary failed Gambling in India 'NoneType' object has no attribute 'json'
+summary failed Gandhi Medical College 'NoneType' object has no attribute 'json'
+summary failed Genome Valley 'NoneType' object has no attribute 'json'
+summary failed Geography of India 'NoneType' object has no attribute 'json'
+summary failed Geology of India 'NoneType' object has no attribute 'json'
+summary failed Kalyana-Karanataka 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalyana-Karanataka
+summary failed Khatti dal 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khatti_dal
+summary failed Kheema 'NoneType' object has no attribute 'json'
+summary failed Kheer 'NoneType' object has no attribute 'json'
+summary failed Khichdi 'NoneType' object has no attribute 'json'
+summary failed Khubani-ka-Meetha 'NoneType' object has no attribute 'json'
+summary failed Pathar-ka-gosht 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pathar-ka-gosht
+summary failed Hayat Bakshi Mosque 'NoneType' object has no attribute 'json'
+summary failed Rythu bazaar 'NoneType' object has no attribute 'json'
+summary failed All Saints Church (Secunderabad) 'NoneType' object has no attribute 'json'
+FAILED hyderabad AttributeError("'NoneType' object has no attribute 'json'")
+failed cities: ['hyderabad']

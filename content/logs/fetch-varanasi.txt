@@ -1,0 +1,36 @@
+=== varanasi
+listings 124
+wikidata places 127
+dish candidates 267 wikidata dishes 41
+summary failed Sogara 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sogara
+summary failed Batasha 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Batasha
+summary failed Bathua ke saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag
+summary failed Bay leaf 'NoneType' object has no attribute 'json'
+summary failed Bharwa 'NoneType' object has no attribute 'json'
+summary failed Bhojpuri region 'NoneType' object has no attribute 'json'
+summary failed Bhoonja 'NoneType' object has no attribute 'json'
+summary failed Daal pithouri 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_pithouri
+summary failed Daal poori 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_poori
+summary failed Dahi chooda 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_chooda
+summary failed Gojha 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gojha
+summary failed Gujhiya 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gujhiya
+summary failed Gulgula sweet 'NoneType' object has no attribute 'json'
+summary failed Holy Basil 'NoneType' object has no attribute 'json'
+summary failed ISBN (identifier) 'NoneType' object has no attribute 'json'
+summary failed Jaggery 'NoneType' object has no attribute 'json'
+summary failed Kachauri 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kachauri
+summary failed Khas Paanak 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khas_Paanak
+summary failed Laktho 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Laktho
+summary failed Mal Pua 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mal_Pua
+summary failed Mardua and Thekua 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mardua_and_Thekua
+summary failed Nimona (dish) 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nimona_%28dish%29
+summary failed Padukiya 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Padukiya
+summary failed Papaver somniferum 'NoneType' object has no attribute 'json'
+summary failed Peanut 'NoneType' object has no attribute 'json'
+summary failed Pearl Millet 'NoneType' object has no attribute 'json'
+summary failed Pua (food) 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pua_%28food%29
+summary failed Sevaiyan 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sevaiyan
+summary failed sankatmochan Mandir, Varanasi 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/sankatmochan_Mandir%2C_Varanasi
+photos 360
+located on OSM 6
+saved varanasi

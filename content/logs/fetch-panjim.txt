@@ -1,0 +1,7 @@
+=== panjim
+listings 69
+wikidata places 216
+dish candidates 230 wikidata dishes 13
+summary failed Goa Police 'NoneType' object has no attribute 'json'
+FAILED panjim AttributeError("'NoneType' object has no attribute 'json'")
+failed cities: ['panjim']

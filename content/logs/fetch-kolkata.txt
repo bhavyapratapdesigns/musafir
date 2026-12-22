@@ -1,0 +1,55 @@
+=== kolkata
+listings 1817
+wikidata places 600
+dish candidates 450 wikidata dishes 30
+summary failed Baranagore Ramakrishna Mission Ashrama High School 'NoneType' object has no attribute 'json'
+summary failed Howrah Lok Sabha constituency 'NoneType' object has no attribute 'json'
+summary failed Kolkata Town Hall 'NoneType' object has no attribute 'json'
+summary failed Kidderpore 'NoneType' object has no attribute 'json'
+summary failed Academy of Fine Arts, Kolkata 'NoneType' object has no attribute 'json'
+summary failed Maulana Abul Kalam Azad Institute of Asian Studies 'NoneType' object has no attribute 'json'
+summary failed Shahid Khudiram metro station 'NoneType' object has no attribute 'json'
+summary failed Bankshall Court 'NoneType' object has no attribute 'json'
+summary failed La Martinière Calcutta 'NoneType' object has no attribute 'json'
+summary failed Jamini Roy Museum 'NoneType' object has no attribute 'json'
+summary failed Loreto College, Kolkata 'NoneType' object has no attribute 'json'
+summary failed Calcutta International Exhibition 'NoneType' object has no attribute 'json'
+summary failed Belle Vue Clinic, Kolkata 'NoneType' object has no attribute 'json'
+summary failed Desun Hospital 'NoneType' object has no attribute 'json'
+summary failed Rabindranath Tagore International Institute of Cardiac Sciences 'NoneType' object has no attribute 'json'
+summary failed Tata Medical Center 'NoneType' object has no attribute 'json'
+summary failed Achipur 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Achipur
+summary failed Bangladeshi bread 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_bread
+summary failed Bangladeshi fast food 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_fast_food
+summary failed Barramundi 'NoneType' object has no attribute 'json'
+summary failed Barsha Utsab 'NoneType' object has no attribute 'json'
+summary failed Baruipur Guava 'NoneType' object has no attribute 'json'
+summary failed Basanti Devi 'NoneType' object has no attribute 'json'
+summary failed Battle of Plassey 'NoneType' object has no attribute 'json'
+summary failed Bicchuri 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bicchuri
+summary failed Bini Pitha 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bini_Pitha
+summary failed Dim Telani 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dim_Telani
+summary failed Dried fish 'NoneType' object has no attribute 'json'
+summary failed Drink 'NoneType' object has no attribute 'json'
+summary failed Duck Bamboo Curry 'NoneType' object has no attribute 'json'
+summary failed Dum Aloo 'NoneType' object has no attribute 'json'
+summary failed Etiquette of Bangladeshi dining 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Etiquette_of_Bangladeshi_dining
+summary failed Hangro 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hangro
+summary failed Hebang 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hebang
+summary failed Kalai Ruti 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalai_Ruti
+summary failed Kalimpong 'NoneType' object has no attribute 'json'
+summary failed Kamarpukur Sada Bode 'NoneType' object has no attribute 'json'
+summary failed Kanika (food) 'NoneType' object has no attribute 'json'
+summary failed Lyadh 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lyadh
+summary failed Malda Nistari Silk Yarn 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Malda_Nistari_Silk_Yarn
+summary failed Motichur Laddu 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Motichur_Laddu
+summary failed Nakham 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nakham
+photos 1213
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+saved kolkata

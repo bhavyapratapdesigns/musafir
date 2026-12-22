@@ -1,0 +1,5 @@
+=== jodhpur
+listings 64
+wikidata places 36
+FAILED jodhpur AttributeError("'NoneType' object has no attribute 'json'")
+failed cities: ['jodhpur']

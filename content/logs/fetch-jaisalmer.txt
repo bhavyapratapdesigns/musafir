@@ -1,0 +1,35 @@
+=== jaisalmer
+listings 40
+wikidata places 20
+dish candidates 450 wikidata dishes 10
+summary failed Jaisalmer 'NoneType' object has no attribute 'json'
+summary failed Jaisalmer district 'NoneType' object has no attribute 'json'
+summary failed Dahi mein aloo 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_mein_aloo
+summary failed Dal Badam Chakki 'NoneType' object has no attribute 'json'
+summary failed Dal Chawal Kutt 'NoneType' object has no attribute 'json'
+summary failed Dal baati 'NoneType' object has no attribute 'json'
+summary failed Dal bati churma 'NoneType' object has no attribute 'json'
+summary failed Gajar ro saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ro_saag
+summary failed Gulab Jamun ki Sabzi 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Jamun_ki_Sabzi
+summary failed Health in India 'NoneType' object has no attribute 'json'
+summary failed High courts of India 'NoneType' object has no attribute 'json'
+summary failed Hindu temple 'NoneType' object has no attribute 'json'
+summary failed Hinduism in Rajasthan 'NoneType' object has no attribute 'json'
+summary failed ISBN (identifier) 'NoneType' object has no attribute 'json'
+summary failed Kabuli—Veg layered Pulao 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kabuli%E2%80%94Veg_layered_Pulao
+summary failed Kanda Chhena 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kanda_Chhena
+summary failed Karela ro saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Karela_ro_saag
+summary failed Karva Chauth 'NoneType' object has no attribute 'json'
+summary failed Kashrut 'NoneType' object has no attribute 'json'
+summary failed Ker sangri 'NoneType' object has no attribute 'json'
+summary failed Kewra 'NoneType' object has no attribute 'json'
+summary failed Kicha ro saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kicha_ro_saag
+summary failed Lacha Pakori 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lacha_Pakori
+summary failed Lauki ra Koftey 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lauki_ra_Koftey
+summary failed Matar ro saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Matar_ro_saag
+summary failed Meethi danamethi 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meethi_danamethi
+photos 320
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 2
+saved jaisalmer

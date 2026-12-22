@@ -1,0 +1,5 @@
+kolkata: 30 places (10 gems), 20 food, 10 dishes, 44 photos
+varanasi: 23 places (10 gems), 6 food, 10 dishes, 36 photos
+udaipur: 16 places (4 gems), 0 food, 6 dishes, 24 photos
+jaisalmer: 4 places (0 gems), 1 food, 10 dishes, 16 photos
+indore: 3 places (0 gems), 8 food, 10 dishes, 15 photos

@@ -1,0 +1,24 @@
+=== indore
+listings 77
+wikidata places 49
+dish candidates 299 wikidata dishes 80
+summary failed Indore district 'NoneType' object has no attribute 'json'
+summary failed Mhow 'NoneType' object has no attribute 'json'
+summary failed Pithampur 'NoneType' object has no attribute 'json'
+summary failed Butter chicken 'NoneType' object has no attribute 'json'
+summary failed Chaat 'NoneType' object has no attribute 'json'
+summary failed Chadachadi 'NoneType' object has no attribute 'json'
+summary failed Chak-Hao black rice 'NoneType' object has no attribute 'json'
+summary failed Khichdi (dish) 'NoneType' object has no attribute 'json'
+summary failed Khichra 'NoneType' object has no attribute 'json'
+summary failed Khira sagara 'NoneType' object has no attribute 'json'
+summary failed Kofta 'NoneType' object has no attribute 'json'
+summary failed Kombdi vade 'NoneType' object has no attribute 'json'
+summary failed Sarbhaja 'NoneType' object has no attribute 'json'
+summary failed Sarpuria 'NoneType' object has no attribute 'json'
+summary failed Sarson ka saag 'NoneType' object has no attribute 'json'
+summary failed Sattu 'NoneType' object has no attribute 'json'
+summary failed Sev puri 'NoneType' object has no attribute 'json'
+photos 354
+located on OSM 8
+saved indore

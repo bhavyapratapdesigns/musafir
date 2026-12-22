@@ -181,7 +181,7 @@
    "id": "varanasi",
    "name": "Varanasi",
    "state": "Uttar Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     310,
     289
@@ -245,7 +245,7 @@
    "id": "jaisalmer",
    "name": "Jaisalmer",
    "state": "Rajasthan",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     57,
     251
@@ -261,7 +261,7 @@
    "id": "indore",
    "name": "Indore",
    "state": "Madhya Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     161,
     348
