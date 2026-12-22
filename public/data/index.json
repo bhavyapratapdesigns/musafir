@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "cities": [
+  {
+   "id": "jaipur",
+   "name": "Jaipur",
+   "state": "Rajasthan",
+   "status": "live",
+   "pin": [
+    159,
+    252
+   ],
+   "lat": 26.9669,
+   "lng": 75.8449,
+   "native": [
+    "जयपुर",
+    "deva"
+   ]
+  },
+  {
+   "id": "ahmedabad",
+   "name": "Ahmedabad",
+   "state": "Gujarat",
+   "status": "live",
+   "pin": [
+    92,
+    341
+   ],
+   "lat": 23.061,
+   "lng": 72.5835,
+   "native": [
+    "અમદાવાદ",
+    "guj"
+   ]
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "state": "Maharashtra",
+   "status": "live",
+   "pin": [
+    98,
+    430
+   ],
+   "lat": 18.9361,
+   "lng": 72.8533,
+   "native": [
+    "मुंबई",
+    "deva"
+   ]
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "state": "Delhi",
+   "status": "live",
+   "pin": [
+    189,
+    211
+   ],
+   "lat": 28.6151,
+   "lng": 77.2282,
+   "native": [
+    "दिल्ली",
+    "deva"
+   ]
+  },
+  {
+   "id": "bengaluru",
+   "name": "Bengaluru",
+   "state": "Karnataka",
+   "status": "live",
+   "pin": [
+    197,
+    563
+   ],
+   "lat": 12.9728,
+   "lng": 77.587,
+   "native": [
+    "ಬೆಂಗಳೂರು",
+    "kn"
+   ]
+  },
+  {
+   "id": "chennai",
+   "name": "Chennai",
+   "state": "Tamil Nadu",
+   "status": "live",
+   "pin": [
+    253,
+    560
+   ],
+   "lat": 13.0533,
+   "lng": 80.2747,
+   "native": [
+    "சென்னை",
+    "ta"
+   ]
+  },
+  {
+   "id": "varanasi",
+   "name": "Varanasi",
+   "state": "Uttar Pradesh",
+   "status": "soon",
+   "pin": [
+    310,
+    289
+   ],
+   "lat": 25.3176,
+   "lng": 82.9739
+  },
+  {
+   "id": "amritsar",
+   "name": "Amritsar",
+   "state": "Punjab",
+   "status": "soon",
+   "pin": [
+    140,
+    138
+   ],
+   "lat": 31.634,
+   "lng": 74.8723
+  },
+  {
+   "id": "surat",
+   "name": "Surat",
+   "state": "Gujarat",
+   "status": "live",
+   "pin": [
+    97,
+    383
+   ],
+   "lat": 21.1621,
+   "lng": 72.7933,
+   "native": [
+    "સુરત",
+    "guj"
+   ]
+  },
+  {
+   "id": "indore",
+   "name": "Indore",
+   "state": "Madhya Pradesh",
+   "status": "soon",
+   "pin": [
+    161,
+    348
+   ],
+   "lat": 22.7196,
+   "lng": 75.8577
+  },
+  {
+   "id": "pune",
+   "name": "Pune",
+   "state": "Maharashtra",
+   "status": "soon",
+   "pin": [
+    119,
+    442
+   ],
+   "lat": 18.5204,
+   "lng": 73.8567
+  },
+  {
+   "id": "hyderabad",
+   "name": "Hyderabad",
+   "state": "Telangana",
+   "status": "soon",
+   "pin": [
+    216,
+    467
+   ],
+   "lat": 17.385,
+   "lng": 78.4867
+  },
+  {
+   "id": "panjim",
+   "name": "Panjim",
+   "state": "Goa",
+   "status": "soon",
+   "pin": [
+    118,
+    508
+   ],
+   "lat": 15.4909,
+   "lng": 73.8278
+  },
+  {
+   "id": "kolkata",
+   "name": "Kolkata",
+   "state": "West Bengal",
+   "status": "soon",
+   "pin": [
+    422,
+    352
+   ],
+   "lat": 22.5726,
+   "lng": 88.3639
+  },
+  {
+   "id": "udaipur",
+   "name": "Udaipur",
+   "state": "Rajasthan",
+   "status": "soon",
+   "pin": [
+    116,
+    306
+   ],
+   "lat": 24.5854,
+   "lng": 73.7125
+  },
+  {
+   "id": "jaisalmer",
+   "name": "Jaisalmer",
+   "state": "Rajasthan",
+   "status": "soon",
+   "pin": [
+    57,
+    251
+   ],
+   "lat": 26.9157,
+   "lng": 70.9083
+  },
+  {
+   "id": "jodhpur",
+   "name": "Jodhpur",
+   "state": "Rajasthan",
+   "status": "soon",
+   "pin": [
+    101,
+    267
+   ],
+   "lat": 26.2389,
+   "lng": 73.0243
+  },
+  {
+   "id": "vadodara",
+   "name": "Vadodara",
+   "state": "Gujarat",
+   "status": "live",
+   "pin": [
+    105,
+    358
+   ],
+   "lat": 22.3042,
+   "lng": 73.191,
+   "native": [
+    "વડોદરા",
+    "guj"
+   ]
+  }
+ ]
+}

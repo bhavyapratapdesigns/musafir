@@ -1,6 +1,6 @@
 /* T4 layer: native-names (runs after app.js) */
 /* Trial 5 "Bazaar": new Home and framed place cards, used only while that look is on */
-const BZ_LOCAL={jaipur:["जयपुर","deva"],ahmedabad:["અમદાવાદ","guj"],mumbai:["मुंबई","deva"],delhi:["दिल्ली","deva"],bengaluru:["ಬೆಂಗಳೂರು","kn"],chennai:["சென்னை","ta"],surat:["સુરત","guj"],vadodara:["વડોદરા","guj"]};
+const BZ_LOCAL=MUSAFIR.native;
 const BZ_ICON={heritage:"landmark",markets:"bag",nature:"leaf",art:"palette",spiritual:"sparkle",experiences:"ticket",nightlife:"sparkle"};
 const BZ_FRAME={heritage:"mari",markets:"rani",nature:"leaf",art:"violet",spiritual:"saff",experiences:"sea",nightlife:"violet"};
 const isBz=()=>document.documentElement.dataset.look==="bazaar";

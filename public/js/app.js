@@ -132,13 +132,13 @@ applyTheme(getTheme());
 
 /* ================= Photos: real images uploaded in-app, shared via the artifact store ================= */
 let PH={},DB=null,ASSETS=null;
-const phStyle=k=>PH[k]?`--photo:url(/photos/${PH[k]})`:"";
+const phStyle=k=>PH[k]?`--photo:url(${photoURL(PH[k])})`:"";
 function ph(key,art,cls="",inner="",label=""){return `<div class="ph art-${art} ${cls}" data-ph="${key}" style="${phStyle(key)}" ${label?`role="img" aria-label="${esc(label)}"`:""}>${inner}</div>`}
-function refreshPhotos(){document.querySelectorAll("[data-ph]").forEach(el=>{const id=PH[el.dataset.ph];el.style.setProperty("--photo",id?`url(/photos/${id})`:"none")});document.querySelectorAll("[data-photolabel]").forEach(el=>{el.textContent=PH[el.dataset.photolabel]?"Change photo":"Add photo"})}
+function refreshPhotos(){document.querySelectorAll("[data-ph]").forEach(el=>{const id=PH[el.dataset.ph];el.style.setProperty("--photo",id?`url(${photoURL(id)})`:"none")});document.querySelectorAll("[data-photolabel]").forEach(el=>{el.textContent=PH[el.dataset.photolabel]?"Change photo":"Add photo"})}
 /* Photos: freely licensed images from Wikimedia Commons, stored with this app */
 /* Photo table comes from photos.js */
-PH=Object.fromEntries(Object.entries(PHOTOS).map(([k,v])=>[k,v.file]));
-const CR=Object.fromEntries(Object.entries(PHOTOS).map(([k,v])=>[k,v.credit]));
+PH=Object.fromEntries(Object.entries(MUSAFIR.photos).map(([k,v])=>[k,v.url||v.file]));
+const CR=Object.fromEntries(Object.entries(MUSAFIR.photos).map(([k,v])=>[k,v.credit]));
 function photoBtn(){return""}
 function credit(key){return CR[key]?`<p class="credit">Photo: ${esc(CR[key])}</p>`:""}
 
@@ -550,9 +550,7 @@ function mzZoomAt(box,f,px,py){const id=box.dataset.mz,s=MZ[id]||(MZ[id]={z:1,x:
   document.addEventListener("click",e=>{if(moved&&e.target.closest(".zoomable")&&!e.target.closest(".im-zoom")){e.stopPropagation();e.preventDefault();moved=false}},true);
   document.addEventListener("wheel",e=>{const b=e.target.closest(".zoomable");if(!b||!e.ctrlKey)return;e.preventDefault();const r=b.getBoundingClientRect();mzZoomAt(b,Math.exp(-e.deltaY*.01),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 })();
-const IM_CITIES=[["jaipur",159,252],["ahmedabad",92,341],["mumbai",98,430],["delhi",189,211],["bengaluru",197,563],["chennai",253,560],
- ["Varanasi",310,289,"Uttar Pradesh"],["Amritsar",140,138,"Punjab"],["surat",97,383],["Indore",161,348,"Madhya Pradesh"],["Pune",119,442,"Maharashtra"],["Hyderabad",216,467,"Telangana"],["Panjim",118,508,"Goa"],["Kolkata",422,352,"West Bengal"],
- ["Udaipur",116,306,"Rajasthan"],["Jaisalmer",57,251,"Rajasthan"],["Jodhpur",101,267,"Rajasthan"],["vadodara",105,358]];
+const IM_CITIES=MUSAFIR.index.cities.filter(c=>c.pin).map(c=>c.status==="live"&&DATA[c.id]?[c.id,c.pin[0],c.pin[1]]:[c.name,c.pin[0],c.pin[1],c.state]);
 const IMB=[-66,-14,700,724];let IMV=null,IMSEL=null;
 function indiaMapHTML(){
   const ready=IM_CITIES.filter(c=>DATA[c[0]]),soon=IM_CITIES.filter(c=>!DATA[c[0]]);
@@ -673,16 +671,7 @@ const isPicked=(c,id)=>(S.picks[c]||[]).includes(id);
 function pickBtn(c,id){const on=isPicked(c,id);return `<button class="pickbtn" aria-pressed="${on}" aria-label="${on?"Remove from plan":"Add to plan"}" data-act="togglePick" data-arg="${c}:${id}">${ic(on?"check":"plus",18)}</button>`}
 function pickRow(cid,p){return `<div class="row" role="button" tabindex="0" data-act="openPlace" data-arg="${cid}:${p.id}">${ph(pKey(cid,p.id),p.cat,"thumb")}<div class="row-main"><div>${catTag(p)}${p.gem?` <span class="tag t-butter">${ic("sparkle",12)} Hidden gem</span>`:""}</div><div class="row-title">${esc(p.name)}</div><div class="row-meta">${esc(p.area)} · ${dur(p.dur)}</div></div>${pickBtn(cid,p.id)}</div>`}
 /* ================= City facts, climate and map for Plans ================= */
-const CITYINFO={
- jaipur:{alias:"The Pink City",lang:"Hindi",season:"Oct–Mar",air:"JAI",
-  clim:[[22,8],[26,11],[32,16],[37,22],[40,26],[39,27],[34,26],[32,25],[33,24],[33,19],[28,13],[23,9]],
-  facts:[["1727","Founded","Planned by Sawai Jai Singh II on a grid of nine blocks.","peach"],["1876","Turned pink","The old city was painted pink to welcome the Prince of Wales.","coral"],["UNESCO","World Heritage","The walled city since 2019, Jantar Mantar since 2010.","lav"],["3","Hill forts","Amer, Jaigarh and Nahargarh guard the Aravalli ridge.","sage"]],
-  zones:[{t:"rect",lat:[26.915,26.932],lng:[75.812,75.835],label:"Walled city"},{t:"lake",lat:26.9535,lng:75.8462,rx:16,ry:9,label:"Man Sagar"}]},
- ahmedabad:{alias:"Amdavad",lang:"Gujarati",season:"Nov–Feb",air:"AMD",
-  clim:[[28,12],[31,14],[36,19],[40,23],[41,26],[38,27],[33,26],[32,25],[33,24],[36,21],[33,16],[29,13]],
-  facts:[["1411","Founded","By Sultan Ahmed Shah on the east bank of the Sabarmati.","peach"],["2017","Heritage city","India's first city with UNESCO World Heritage status.","lav"],["1917","Gandhi arrives","Sabarmati Ashram was his home until the Dandi March in 1930.","sage"],["14 Jan","Uttarayan","The kite festival, when every rooftop takes to the sky.","butter"]],
-  zones:[{t:"river",pts:[[23.12,72.598],[23.09,72.588],[23.065,72.583],[23.045,72.579],[23.025,72.575],[23.0,72.572],[22.975,72.57]],label:"Sabarmati"},{t:"rect",lat:[23.018,23.04],lng:[72.582,72.6],label:"Old city"}]}
-};
+const CITYINFO=MUSAFIR.pick("info");
 const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function cityMap(cid,picks){
   const c=DATA[cid],info=CITYINFO[cid]||{zones:[]};const P=c.places;
@@ -716,94 +705,15 @@ function cityMap(cid,picks){
       </g>`;if(L)labels+=`<text x="${L.x}" y="${q.y+4}" text-anchor="${L.right?"start":"end"}" class="m-lbl">${esc(L.name)}</text>`});g+=labels;
   return `<svg viewBox="0 0 ${W} ${H}" class="citymap" role="img" aria-label="Map of ${esc(c.name)} places">${g}</svg>`;
 }
-const HISTORY={
- jaipur:{wiki:"https://en.wikipedia.org/wiki/Jaipur",
-  history:["Maharaja Sawai Jai Singh II founded Jaipur in 1727, moving his capital down from the hill fort at Amer to the plains below.",
-   "The city was planned on a grid of wide bazaars and blocks, drawn up with the architect Vidyadhar Bhattacharya. It was one of the first planned cities in India.",
-   "In 1876 Maharaja Ram Singh had the old city painted pink, the colour of hospitality, for the visit of the Prince of Wales. It has stayed pink ever since.",
-   "The walled city was listed as a UNESCO World Heritage Site in 2019."],
-  today:"Today Jaipur is Rajasthan's capital and largest city, and one corner of the Golden Triangle with Delhi and Agra.",
-  old:[["old-jaipur-2","Hawa Mahal and the main street, about 1875"],["old-jaipur-0","The chowk below Hawa Mahal, about 1905"],["old-jaipur-1","Hawa Mahal, 1921"]]},
- ahmedabad:{wiki:"https://en.wikipedia.org/wiki/Ahmedabad",
-  history:["Sultan Ahmed Shah founded Ahmedabad in 1411 on the east bank of the Sabarmati and made it the capital of the Gujarat Sultanate.",
-   "The walled city grew into a web of pols, gated neighbourhoods of carved wooden houses, around mosques that mix Hindu, Jain and Islamic craft.",
-   "Textile mills later earned it the name Manchester of the East. Gandhi set up his ashram here in 1917 and set off on the Salt March from it in 1930.",
-   "In 2017 the old city became India's first UNESCO World Heritage City."],
-  today:"Today it is Gujarat's largest city, known for its food streets, design schools and the Uttarayan kite festival.",
-  old:[["old-ahmedabad-0","Teen Darwaza, 1880s"],["old-ahmedabad-1","Miya Khan Chishti's Mosque, 1866"],["old-ahmedabad-2","Adalaj stepwell, 1874"]]}
-};
-Object.assign(CITYINFO,{
- mumbai:{alias:"Bombay",lang:"Marathi",season:"Nov–Feb",air:"BOM",zones:[],
-  clim:[[31,19],[32,20],[33,23],[33,25],[34,27],[32,26],[30,25],[30,25],[31,25],[33,24],[34,23],[33,21]],
-  facts:[["7","Islands","Mumbai began as seven islands, joined by land reclamation over two centuries.","blue"],["1888","CSMT completed","The Gothic station took ten years to build and is now a World Heritage Site.","peach"],["1924","Gateway of India","The harbour arch was finished to mark a royal visit from 1911.","butter"],["2018","Art Deco listed","Its Victorian Gothic and Art Deco ensembles joined the UNESCO list.","lav"]]},
- delhi:{alias:"Dilli",lang:"Hindi",season:"Oct–Mar",air:"DEL",zones:[],
-  clim:[[20,8],[24,10],[30,15],[37,21],[40,26],[39,28],[35,27],[34,27],[34,25],[33,19],[28,13],[22,8]],
-  facts:[["c.1199","Qutub Minar begun","The Delhi Sultanate's victory tower rose over two centuries.","peach"],["1648","Red Fort finished","The heart of Shah Jahan's new city, Shahjahanabad.","coral"],["1931","New Delhi opens","Lutyens' capital was inaugurated after the British left Calcutta.","lav"],["3","UNESCO sites","Qutub Minar, Humayun's Tomb and the Red Fort.","butter"]]},
- bengaluru:{alias:"Garden City",lang:"Kannada",season:"Oct–Feb",air:"BLR",zones:[],
-  clim:[[28,16],[31,17],[33,20],[34,21],[33,21],[29,20],[28,19],[28,19],[29,19],[28,19],[27,18],[26,16]],
-  facts:[["1537","Founded","Kempe Gowda I built a mud fort and laid out the first market streets.","peach"],["920 m","Above sea level","The altitude keeps the city mild all year.","sage"],["1760","Lalbagh begun","Hyder Ali started the garden; Tipu Sultan expanded it.","butter"],["2014","Renamed","Bangalore officially became Bengaluru.","lav"]]},
- chennai:{alias:"Madras",lang:"Tamil",season:"Nov–Feb",air:"MAA",zones:[],
-  clim:[[29,21],[31,22],[33,24],[35,27],[37,28],[37,28],[35,27],[34,26],[34,26],[32,25],[29,23],[29,22]],
-  facts:[["1639","Fort St George","The East India Company acquired this coast and built its first major fort.","peach"],["1996","Renamed","Madras officially became Chennai.","lav"],["Dec","Music season","The Margazhi season fills halls with Carnatic music and dance.","butter"],["1984","UNESCO","Mahabalipuram's Pallava monuments were listed, an hour south.","sage"]]}
-});
-Object.assign(HISTORY,{
- mumbai:{wiki:"https://en.wikipedia.org/wiki/Mumbai",
-  history:["Mumbai began as seven islands home to Koli fishing communities, later ruled by Gujarat sultans and then the Portuguese.",
-   "In 1661 the islands passed to England as part of Catherine of Braganza's dowry, and the East India Company took them over in 1668.",
-   "Land reclamation joined the islands, and cotton and the harbour made Bombay India's richest city, with Gothic and later Art Deco buildings to match.",
-   "The city was officially renamed Mumbai in 1995."],
-  today:"Today it is India's financial capital and home to the Hindi film industry.",
-  old:[["old-mumbai-0","Victoria Terminus, 1880s"],["old-mumbai-1","Bombay street scene, early 1900s"],["old-mumbai-2","Apollo Bunder, 1880s"]]},
- delhi:{wiki:"https://en.wikipedia.org/wiki/Delhi",
-  history:["Delhi has been rebuilt as a capital again and again. Historians count at least seven cities along this stretch of the Yamuna.",
-   "The Delhi Sultanate began the Qutub Minar around 1199, and later dynasties left tombs and forts across the south of the city.",
-   "In 1639 Shah Jahan began Shahjahanabad, today's Old Delhi, with the Red Fort and Jama Masjid at its heart.",
-   "The British moved their capital here from Calcutta in 1911, and New Delhi was inaugurated in 1931."],
-  today:"Today it is India's capital and one of the largest metropolitan areas in the world.",
-  old:[["old-delhi-0","Chandni Chowk, 1860s"],["old-delhi-1","The Red Fort, 1850s"],["old-delhi-2","Qutub Minar, 19th century"]]},
- bengaluru:{wiki:"https://en.wikipedia.org/wiki/Bengaluru",
-  history:["Kempe Gowda I, a chieftain under the Vijayanagara Empire, built a mud fort here in 1537.",
-   "Hyder Ali and Tipu Sultan held the city in the 18th century and began Lalbagh, which the British later expanded.",
-   "After 1799 the British built a large cantonment, which gave the city its leafy avenues, parks and pubs.",
-   "From the 1980s software companies made it India's Silicon Valley. Its name was officially changed to Bengaluru in 2014."],
-  today:"Today it is Karnataka's capital and India's tech hub, with a famous coffee and craft-beer culture.",
-  old:[["old-bengaluru-0","Bangalore, 1890s"],["old-bengaluru-1","Lalbagh, 19th century"],["old-bengaluru-2","A square in Bangalore, 19th century"]]},
- chennai:{wiki:"https://en.wikipedia.org/wiki/Chennai",
-  history:["Long before the British, Mylapore and Triplicane were temple towns, and the Pallavas carved Mahabalipuram to the south in the 7th–8th centuries.",
-   "In 1639 the East India Company acquired a strip of coast here and built Fort St George.",
-   "Madras grew around the fort and the busy George Town market into the capital of the Madras Presidency.",
-   "The city was officially renamed Chennai in 1996."],
-  today:"Today it is Tamil Nadu's capital, a major car-making hub and the heart of Carnatic music.",
-  old:[["old-chennai-0","Street scene in Madras, 1890s"],["old-chennai-1","Fort St George, 19th century"],["old-chennai-2","Temple tank at Mylapore, about 1900"]]}
-});
-window.__U12={"mumbai:elephanta":["Elephanta Caves",1987],"mumbai:csmt":["Chhatrapati Shivaji Terminus",2004],"mumbai:marine":["Victorian Gothic and Art Deco Ensembles of Mumbai",2018],
- "delhi:redfort":["Red Fort Complex",2007],"delhi:humayun":["Humayun's Tomb, Delhi",1993],"delhi:qutub":["Qutb Minar and its Monuments, Delhi",1993],
- "chennai:mahabalipuram":["Group of Monuments at Mahabalipuram",1984]};
+const HISTORY=MUSAFIR.pick("history");
 
-Object.assign(CITYINFO,{
- surat:{alias:"Sun City",lang:"Gujarati",season:"Nov–Feb",air:"STV",zones:[],
-  clim:[[31,16],[33,17],[36,21],[37,24],[36,27],[34,27],[31,26],[31,26],[32,25],[35,23],[34,20],[32,17]],
-  facts:[["1612","English factory","The East India Company opened its first Indian trading post here.","blue"],["90%","Of the world's diamonds","Most of the world's diamonds are cut and polished in Surat.","lav"],["1540","Castle built","The fort on the Tapi was built to keep out Portuguese raiders.","peach"],["2023","Diamond Bourse","One of the largest office buildings in the world opened here.","butter"]]},
- vadodara:{alias:"Baroda",lang:"Gujarati",season:"Nov–Feb",air:"BDQ",zones:[],
-  clim:[[29,12],[32,14],[37,19],[40,23],[41,26],[37,27],[32,26],[31,25],[33,24],[35,21],[33,16],[30,13]],
-  facts:[["1890","Laxmi Vilas finished","The palace is four times the size of Buckingham Palace.","peach"],["1949","MS University","Founded by the Gaekwads, it's known for its fine-arts faculty.","lav"],["2004","UNESCO","Champaner-Pavagadh, nearby, became a World Heritage Site.","butter"],["9","Nights of Garba","Vadodara's Navratri Garba is one of the biggest in the world.","coral"]]}
-});
-Object.assign(HISTORY,{
- surat:{wiki:"https://en.wikipedia.org/wiki/Surat",
-  history:["Surat rose in the 1500s as a port on the Tapi, where ships left for Mecca and traders from Arabia, Persia and Europe met.",
-   "The Mughals made it their main port, and in 1612 the English East India Company opened its first trading factory in India here; the Dutch, French and Portuguese followed.",
-   "Shivaji raided the rich city twice, in 1664 and 1670, and its trade later moved to Bombay.",
-   "In the 20th century Surat became the world's diamond-cutting capital and a giant of textile weaving."],
-  today:"Today it's one of India's fastest-growing cities, famous across Gujarat for its food.",old:[]},
- vadodara:{wiki:"https://en.wikipedia.org/wiki/Vadodara",
-  history:["Vadodara grew on the banks of the Vishwamitri river and was ruled by Gujarat's sultans and then the Mughals.",
-   "In the 1700s the Maratha Gaekwad family took control and made Baroda the capital of a large princely state.",
-   "Maharaja Sayajirao Gaekwad III, who ruled from 1875 to 1939, introduced free schooling, built libraries, museums and the university, and invited thinkers like Sri Aurobindo and B. R. Ambedkar.",
-   "Baroda joined India in 1949, and the city was renamed Vadodara in 1974."],
-  today:"Today it's Gujarat's cultural capital, known for its art school, Garba and royal heritage.",old:[]}
-});
 
-const MAPMETA={"jaipur": {"z": 11, "x0": 744812, "y0": 442402, "W": 720, "H": 880}, "ahmedabad": {"z": 12, "x0": 1470843, "y0": 910159, "W": 720, "H": 880}, "bengaluru": {"z": 12, "x0": 1500245, "y0": 971912, "W": 720, "H": 880}, "mumbai": {"z": 11, "x0": 736155, "y0": 467523, "W": 720, "H": 880}, "delhi": {"z": 11, "x0": 748863, "y0": 436884, "W": 720, "H": 880}, "chennai": {"z": 12, "x0": 1515767, "y0": 971542, "W": 720, "H": 880}, "vadodara": {"z": 12, "x0": 1474462, "y0": 914895, "W": 720, "H": 880}, "surat": {"z": 11, "x0": 736057, "y0": 460714, "W": 720, "H": 880}};
+
+
+
+
+
+const MAPMETA=MUSAFIR.pick("map");
 const wxp=(lng,z)=>(lng+180)/360*256*2**z, wyp=(lat,z)=>{const s=Math.sin(lat*Math.PI/180);return (0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*256*2**z};
 const MAPSHORT={csmt:"CSMT",csmvs:"CSMVS Museum",vidhana:"Vidhana Soudha",govtmuseum:"Govt Museum",vitm:"Visvesvaraya Museum",ngma:"NGMA",mahabalipuram:"Mahabalipuram"};
 function mapHTML(cid,picks){
@@ -820,7 +730,7 @@ function mapHTML(cid,picks){
     const L=lab[p.id];if(L)labels+=`<span class="mlbl ${L.r?"r":"l"}" style="${L.r?"left":"right"}:${L.r?q.x+2.6:100-q.x+2.6}%;top:${q.y}%">${esc(L.name)}</span>`});
   const pk=picks.map(i=>findPlace(cid,i)).filter(Boolean).map(pos);
   const route=pk.length>1?`<svg class="mroute" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="${pk.map(q=>`${q.x},${q.y}`).join(" ")}"/></svg>`:"";
-  const zs=MZ[cid]||{z:1,x:0,y:0};return `<div class="mapimg zoomable${zs.z>1.01?" zoomed":""}" data-mz="${cid}" style="aspect-ratio:${m.W}/${m.H}"><div class="mz-in" style="--z:${zs.z};transform:translate(${zs.x}px,${zs.y}px) scale(${zs.z})"><img class="mapbase" src="/photos/${id}" alt="Map of ${esc(c.name)}" loading="lazy" draggable="false">${route}${pins}${labels}</div><div class="im-zoom"><button class="round sm" aria-label="Zoom in" data-act="mzZoom" data-arg="in">${ic("plus",16)}</button><button class="round sm" aria-label="Zoom out" data-act="mzZoom" data-arg="out">${ic("minus",16)}</button><button class="round sm mz-reset" aria-label="Reset map" data-act="mzZoom" data-arg="reset" ${zs.z>1.01?"":"hidden"}>${ic("x",15)}</button></div></div><p class="credit" style="margin-top:2px">Map data © OpenStreetMap contributors · Wikimedia Maps</p>`;
+  const zs=MZ[cid]||{z:1,x:0,y:0};return `<div class="mapimg zoomable${zs.z>1.01?" zoomed":""}" data-mz="${cid}" style="aspect-ratio:${m.W}/${m.H}"><div class="mz-in" style="--z:${zs.z};transform:translate(${zs.x}px,${zs.y}px) scale(${zs.z})"><img class="mapbase" src="${photoURL(id)}" alt="Map of ${esc(c.name)}" loading="lazy" draggable="false">${route}${pins}${labels}</div><div class="im-zoom"><button class="round sm" aria-label="Zoom in" data-act="mzZoom" data-arg="in">${ic("plus",16)}</button><button class="round sm" aria-label="Zoom out" data-act="mzZoom" data-arg="out">${ic("minus",16)}</button><button class="round sm mz-reset" aria-label="Reset map" data-act="mzZoom" data-arg="reset" ${zs.z>1.01?"":"hidden"}>${ic("x",15)}</button></div></div><p class="credit" style="margin-top:2px">Map data © OpenStreetMap contributors · Wikimedia Maps</p>`;
 }
 function weatherChart(cid){
   const cl=CITYINFO[cid].clim;const m=new Date().getMonth();const W=340,H=150,top=16,bot=24,sc=v=>top+(46-v)/46*(H-top-bot);const bw=18,gap=(W-12*bw)/11;
@@ -886,14 +796,11 @@ function viewSaved(){
   ${list.length?`<div class="rows">${list.map(item).join("")}</div>`:`<div class="empty">${EMPTY_ART}<p class="h2">Nothing saved yet</p><p class="muted small" style="max-width:32ch">Tap the bookmark on any place, dish or restaurant to keep it here.</p></div>`}`;
 }
 /* ================= Explore: universal search, UNESCO and the discovery feed ================= */
-const UNESCO={"jaipur:amber":["Hill Forts of Rajasthan",2013],"jaipur:jantar":["The Jantar Mantar, Jaipur",2010],"jaipur:hawa":["Jaipur City, Rajasthan",2019],"jaipur:citypalace":["Jaipur City, Rajasthan",2019],"jaipur:johari":["Jaipur City, Rajasthan",2019],
- "ahmedabad:sidi":["Historic City of Ahmedabad",2017],"ahmedabad:bhadra":["Historic City of Ahmedabad",2017],"ahmedabad:walk":["Historic City of Ahmedabad",2017]};
-Object.assign(UNESCO,window.__U12||{});
-Object.assign(UNESCO,{"vadodara:champaner":["Champaner-Pavagadh Archaeological Park",2004]});
+const UNESCO=MUSAFIR.unesco;
 
-Object.assign(UNESCO,{"mumbai:rajabai":["Victorian Gothic and Art Deco Ensembles of Mumbai",2018],
- "ahmedabad:jamamasjid":["Historic City of Ahmedabad",2017],"ahmedabad:teendarwaza":["Historic City of Ahmedabad",2017],"ahmedabad:ranirupmati":["Historic City of Ahmedabad",2017],"ahmedabad:ahmadshah":["Historic City of Ahmedabad",2017],"ahmedabad:ranisipri":["Historic City of Ahmedabad",2017],"ahmedabad:sidibashir":["Historic City of Ahmedabad",2017],
- "jaipur:govinddevji":["Jaipur City, Rajasthan",2019],"jaipur:isarlat":["Jaipur City, Rajasthan",2019],"jaipur:tripolia":["Jaipur City, Rajasthan",2019]});
+
+
+
 const isUnesco=(c,id)=>!!UNESCO[c+":"+id];
 const allPlaces=()=>Object.values(DATA).flatMap(c=>c.places.map(p=>[c.id,p]));
 const byRank=(a,b)=>rankVal(b[1])-rankVal(a[1]);
@@ -902,16 +809,7 @@ const pls=list=>list.map(([c,id])=>PL(c,id)).filter(Boolean);
 const DREF=(c,name)=>{const i=DATA[c].dishes.findIndex(d=>d.name.toLowerCase().startsWith(name.toLowerCase()));return i>=0?[c,i]:null};
 const drefs=list=>list.map(([c,n])=>DREF(c,n)).filter(Boolean);
 const thingsToDo=c=>{const d=DATA[c];const must=d.places.filter(p=>p.must),act=d.places.filter(p=>!p.must&&["experiences","markets","nightlife","nature"].includes(p.cat)),rest=d.places.filter(p=>!p.must&&!act.includes(p));return [...must,...act,...rest].slice(0,12).map(p=>[c,p])};
-const CITY_INTRO={
- jaipur:["Jaipur was planned in 1727 by Maharaja Sawai Jai Singh II, one of India's first planned cities, laid out in a grid of bazaars and painted pink in 1876 to welcome the Prince of Wales.","The old city is a UNESCO World Heritage Site. Give yourself one day for the forts of Amer, Jaigarh and Nahargarh on the hills to the north, and another for the walled city's palaces, observatory and bazaars. Evenings are for rooftop dinners and Raj Mandir cinema. October to March is the best time to visit; summers are fierce."],
- ahmedabad:["Founded in 1411 by Sultan Ahmed Shah on the Sabarmati river, Ahmedabad became India's first UNESCO World Heritage City in 2017.","The old city is a maze of pols, gated neighbourhoods of carved wooden houses, and its mosques mix Hindu, Jain and Islamic design. Gandhi built his ashram here, and modern masters like Le Corbusier, Louis Kahn and B.V. Doshi left buildings that architects travel to see. It's mostly vegetarian, and the food is sweet, tangy and cheap."],
- mumbai:["Mumbai grew from seven fishing islands joined by land reclamation into India's richest city, home to Bollywood, the stock exchange and twenty million people.","South Mumbai holds the Victorian Gothic and Art Deco buildings that UNESCO recognises, plus the Gateway of India and the ferry to Elephanta's cave temples. Go north for Bandra's sea face and street art, Juhu's beach and the Vipassana Pagoda. The monsoon from June to September is dramatic but wet; winter is the most comfortable time."],
- delhi:["Delhi has been rebuilt at least seven times over a thousand years, so Sultanate ruins, Mughal tombs and Lutyens' avenues sit within a few kilometres of each other.","Spend a day in Old Delhi for the Red Fort, Jama Masjid and the food lanes of Chandni Chowk, and another in New Delhi for Humayun's Tomb, India Gate and the museums. Mehrauli and Hauz Khas hide medieval ruins among cafes. October to March is best; winter mornings can be smoggy."],
- bengaluru:["Bengaluru began as Kempe Gowda's mud fort in 1537 and became a British cantonment, a garden city and finally India's tech capital.","Its charm is in the old neighbourhoods of Basavanagudi and Malleshwaram, where century-old tiffin rooms serve dosa and filter coffee, and in the big green lungs of Lalbagh and Cubbon Park. The weather is mild all year, and the evenings are for its breweries and live music."],
- surat:["Surat was the Mughal Empire's great port, where the English East India Company opened its first Indian trading post in 1612.","Today it cuts most of the world's diamonds and weaves much of India's cloth, but Gujaratis know it for its food: locho for breakfast, ghari on Chandani Padvo, undhiyu all winter and ponk in December. Start at the restored castle and Chauta Bazaar, eat your way through the old city, and end with sunset at Dumas Beach. Dandi, where Gandhi's Salt March ended, is an easy half-day trip."],
- vadodara:["Vadodara, or Baroda, was the capital of the Gaekwads, and Maharaja Sayajirao III turned it into a model city of palaces, gardens, museums and schools.","Spend a morning at Laxmi Vilas Palace and the Fatehsingh Museum's Raja Ravi Varma paintings, an afternoon in Sayaji Baug, and the evening by Sursagar Lake and the old-city bazaars. Take a day trip to the UNESCO site of Champaner-Pavagadh, or further to the Statue of Unity. Come in Navratri for the biggest Garba in Gujarat."],
- chennai:["Chennai, once Madras, grew around Fort St. George, the British East India Company's first major fortress in India, built in 1644.","It is the keeper of Tamil culture: Carnatic music, Bharatanatyam and some of the oldest temples in the country. Mylapore's temple streets, the long Marina beach and the shore temples of Mahabalipuram an hour south make a perfect three days. December brings the music season and the best weather."]
-};
+const CITY_INTRO=MUSAFIR.pick("intro");
 const ART=[
  {id:"x-unesco",tag:"unesco",kicker:"UNESCO",title:"World Heritage India",photo:"p-jaipur-jantar",unesco:1,
   intro:"A UNESCO World Heritage Site is a place the world has agreed is so important to human history or nature that it must be protected for everyone. India has more than 40 of them, from the Taj Mahal to the Western Ghats.",
@@ -987,7 +885,7 @@ const ART=[
   more:"Eat where the queue is longest, choose cooked and hot over cut and raw, and carry small change. Most stalls are cash or UPI only.",
   food:()=>Object.values(DATA).flatMap(cc=>cc.food.filter(f=>f.type==="Street food").map(f=>[cc.id,f]))}
 ];
-["jaipur","ahmedabad","surat","vadodara","mumbai","delhi","bengaluru","chennai"].forEach(c=>{const d=DATA[c];const [i1,i2]=CITY_INTRO[c];
+Object.keys(DATA).filter(c=>CITY_INTRO[c]).forEach(c=>{const d=DATA[c];const [i1,i2]=CITY_INTRO[c];
  ART.push({id:"x-do-"+c,tag:"top",kicker:"Things to do",title:`Things to do in ${d.name}`,photo:cKey(c),intro:i1,more:i2,wiki:`https://en.wikipedia.org/wiki/${d.name}`,items:()=>thingsToDo(c)});
  ART.push({id:"x-dish-"+c,tag:"food",kicker:"Food",title:`${d.dishes.length} dishes to eat in ${d.name}`,photo:dKey(c,0),intro:`The dishes ${d.name} is known for, from breakfast to late night, with ${d.food.length} places to eat them.`,more:`Each dish below links to the restaurants and stalls known for it. Many of the best are cash-only, open early or sell out by afternoon, so check the hours. Vegetarian dishes are marked with a green dot.`,dishes:c})});
 const EXC=ART;
@@ -1171,7 +1069,7 @@ function ticketBlock(cid,p){const key=cid+":"+p.id,c=DATA[cid];
     ${on?`<a class="btn block tix-btn" href="${on[1]}" target="_blank" rel="noopener">${ic("ticket",17)} ${esc(on[0])}</a>`:`<a class="link" href="https://www.google.com/search?q=${encodeURIComponent(p.name+" "+c.name+" official tickets")}" target="_blank" rel="noopener">Check for official online tickets ${ic("arrow",14)}</a>`}</span></div>`}
 function miniMap(cid,p){const m=MAPMETA[cid],id=PH["map-"+cid];if(!m||!id)return"";
   const fx=(wxp(p.lng,m.z)*2-m.x0)/m.W,fy=(wyp(p.lat,m.z)*2-m.y0)/m.H;if(fx<0.03||fx>0.97||fy<0.03||fy>0.97)return"";
-  const S=2.4;return `<div class="minimap" role="img" aria-label="${esc(p.name)} on the map of ${esc(DATA[cid].name)}"><img class="mapbase" src="/photos/${id}" alt="" style="inset:auto;width:${S*100}%;height:auto;left:calc(50% - ${(fx*S*100).toFixed(2)}%);top:50%;margin-top:-${(fy*S*100*m.H/m.W).toFixed(2)}%"><span class="mpin on mm-pin">${ic("pin",13)}</span></div>`}
+  const S=2.4;return `<div class="minimap" role="img" aria-label="${esc(p.name)} on the map of ${esc(DATA[cid].name)}"><img class="mapbase" src="${photoURL(id)}" alt="" style="inset:auto;width:${S*100}%;height:auto;left:calc(50% - ${(fx*S*100).toFixed(2)}%);top:50%;margin-top:-${(fy*S*100*m.H/m.W).toFixed(2)}%"><span class="mpin on mm-pin">${ic("pin",13)}</span></div>`}
 function placeMore(cid,p){const c=DATA[cid];const mm=miniMap(cid,p);
   const wiki=`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(p.name+" "+c.name)}`;
   return `<div class="morebox"><p>${esc(p.desc)}</p><div class="more-wrap"><div class="more-in">
