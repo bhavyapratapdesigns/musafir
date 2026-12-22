@@ -5,7 +5,8 @@ Musafir is Bhavya's India-first city guide and trip planner. Read this before ch
 ## What it is
 - A personal, "made for you" city guide and day planner for Indian cities. It is not social, has no login, does no bookings and uses no AI inside the app (no running cost).
 - **Mobile only** (iPhone and Android). It ships first as an installable web app (PWA) on Netlify, and later gets wrapped with Capacitor for the Play Store and App Store.
-- Everything is static: plain HTML, CSS and JavaScript, with no framework and no build step. The site is the `public/` folder.
+- **It is an online app.** City data is not built into the app: `public/js/boot.js` fetches `public/data/index.json` and every live city's `public/data/cities/<id>.json` when the app opens, then starts the app. The offline worker keeps the last copy, so trips and visited cities still open offline.
+- Plain HTML, CSS and JavaScript, with no framework and no build step. The site is the `public/` folder.
 - The user's own data (profile, saved items, trips) stays in the phone's `localStorage` (keys `musafir.v1`, `musafir.theme`, `musafir-avatar`).
 
 ## The look is final: "T4 / rang"
@@ -24,22 +25,34 @@ Bhavya chose T4 as the final design. Keep every new screen consistent with it.
 public/
   index.html                 app shell, fonts, PWA tags, script order
   css/app.css                all styles (see the cascade above)
-  js/data.js                 city data: CATS, INTERESTS, DATA (+ XDATA extras, Surat/Vadodara), planner settings
-  js/photos.js               PHOTOS: key -> {file, credit, src}; files live in public/photos/
+  js/boot.js                 fetches /data (index + live cities; drafts too with ?preview), builds window.MUSAFIR, loads the app scripts
+  js/data.js                 shared settings: CATS, INTERESTS, GROUPS, PACES, BUDGETS…; DATA comes from MUSAFIR.data
+  data/index.json            every city: id, name, state, status (live | draft | soon), India-map pin, native name
+  data/cities/<id>.json      one city: city (places, food, dishes, phrases, tips), info, history, intro, map, unesco, native, photos
   js/app.js                  state (S, UI), render(), every view*, planner (generate/scheduleDay), actions (A)
   js/01-native-names.js      native-script city names (BZ_LOCAL)
   js/02-cards-and-splash.js  T4 photo cards (rgCard), rolling logo (mzRoll), splash
   js/03-trip-and-city.js     trip header photo, explore-city bar, city cover choices
   js/04-profile.js           profile screen: photo, name, collapsible sections
   js/05-onboarding-and-nav.js cinematic onboarding, gliding nav pill
-  photos/                    one .jpg per photo key (max 1400px wide; maps 1800px)
+  photos/                    local photos for the first 8 cities and the city maps; newer photos are Wikimedia URLs
   sw.js, manifest.webmanifest, icons/
+content/                     the content robot (see below)
+.github/workflows/content.yml runs the robot on GitHub
 docs/CONTENT-GUIDE.md        how to add cities, places, food, dishes, articles and photos
 ```
 How it works:
 - `render()` rebuilds `#app` from the view map (`home, explore, list (Plans), trips, trip, city, plan, saved, me, alerts, collection, onboard`). Clicks are delegated through `data-act` / `data-arg` to `A[act]`.
 - The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `05-…` and give them the next number.
-- Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
+- Photos: `PH[key]` is a file name in /photos or a full URL; always go through `photoURL()`. Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
+
+## Content robot (content/)
+- `content/cities.json` is the list of cities. `auto:false` = hand-written city (Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara): never rewrite its text; the robot only adds missing photos.
+- `content/fetch.py` (needs internet, runs on GitHub) pulls Wikivoyage listings, Wikidata, Wikipedia summaries and page views, Commons photo credits, OpenStreetMap hours/locations, Open-Meteo climate and an OSM map image into `content/raw/<id>.json` (kept on the `raw-data` branch).
+- `content/build.py` (offline) turns raw into the app format: 30 places (6 must-see, up to 10 gems), 20 food spots, 10 dishes, phrases from `content/phrasebooks.json`, tips, facts, history, climate, map. Restaurant photos use the dish they are known for.
+- `content/overrides/<id>.json` corrects any automatic city (fix a field, hide an entry with null, add entries). Prefer overrides over editing the built JSON, which the robot regenerates.
+- To add cities: add them to `cities.json` (status draft), list their ids in `content/requests.txt`, push. The robot runs, commits the city files; check with `?preview`, then set status live. It also refreshes every Monday.
+- Home features (Top 10, food guide, gems, 2-day plan) and Explore articles (Things to do, dishes) are generated for every city in `app.js`; hand-written ones win.
 
 ## Rules
 - Test at 390×844 (and 360 wide) in light and dark mode before you finish. Every tap target must be at least 44px, and inputs must use a font size of at least 16px so iOS doesn't zoom.
@@ -51,6 +64,6 @@ How it works:
 - **Phase 1.5:** start it only when Bhavya says "go ahead with phase 1.5". It adds 5 more places and 5 more restaurants per city, plus a route map in the trip view.
 - Content target per city: 20 famous sites, 10 hidden gems, 20 restaurants, and 10 local dishes (each with 3–4 places to try them).
 - Next cities: Varanasi, Amritsar, Indore, Pune, Hyderabad, Panjim, Kolkata, Udaipur, Jaisalmer, Jodhpur. Live now: Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara.
-- Content pipeline (planned): a Google Sheet (tabs: Cities, Places, Food, Dishes, Articles; each city marked draft or live), plus a script that turns it into the data files. City data currently lives in `js/data.js`. Moving it to per-city JSON generated from the sheet is the next technical step.
+- Coverage plan: all tier-1 cities plus the big tourist cities. Wave 1 (drafts): Kolkata, Hyderabad, Pune, Varanasi, Amritsar, Udaipur, Jodhpur, Jaisalmer, Indore, Goa (Panjim). Wave 2: Agra, Rishikesh, Lucknow, Mysuru, Kochi, Shimla, Darjeeling, Madurai, Puducherry, Bhubaneswar and more.
 - Known open issues: some places and dishes still lack photos; the Plans page cards use the older style; the trip-card "Delete" link placement needs fixing; the sepia Surat photo in Featured needs replacing; the menu highlights Home while the profile screen is open.
 - The app icon (a mango M on rani pink) is a placeholder until the logo symbol is final.

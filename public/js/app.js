@@ -425,6 +425,15 @@ const FEATURED=[
  {id:"plan-surat",type:"plan",city:"surat",days:2,kicker:"Ready-made itinerary",title:"Surat in 2 days",desc:"The castle and old city on day one, Dumas beach and Rander on day two.",photo:"p-surat-castle"},
  {id:"gems-jaipur",type:"gems",city:"jaipur",kicker:"Beyond the must-sees",title:"Jaipur beyond the forts",desc:"A stepwell, a painted gate and a Correa arts centre.",photo:"p-jaipur-panna"}
 ];
+/* Automatic Home features: every city gets a Top 10, food guide, hidden-gems and 2-day plan card unless one is hand-written. */
+Object.keys(DATA).forEach(c=>{const d=DATA[c];const has=t=>FEATURED.some(f=>f.city===c&&f.type===t);
+  const firstPh=list=>{const p=list.find(p=>PH[pKey(c,p.id)]);return p?pKey(c,p.id):cKey(c)};
+  const must=d.places.filter(p=>p.must),gems=d.places.filter(p=>p.gem),top=d.places.slice().sort((a,b)=>(b.must?2:b.gem?1:0)-(a.must?2:a.gem?1:0)).slice(0,10);
+  if(!has("top")&&top.length>=5)FEATURED.push({id:"top-"+c,type:"top",city:c,kicker:"Top 10",title:`The 10 places to see in ${d.name}`,desc:top.slice(0,3).map(p=>p.name).join(", ")+" and more.",photo:firstPh(must.length?must:top)});
+  if(!has("food")&&d.dishes.length)FEATURED.push({id:"food-"+c,type:"food",city:c,kicker:"Food guide",title:`What to eat in ${d.name}`,desc:d.dishes.slice(0,3).map(x=>x.name).join(", ")+", and where to find them.",photo:PH[dKey(c,0)]?dKey(c,0):cKey(c)});
+  if(!has("gems")&&gems.length>=4)FEATURED.push({id:"gems-"+c,type:"gems",city:c,kicker:"Beyond the must-sees",title:`${d.name}'s quieter corners`,desc:`${gems.length} places most visitors miss, from ${gems[0].name} to ${gems[gems.length-1].name}.`,photo:firstPh(gems)});
+  if(!has("plan")&&d.places.length>=8)FEATURED.push({id:"plan-"+c,type:"plan",city:c,days:2,kicker:"Ready-made itinerary",title:`${d.name} in 2 days`,desc:`The big sights on day one, ${d.name}'s neighbourhoods and food on day two.`,photo:cKey(c)});
+});
 const FEED_ORDER=(()=>{const a=FEATURED.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a})();
 const FEAT_TONE={top:"coral",plan:"sage",gems:"butter",food:"peach"};
 function artFor(k){const s=k.split("-");if(s[0]==="p"){const p=findPlace(s[1],s.slice(2).join("-"));return p?p.cat:"heritage"}if(s[0]==="d")return dishArt(s[2]);if(s[0]==="city")return "city-"+s[1];return "food"}
@@ -1105,7 +1114,7 @@ function sheetDish(cid,i){
   return `<div class="grab"></div>${ph(k,dishArt(i),"sheet-img",photoBtn(k))}
   <div class="stack-s"><div><span class="tag t-${d.veg?"sage":"peach"}">${d.veg?"Vegetarian":"Non-vegetarian"}</span></div><h2 class="h1">${esc(d.name)}</h2><p class="muted small">A ${esc(DATA[cid].name)} speciality</p></div>
   ${moreBox(d.desc,d.more)}
-  ${where.length?`<section class="stack-s"><h3 class="h2" style="font-size:1.2rem">Where to try it</h3><span class="small muted">${where.length} place${where.length>1?"s":""} in ${esc(DATA[cid].name)} known for it</span><div class="rows">${where.map(f=>foodRow(cid,f)).join("")}</div></section>`:`<div class="tip">${ic("utensils",16)}<span>Try it at ${esc(d.where)}.</span></div>`}
+  ${where.length?`<section class="stack-s"><h3 class="h2" style="font-size:1.2rem">Where to try it</h3><span class="small muted">${where.length} place${where.length>1?"s":""} in ${esc(DATA[cid].name)} known for it</span><div class="rows">${where.map(f=>foodRow(cid,f)).join("")}</div></section>`:d.where?`<div class="tip">${ic("utensils",16)}<span>Try it at ${esc(d.where)}.</span></div>`:`<div class="tip">${ic("utensils",16)}<span>Most local eateries in ${esc(DATA[cid].name)} serve it, so just ask for it by name.</span></div>`}
   <button class="btn soft" data-act="toggleSave" data-arg="${cid}:d:${i}">${ic("bookmark",18)} ${sv?"Saved":"Save dish"}</button>${removePhotoLink(k)}`;
 }
 function sheetAdd(){

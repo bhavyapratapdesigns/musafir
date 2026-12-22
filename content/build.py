@@ -373,7 +373,14 @@ def build_city(cfg, raw):
     lead = art.split('\n\n\n')[0] if art else ''
     wvlead = secs.get('_lead', '')
     understand = secs.get('Understand', '')
-    para = lambda t: ' '.join(ln for ln in (t or '').split('\n') if len(ln) > 70)
+    def para(t):
+        t = ' '.join(ln for ln in (t or '').split('\n') if len(ln) > 70)
+        if '|' in t[:160]:
+            t = t.rsplit('|', 1)[1] if t.count('|') < 6 else t
+            i = t.find(cfg['name'])
+            if 0 < i < 90:
+                t = t[i:]
+        return t.strip()
     intro2 = [short(para(wvlead) or lead, 260), short(para(understand) or lead[300:], 420)]
     intro2 = [re.sub(r'^(right|left|thumb|upright|center|frameless)\s+', '', x) for x in intro2]
     hist_txt = ''
@@ -426,7 +433,7 @@ def build_city(cfg, raw):
     if raw.get('map'):
         photos[f'map-{cid}'] = {'file': f'map-{cid}.jpg', 'credit': '© OpenStreetMap contributors, © CARTO', 'src': 'https://www.openstreetmap.org/copyright'}
 
-    city = {'id': cid, 'name': cfg['name'], 'state': cfg['state'], 'tag': tag, 'intro': short(wvlead or lead, 200),
+    city = {'id': cid, 'name': cfg['name'], 'state': cfg['state'], 'tag': tag, 'intro': short(para(wvlead) or lead, 200),
             'lang': cfg.get('lang', 'hi'), 'langName': pb['name'], 'places': places, 'food': food, 'dishes': dishes,
             'phrases': pb['phrases'], 'tips': tips[:5]}
     out = {'id': cid, 'auto': True, 'built': raw.get('fetched'), 'city': city,
@@ -437,6 +444,58 @@ def build_city(cfg, raw):
            'intro': intro2, 'map': raw.get('map'), 'unesco': unesco, 'native': NATIVE.get(cid) or cfg.get('native'),
            'photos': {k: v for k, v in photos.items() if v}}
     return apply_overrides(out, cid)
+
+
+def fill_gaps(cfg, raw, path):
+    """Hand-written city: keep every word, only add photos that are missing (places, dishes, food via its dish)."""
+    out = json.load(open(path, encoding='utf-8'))
+    cid, C, P = cfg['id'], out['city'], out['photos']
+    summaries = raw.get('summaries', {})
+    norm = lambda t: re.sub(r'[^a-z0-9]', '', re.sub(r'\s*\(.*?\)', '', (t or '').lower()))
+    pool = []   # (normalised name, lat, lng, image)
+    for a in raw.get('around', []):
+        pool.append((norm(a['name']), a['lat'], a['lng'], a.get('image', '')))
+    for l in raw.get('listings', []):
+        if l.get('image'):
+            pool.append((norm(l['name']), _f(l['lat']), _f(l['lng']), l['image']))
+    for t, sm in summaries.items():
+        if sm.get('image') and sm.get('type') != 'disambiguation':
+            pool.append((norm(t), None, None, sm['image']))
+    added = 0
+    for p in C['places']:
+        k = f'p-{cid}-{p["id"]}'
+        if k in P:
+            continue
+        n = norm(p['name'])
+        best = None
+        for pn, la, ln, img in pool:
+            if not img or not pn:
+                continue
+            same = pn == n or (len(n) > 6 and (pn.startswith(n) or n.startswith(pn)))
+            near = la is not None and _dist({'lat': la, 'lng': ln}, p) < 0.25
+            if same and (la is None or near or _dist({'lat': la, 'lng': ln}, p) < 3):
+                best = img; break
+        ph = photo_for(raw, best) if best else None
+        if ph:
+            P[k] = ph; added += 1
+    dish_ph = {}
+    for i, d in enumerate(C['dishes']):
+        k = f'd-{cid}-{i}'
+        if k in P:
+            dish_ph[d['name'].lower()] = P[k]; continue
+        n = norm(d['name'].split('&')[0])
+        hit = next((sm['image'] for t, sm in summaries.items() if sm.get('image') and norm(t) == n), None)
+        ph = photo_for(raw, hit) if hit else None
+        if ph:
+            P[k] = ph; dish_ph[d['name'].lower()] = ph; added += 1
+    for f in C['food']:
+        k = f'f-{cid}-{f["id"]}'
+        if k in P:
+            continue
+        for dn, ph in dish_ph.items():
+            if dn.split()[0] in (f.get('dish') or '').lower():
+                P[k] = ph; added += 1; break
+    return out, added
 
 
 def apply_overrides(out, cid):
@@ -529,12 +588,17 @@ def main(want):
         cid = cfg['id']
         if want and cid not in want:
             continue
-        if not cfg.get('auto', True):
-            continue
         rp = os.path.join(ROOT, 'raw', f'{cid}.json')
         if not os.path.exists(rp):
             continue
         raw = json.load(open(rp, encoding='utf-8'))
+        if not cfg.get('auto', True):
+            path = os.path.join(PUB, 'data', 'cities', f'{cid}.json')
+            if os.path.exists(path):
+                out, added = fill_gaps(cfg, raw, path)
+                json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+                print(f'{cid}: hand-written, {added} missing photos added')
+            continue
         out = build_city(cfg, raw)
         c = out['city']
         print(f'{cid}: {len(c["places"])} places ({sum(1 for p in c["places"] if p.get("gem"))} gems), {len(c["food"])} food, '

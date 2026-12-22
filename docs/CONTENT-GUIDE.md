@@ -1,21 +1,34 @@
 # Adding content to Musafir
 
-All content lives in two files plus the photos folder:
-- `public/js/data.js`: cities, places, restaurants and dishes.
-- `public/js/photos.js`: which photo goes with what, plus its credit.
-- `public/photos/`: the image files.
+## The easy way: the content robot
+Musafir builds cities automatically from free, open sources (Wikivoyage, Wikipedia, Wikidata, Wikimedia Commons, OpenStreetMap and Open-Meteo). No AI, no cost.
 
-The easiest way to make a change is to open the project in Claude Code and ask, for example: "Add Kanota Fort to Jaipur as a hidden gem, open 9am–6pm, takes 90 minutes, with this photo." The steps below explain what it does, in case you want to edit by hand.
+**Add a city**
+1. Open `content/cities.json` on GitHub and copy one of the draft entries, for example Udaipur. Change the id, name, state, the city centre (`lat`, `lng`), the Wikivoyage page name (`wv`), the Wikipedia page (`wp`), the regional cuisine article (`cuisine`), the language (`lang`) and a few `regionWords`. Keep `"status":"draft"`.
+2. Put the new id on its own line in `content/requests.txt` and commit.
+3. GitHub's robot runs (Actions tab), usually for 20–60 minutes. It saves the city file and a map image.
+4. Open your site with `?preview` at the end of the address to see draft cities. If it looks good, change the city's status to `"live"`.
+
+**Fix something the robot got wrong:** create `content/overrides/<city>.json`, for example:
+```json
+{"places": {"assemblyhouse": null, "howrahbridge": {"tip": "Walk across at sunrise, when the flower market below is busiest."}},
+ "city": {"tag": "Trams, Durga Puja and the best sweets in India"}}
+```
+`null` hides an entry. Anything else replaces just those fields. The robot applies overrides every time it rebuilds.
+
+**Fill missing photos in the hand-written cities:** put their ids in `content/requests.txt` and commit. The robot only adds photos and never changes your text.
+
+## By hand (the first 8 cities)
+The hand-written cities live in `public/data/cities/<city>.json` and are never overwritten by the robot.
 
 ## A place
-Inside the city's `places:[ ... ]` list in `data.js`, add one line shaped like the others:
+Inside the city's `places` list in its JSON file, add one entry shaped like the others (JSON needs quotes around every name):
 ```js
-{id:"kanota",name:"Kanota Fort",cat:"heritage",area:"Kanota",lat:26.8156,lng:75.9531,open:"09:00",close:"18:00",dur:90,best:"afternoon",price:2,gem:1,fit:ALL,desc:"Quiet 18th-century fort east of the city, often used as a film location.",tip:"Combine it with a drive along Agra Road."},
+{"id":"kanota","name":"Kanota Fort","cat":"heritage","area":"Kanota","lat":26.8156,"lng":75.9531,"open":"09:00","close":"18:00","dur":90,"best":"afternoon","price":2,"gem":1,"fee":0,"fit":["solo","couple","family","friends","business"],"desc":"Quiet 18th-century fort east of the city, often used as a film location.","tip":"Combine it with a drive along Agra Road."}
 ```
 - `cat` is one of: heritage, markets, nature, art, spiritual, experiences, nightlife.
 - `dur` is the visit length in minutes. `best` is morning, afternoon, sunset or evening. `price` is 1 to 3 (₹ to ₹₹₹).
 - Add `must:1` for a famous must-see, or `gem:1` for a hidden gem.
-- Some cities list extra places in a shorter form, `_P("id","Name","cat","Area",lat,lng,"open","close",…)` inside `XDATA`. Either form works; copy whichever the neighbouring lines use.
 - The planner, maps, Top 10, search and Explore pick the place up automatically.
 
 ## A restaurant or stall
@@ -27,9 +40,9 @@ Add it to the city's `dishes:[ ... ]` list. The photo key is `d-<city>-<position
 ## A photo
 1. Use a bright, sharp photo with the subject in the centre, about 1400px wide, saved as .jpg. Wikimedia Commons or your own photos are fine.
 2. Name the file after its key and put it in `public/photos/`, for example `p-jaipur-kanota.jpg`.
-3. Add a line to `photos.js`:
-```js
- "p-jaipur-kanota":{"file":"p-jaipur-kanota.jpg","credit":"Your Name","src":""},
+3. Add it to the `photos` section of the city's JSON file (a full https link to a photo also works as `"url"`):
+```json
+"p-jaipur-kanota":{"file":"p-jaipur-kanota.jpg","credit":"Your Name","src":""}
 ```
 Keys follow these patterns:
 - `city-<city>` for a city cover;
@@ -39,19 +52,16 @@ Keys follow these patterns:
 - `map-<city>` for a city map.
 
 ## A new city
-Copy an existing city block in `data.js` (Surat is a good template), and give it a new `id`, name, state, intro, places, food and dishes. Aim for:
+Use the robot (above). To write one entirely by hand, copy an existing city file and add the city to `public/data/index.json`. Aim for:
 - 20 famous places;
 - 10 hidden gems;
 - 20 restaurants;
 - 10 dishes, each with 3–4 places to try it.
 
-Add a cover photo `city-<id>.jpg` and its line in `photos.js`. The city's dot on the India map turns "ready" automatically.
+
 
 ## An Explore article
 Articles are the `ART` list in `public/js/app.js`. Each one has a title, kicker (Top 10, Food guide, …), cover photo key, intro and its list of places or dishes. Copy an existing article and edit it.
 
-## Coming next: the Google Sheet
-The plan is to manage all of this from one Google Sheet, with tabs for Cities, Places, Food, Dishes and Articles and a draft or live switch per city. A script will turn the sheet into these data files, so adding content becomes filling in rows. Ask Claude Code to "set up the Google Sheet content pipeline" when you're ready.
-
 ## After any change
-Push to GitHub and Netlify publishes it within a minute. If you changed app files, bump `VERSION` in `public/sw.js` so installed copies refresh.
+Push to GitHub and Netlify publishes it within a minute. City data updates reach phones the next time they open the app. If you changed app files (HTML, CSS, JS), bump `VERSION` in `public/sw.js` so installed copies refresh.

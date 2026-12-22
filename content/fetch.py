@@ -443,6 +443,14 @@ def fetch_city(cfg):
     titles += [e['enwiki'] for e in raw['entities'].values() if e['enwiki']]
     titles += links
     titles += [l['wikipedia'] for l in listings if l.get('wikipedia')]
+    # hand-written cities: also look up their own places and dishes so missing photos can be filled
+    own = os.path.join(ROOT, '..', 'public', 'data', 'cities', f'{cid}.json')
+    if os.path.exists(own) and not cfg.get('auto', True):
+        oc = json.load(open(own, encoding='utf-8'))['city']
+        raw['own_names'] = [p['name'] for p in oc['places']] + [d['name'] for d in oc['dishes']]
+        for n in raw['own_names']:
+            base = re.sub(r'\s*\(.*?\)|,.*$', '', n).strip()
+            titles += [base, f'{base}, {cfg["name"]}', f'{base} ({cfg["name"]})']
     titles = list(dict.fromkeys(titles))
     raw['summaries'] = wp_summaries(titles)
     raw['pageviews'] = wp_pageviews(titles)
