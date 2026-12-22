@@ -56,7 +56,14 @@ def wv_wikitext(title):
 def clean(s):
     if s is None:
         return ''
-    s = mwp.parse(str(s)).strip_code()
+    code = mwp.parse(str(s))
+    for l in code.filter_wikilinks(recursive=False):
+        if str(l.title).strip().lower().startswith(('file:', 'image:', 'category:')):
+            try:
+                code.remove(l)
+            except ValueError:
+                pass
+    s = code.strip_code()
     return re.sub(r'\s+', ' ', s).strip()
 
 
@@ -277,15 +284,52 @@ def file_from_url(u):
 
 
 # ---------------- OSM / climate / map ----------------
+OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']
+
+
+def overpass(q):
+    for i in range(4):
+        try:
+            r = S.post(OVERPASS[i % 2], data={'data': q}, timeout=150)
+            if r.status_code == 200:
+                return r.json().get('elements', [])
+        except Exception as e:
+            log('overpass retry', e)
+        time.sleep(10 * (i + 1))
+    return []
+
+
 def osm_hours(lat, lng, km):
     d = km / 111
-    q = f'[out:json][timeout:90];nwr["opening_hours"]["wikidata"]({lat - d},{lng - d},{lat + d},{lng + d});out tags;'
-    try:
-        r = S.post('https://overpass-api.de/api/interpreter', data={'data': q}, timeout=120)
-        return {e['tags']['wikidata']: e['tags'].get('opening_hours', '') for e in r.json().get('elements', []) if 'wikidata' in e.get('tags', {})}
-    except Exception as e:
-        log('overpass failed', e)
-        return {}
+    q = f'[out:json][timeout:120];nwr["opening_hours"]["wikidata"]({lat - d},{lng - d},{lat + d},{lng + d});out tags;'
+    return {e['tags']['wikidata']: e['tags'].get('opening_hours', '') for e in overpass(q) if 'wikidata' in e.get('tags', {})}
+
+
+def osm_locate(listings, lat, lng, km):
+    """Find coordinates (and hours) on OpenStreetMap for listings that have none, matching by name in the city."""
+    need = [l for l in listings if not l.get('lat') and l['kind'] in ('eat', 'drink', 'see', 'do', 'buy')]
+    if not need:
+        return 0
+    d = km / 111
+    q = f'[out:json][timeout:150];nwr["name"]["amenity"~"restaurant|cafe|fast_food|ice_cream|bar|food_court|place_of_worship"]({lat - d},{lng - d},{lat + d},{lng + d});out tags center;'
+    q2 = f'[out:json][timeout:150];nwr["name"]["tourism"]({lat - d},{lng - d},{lat + d},{lng + d});out tags center;'
+    idx = {}
+    for e in overpass(q) + overpass(q2):
+        n = re.sub(r'[^a-z0-9]', '', e['tags'].get('name', '').lower())
+        c = e.get('center') or ({'lat': e['lat'], 'lon': e['lon']} if 'lat' in e else None)
+        if n and c and len(n) > 3:
+            idx.setdefault(n, (c['lat'], c['lon'], e['tags'].get('opening_hours', '')))
+    found = 0
+    for l in need:
+        n = re.sub(r'[^a-z0-9]', '', l['name'].lower())
+        hit = idx.get(n) or next((v for k, v in idx.items() if len(n) > 6 and (k.startswith(n) or n.startswith(k))), None)
+        if hit:
+            l['lat'], l['lng'] = str(hit[0]), str(hit[1])
+            l['osm'] = 1
+            if not l.get('hours') and hit[2]:
+                l['hours'] = hit[2]
+            found += 1
+    return found
 
 
 def climate(lat, lng):
@@ -320,15 +364,18 @@ def city_map(cid, pts):
     cx = (wx(ln0, z) + wx(ln1, z)); cy = (wy(la0, z) + wy(la1, z))   # retina px (x2) centre
     x0, y0 = int(cx - W / 2), int(cy - H / 2)
     img = Image.new('RGB', (W, H), (240, 236, 228))
-    for tx in range(x0 // 512, (x0 + W) // 512 + 1):
-        for ty in range(y0 // 512, (y0 + H) // 512 + 1):
-            url = f'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{tx}/{ty}@2x.png'
+    ok = 0
+    for tx in range(x0 // 256, (x0 + W) // 256 + 1):
+        for ty in range(y0 // 256, (y0 + H) // 256 + 1):
+            url = f'https://tile.openstreetmap.org/{z + 1}/{tx}/{ty}.png'
             try:
                 t = Image.open(io.BytesIO(get(url, tries=3).content)).convert('RGB')
-                img.paste(t, (tx * 512 - x0, ty * 512 - y0))
+                img.paste(t, (tx * 256 - x0, ty * 256 - y0)); ok += 1
             except Exception as e:
                 log('tile failed', url, e)
-            time.sleep(0.1)
+            time.sleep(0.25)
+    if ok < 6:
+        raise RuntimeError('map tiles unavailable')
     os.makedirs(os.path.join(ROOT, '..', 'public', 'photos'), exist_ok=True)
     img.save(os.path.join(ROOT, '..', 'public', 'photos', f'map-{cid}.jpg'), 'JPEG', quality=82, optimize=True, progressive=True)
     return {'z': z, 'x0': x0, 'y0': y0, 'W': W, 'H': H}
@@ -385,14 +432,16 @@ def fetch_city(cfg):
         except Exception as e:
             log('cuisine links failed', art, e)
     links = [l for l in dict.fromkeys(links) if not l.startswith(('List of', 'Cuisine', 'Category'))]
+    links = [l for l in links if len(l) < 40 and not re.search(r'\b(cuisine|culture|history|people|language|state|district|festival|religion|caste|river|dynasty|empire)\b', l, re.I)][:450]
     dishes = dish_filter(links)
     raw['dishes'] = dishes
-    log('dish candidates', len(dishes))
+    raw['dish_links'] = links
+    log('dish candidates', len(links), 'wikidata dishes', len(dishes))
 
     # Wikipedia summaries and page views
     titles = [requests.utils.unquote(p['article'].rsplit('/wiki/', 1)[1]).replace('_', ' ') for p in places]
     titles += [e['enwiki'] for e in raw['entities'].values() if e['enwiki']]
-    titles += list(dishes.keys())
+    titles += links
     titles += [l['wikipedia'] for l in listings if l.get('wikipedia')]
     titles = list(dict.fromkeys(titles))
     raw['summaries'] = wp_summaries(titles)
@@ -402,7 +451,7 @@ def fetch_city(cfg):
     text, cq = wp_plaintext(cfg.get('wp', cfg['name']))
     raw['city_article'] = text[:40000]
     cent = wd_entities([cq]).get(cq, {}) if cq else {}
-    raw['city_wd'] = {'qid': cq, 'population': [v.get('amount') for v in claim(cent, 'P1082') if isinstance(v, dict)][-1:] or [],
+    raw['city_wd'] = {'qid': cq, 'population': [v.get('amount') for v in claim(cent, 'P1082') if isinstance(v, dict)],
                       'inception': [v.get('time') for v in claim(cent, 'P571') if isinstance(v, dict)][:1],
                       'area': [v.get('amount') for v in claim(cent, 'P2046') if isinstance(v, dict)][:1],
                       'nickname': [v.get('text') for v in claim(cent, 'P1449') if isinstance(v, dict) and v.get('language') == 'en']}
@@ -417,6 +466,7 @@ def fetch_city(cfg):
     log('photos', len(raw['commons']))
 
     raw['osm_hours'] = osm_hours(lat, lng, radius)
+    log('located on OSM', osm_locate(listings, lat, lng, radius))
     try:
         raw['climate'] = climate(lat, lng)
     except Exception as e:

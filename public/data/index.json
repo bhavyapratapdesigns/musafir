@@ -10,8 +10,8 @@
     159,
     252
    ],
-   "lat": 26.9669,
-   "lng": 75.8449,
+   "lat": 26.9124,
+   "lng": 75.7873,
    "native": [
     "जयपुर",
     "deva"
@@ -26,8 +26,8 @@
     92,
     341
    ],
-   "lat": 23.061,
-   "lng": 72.5835,
+   "lat": 23.0225,
+   "lng": 72.5714,
    "native": [
     "અમદાવાદ",
     "guj"
@@ -42,8 +42,8 @@
     98,
     430
    ],
-   "lat": 18.9361,
-   "lng": 72.8533,
+   "lat": 18.9388,
+   "lng": 72.8354,
    "native": [
     "मुंबई",
     "deva"
@@ -58,8 +58,8 @@
     189,
     211
    ],
-   "lat": 28.6151,
-   "lng": 77.2282,
+   "lat": 28.6139,
+   "lng": 77.209,
    "native": [
     "दिल्ली",
     "deva"
@@ -74,8 +74,8 @@
     197,
     563
    ],
-   "lat": 12.9728,
-   "lng": 77.587,
+   "lat": 12.9716,
+   "lng": 77.5946,
    "native": [
     "ಬೆಂಗಳೂರು",
     "kn"
@@ -90,11 +90,91 @@
     253,
     560
    ],
-   "lat": 13.0533,
-   "lng": 80.2747,
+   "lat": 13.0827,
+   "lng": 80.2707,
    "native": [
     "சென்னை",
     "ta"
+   ]
+  },
+  {
+   "id": "surat",
+   "name": "Surat",
+   "state": "Gujarat",
+   "status": "live",
+   "pin": [
+    97,
+    383
+   ],
+   "lat": 21.1702,
+   "lng": 72.8311,
+   "native": [
+    "સુરત",
+    "guj"
+   ]
+  },
+  {
+   "id": "vadodara",
+   "name": "Vadodara",
+   "state": "Gujarat",
+   "status": "live",
+   "pin": [
+    105,
+    358
+   ],
+   "lat": 22.3072,
+   "lng": 73.1812,
+   "native": [
+    "વડોદરા",
+    "guj"
+   ]
+  },
+  {
+   "id": "kolkata",
+   "name": "Kolkata",
+   "state": "West Bengal",
+   "status": "draft",
+   "pin": [
+    422,
+    352
+   ],
+   "lat": 22.5726,
+   "lng": 88.3639,
+   "native": [
+    "কলকাতা",
+    "bn"
+   ]
+  },
+  {
+   "id": "hyderabad",
+   "name": "Hyderabad",
+   "state": "Telangana",
+   "status": "soon",
+   "pin": [
+    216,
+    467
+   ],
+   "lat": 17.385,
+   "lng": 78.4867,
+   "native": [
+    "హైదరాబాద్",
+    "te"
+   ]
+  },
+  {
+   "id": "pune",
+   "name": "Pune",
+   "state": "Maharashtra",
+   "status": "soon",
+   "pin": [
+    119,
+    442
+   ],
+   "lat": 18.5204,
+   "lng": 73.8567,
+   "native": [
+    "पुणे",
+    "deva"
    ]
   },
   {
@@ -107,7 +187,11 @@
     289
    ],
    "lat": 25.3176,
-   "lng": 82.9739
+   "lng": 82.9739,
+   "native": [
+    "वाराणसी",
+    "deva"
+   ]
   },
   {
    "id": "amritsar",
@@ -119,22 +203,58 @@
     138
    ],
    "lat": 31.634,
-   "lng": 74.8723
+   "lng": 74.8723,
+   "native": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "pa"
+   ]
   },
   {
-   "id": "surat",
-   "name": "Surat",
-   "state": "Gujarat",
-   "status": "live",
+   "id": "udaipur",
+   "name": "Udaipur",
+   "state": "Rajasthan",
+   "status": "draft",
    "pin": [
-    97,
-    383
+    116,
+    306
    ],
-   "lat": 21.1621,
-   "lng": 72.7933,
+   "lat": 24.5854,
+   "lng": 73.7125,
    "native": [
-    "સુરત",
-    "guj"
+    "उदयपुर",
+    "deva"
+   ]
+  },
+  {
+   "id": "jodhpur",
+   "name": "Jodhpur",
+   "state": "Rajasthan",
+   "status": "soon",
+   "pin": [
+    101,
+    267
+   ],
+   "lat": 26.2389,
+   "lng": 73.0243,
+   "native": [
+    "जोधपुर",
+    "deva"
+   ]
+  },
+  {
+   "id": "jaisalmer",
+   "name": "Jaisalmer",
+   "state": "Rajasthan",
+   "status": "soon",
+   "pin": [
+    57,
+    251
+   ],
+   "lat": 26.9157,
+   "lng": 70.9083,
+   "native": [
+    "जैसलमेर",
+    "deva"
    ]
   },
   {
@@ -147,35 +267,15 @@
     348
    ],
    "lat": 22.7196,
-   "lng": 75.8577
-  },
-  {
-   "id": "pune",
-   "name": "Pune",
-   "state": "Maharashtra",
-   "status": "soon",
-   "pin": [
-    119,
-    442
-   ],
-   "lat": 18.5204,
-   "lng": 73.8567
-  },
-  {
-   "id": "hyderabad",
-   "name": "Hyderabad",
-   "state": "Telangana",
-   "status": "soon",
-   "pin": [
-    216,
-    467
-   ],
-   "lat": 17.385,
-   "lng": 78.4867
+   "lng": 75.8577,
+   "native": [
+    "इंदौर",
+    "deva"
+   ]
   },
   {
    "id": "panjim",
-   "name": "Panjim",
+   "name": "Goa",
    "state": "Goa",
    "status": "soon",
    "pin": [
@@ -183,70 +283,10 @@
     508
    ],
    "lat": 15.4909,
-   "lng": 73.8278
-  },
-  {
-   "id": "kolkata",
-   "name": "Kolkata",
-   "state": "West Bengal",
-   "status": "soon",
-   "pin": [
-    422,
-    352
-   ],
-   "lat": 22.5726,
-   "lng": 88.3639
-  },
-  {
-   "id": "udaipur",
-   "name": "Udaipur",
-   "state": "Rajasthan",
-   "status": "soon",
-   "pin": [
-    116,
-    306
-   ],
-   "lat": 24.5854,
-   "lng": 73.7125
-  },
-  {
-   "id": "jaisalmer",
-   "name": "Jaisalmer",
-   "state": "Rajasthan",
-   "status": "soon",
-   "pin": [
-    57,
-    251
-   ],
-   "lat": 26.9157,
-   "lng": 70.9083
-  },
-  {
-   "id": "jodhpur",
-   "name": "Jodhpur",
-   "state": "Rajasthan",
-   "status": "soon",
-   "pin": [
-    101,
-    267
-   ],
-   "lat": 26.2389,
-   "lng": 73.0243
-  },
-  {
-   "id": "vadodara",
-   "name": "Vadodara",
-   "state": "Gujarat",
-   "status": "live",
-   "pin": [
-    105,
-    358
-   ],
-   "lat": 22.3042,
-   "lng": 73.191,
+   "lng": 73.8278,
    "native": [
-    "વડોદરા",
-    "guj"
+    "गोंय",
+    "deva"
    ]
   }
  ]

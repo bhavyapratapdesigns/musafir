@@ -1266,3 +1266,14 @@ img{-webkit-user-drag:none}
 :root[data-look="rang"] .trip-date input{color:#22183A;color-scheme:light}
 :root[data-look="rang"] .cityhero .round:not(.glass){background:rgba(255,255,255,.92);color:#22183A;box-shadow:none}
 :root[data-look] .round.glass,:root[data-look] .hero .round,:root[data-look] .cityhero .round{background:rgba(255,255,255,.94);color:#22183A;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+/* Scripts for newer cities: native city names and phrasebooks */
+.ch-sub.native.bn{font-family:"Noto Sans Bengali",sans-serif}
+.ch-sub.native.te{font-family:"Noto Sans Telugu",sans-serif}
+.ch-sub.native.pa{font-family:"Noto Sans Gurmukhi",sans-serif}
+.ch-sub.native.ml{font-family:"Noto Sans Malayalam",sans-serif}
+.ch-sub.native.or{font-family:"Noto Sans Oriya",sans-serif}
+.phrase .local.bn{font-family:"Noto Sans Bengali","Nirmala UI",Vrinda,sans-serif}
+.phrase .local.te{font-family:"Noto Sans Telugu","Nirmala UI",Gautami,sans-serif}
+.phrase .local.pa{font-family:"Noto Sans Gurmukhi","Nirmala UI",Raavi,sans-serif}
+.phrase .local.kok,.phrase .local.hi-raj{font-family:var(--deva)}
+.phrase .local.ml{font-family:"Noto Sans Malayalam","Nirmala UI",Kartika,sans-serif}
