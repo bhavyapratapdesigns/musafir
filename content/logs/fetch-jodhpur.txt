@@ -1,5 +1,45 @@
 === jodhpur
 listings 64
 wikidata places 36
-FAILED jodhpur AttributeError("'NoneType' object has no attribute 'json'")
-failed cities: ['jodhpur']
+dish candidates 450 wikidata dishes 10
+summary failed Dahi mein aloo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_mein_aloo: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_mein_aloo
+summary failed Dal Chawal Kutt gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dal_Chawal_Kutt: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dal_Chawal_Kutt
+summary failed Gajar ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ro_saag
+summary failed Gulab Jamun ki Sabzi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Jamun_ki_Sabzi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Jamun_ki_Sabzi
+summary failed Kabuli—Veg layered Pulao gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kabuli%E2%80%94Veg_layered_Pulao: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kabuli%E2%80%94Veg_layered_Pulao
+summary failed Kanda Chhena gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kanda_Chhena: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kanda_Chhena
+summary failed Karela ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Karela_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Karela_ro_saag
+summary failed Kicha ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kicha_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kicha_ro_saag
+summary failed Lacha Pakori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lacha_Pakori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lacha_Pakori
+summary failed Lauki ra Koftey gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lauki_ra_Koftey: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lauki_ra_Koftey
+summary failed Matar ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Matar_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Matar_ro_saag
+summary failed Meethi danamethi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meethi_danamethi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meethi_danamethi
+summary failed Mandore, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandore%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mandore%2C_Jodhpur
+summary failed Gulab Sagar Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Sagar_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Sagar_Lake
+summary failed Gulab Sagar Lake, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Sagar_Lake%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Sagar_Lake%2C_Jodhpur
+summary failed Kailana Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kailana_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kailana_Lake
+summary failed Kailana Lake, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kailana_Lake%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kailana_Lake%2C_Jodhpur
+summary failed Ranisar Padamsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ranisar_Padamsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ranisar_Padamsar
+summary failed Ranisar Padamsar, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ranisar_Padamsar%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ranisar_Padamsar%2C_Jodhpur
+summary failed Baba Ramdev Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Baba_Ramdev_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Baba_Ramdev_Temple
+summary failed Baba Ramdev Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Baba_Ramdev_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Baba_Ramdev_Temple%2C_Jodhpur
+summary failed Ganesh Temple Ratanada gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ganesh_Temple_Ratanada: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ganesh_Temple_Ratanada
+summary failed Ganesh Temple Ratanada, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ganesh_Temple_Ratanada%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ganesh_Temple_Ratanada%2C_Jodhpur
+summary failed Isqkiya Gajanan Ji Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Isqkiya_Gajanan_Ji_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Isqkiya_Gajanan_Ji_Temple
+summary failed Isqkiya Gajanan Ji Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Isqkiya_Gajanan_Ji_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Isqkiya_Gajanan_Ji_Temple%2C_Jodhpur
+summary failed Mahamandir Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir_Temple
+summary failed Mahamandir Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir_Temple%2C_Jodhpur
+summary failed Old city, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_city%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_city%2C_Jodhpur
+summary failed Pal Balaji Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pal_Balaji_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pal_Balaji_Temple
+summary failed Pal Balaji Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pal_Balaji_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pal_Balaji_Temple%2C_Jodhpur
+summary failed Santoshi Mata Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple
+summary failed Santoshi Mata Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple%2C_Jodhpur
+summary failed Rajasthan International Folk Festival, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajasthan_International_Folk_Festival%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajasthan_International_Folk_Festival%2C_Jodhpur
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 6
+photos 339
+saved jodhpur

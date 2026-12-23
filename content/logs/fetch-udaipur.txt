@@ -1,3 +1,53 @@
 === udaipur
-FAILED udaipur AttributeError("'NoneType' object has no attribute 'json'")
-failed cities: ['udaipur']
+listings 114
+wikidata places 55
+dish candidates 450 wikidata dishes 10
+summary failed Dahi mein aloo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_mein_aloo: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_mein_aloo
+summary failed Dal Chawal Kutt gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dal_Chawal_Kutt: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dal_Chawal_Kutt
+summary failed Gajar ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ro_saag
+summary failed Gulab Jamun ki Sabzi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Jamun_ki_Sabzi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gulab_Jamun_ki_Sabzi
+summary failed Kabuli—Veg layered Pulao gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kabuli%E2%80%94Veg_layered_Pulao: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kabuli%E2%80%94Veg_layered_Pulao
+summary failed Kanda Chhena gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kanda_Chhena: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kanda_Chhena
+summary failed Karela ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Karela_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Karela_ro_saag
+summary failed Kicha ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kicha_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kicha_ro_saag
+summary failed Lacha Pakori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lacha_Pakori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lacha_Pakori
+summary failed Lauki ra Koftey gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lauki_ra_Koftey: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lauki_ra_Koftey
+summary failed Matar ro saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Matar_ro_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Matar_ro_saag
+summary failed Meethi danamethi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meethi_danamethi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meethi_danamethi
+summary failed Amar Vilas gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Vilas: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Vilas
+summary failed Amar Vilas, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Vilas%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Vilas%2C_Udaipur
+summary failed Badi Mahal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Mahal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Mahal
+summary failed Badi Mahal, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Mahal%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Mahal%2C_Udaipur
+summary failed Durbar Hall, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Durbar_Hall%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Durbar_Hall%2C_Udaipur
+summary failed Fatehprakash Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fatehprakash_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fatehprakash_Palace
+summary failed Fatehprakash Palace, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fatehprakash_Palace%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fatehprakash_Palace%2C_Udaipur
+summary failed Krishna Vilas gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Vilas: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Vilas
+summary failed Krishna Vilas, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Vilas%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Vilas%2C_Udaipur
+summary failed Manak Mahal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Manak_Mahal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Manak_Mahal
+summary failed Manak Mahal, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Manak_Mahal%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Manak_Mahal%2C_Udaipur
+summary failed Mor Chowk gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mor_Chowk: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mor_Chowk
+summary failed Mor Chowk, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mor_Chowk%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mor_Chowk%2C_Udaipur
+summary failed Rang Bhawan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rang_Bhawan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rang_Bhawan
+summary failed Rang Bhawan, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rang_Bhawan%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rang_Bhawan%2C_Udaipur
+summary failed Sheesh Mahal, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sheesh_Mahal%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sheesh_Mahal%2C_Udaipur
+summary failed Zenana Mahal, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mahal%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mahal%2C_Udaipur
+summary failed Nehru Garden gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nehru_Garden: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nehru_Garden
+summary failed Nehru Garden, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nehru_Garden%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nehru_Garden%2C_Udaipur
+summary failed Aapni Dhani gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aapni_Dhani: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aapni_Dhani
+summary failed Aapni Dhani, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aapni_Dhani%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aapni_Dhani%2C_Udaipur
+summary failed Dharohar Dance Show @ Bagore-ki-Haveli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dharohar_Dance_Show_%40_Bagore-ki-Haveli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dharohar_Dance_Show_%40_Bagore-ki-Haveli
+summary failed Dharohar Dance Show @ Bagore-ki-Haveli, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dharohar_Dance_Show_%40_Bagore-ki-Haveli%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dharohar_Dance_Show_%40_Bagore-ki-Haveli%2C_Udaipur
+summary failed Puppet Show @ Bharatiya Lok Kala Mandal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Puppet_Show_%40_Bharatiya_Lok_Kala_Mandal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Puppet_Show_%40_Bharatiya_Lok_Kala_Mandal
+summary failed Puppet Show @ Bharatiya Lok Kala Mandal, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Puppet_Show_%40_Bharatiya_Lok_Kala_Mandal%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Puppet_Show_%40_Bharatiya_Lok_Kala_Mandal%2C_Udaipur
+summary failed Art of Bicycle Trips gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Art_of_Bicycle_Trips: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Art_of_Bicycle_Trips
+summary failed Art of Bicycle Trips, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Art_of_Bicycle_Trips%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Art_of_Bicycle_Trips%2C_Udaipur
+summary failed Udaipur Ropeway gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Udaipur_Ropeway: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Udaipur_Ropeway
+summary failed Udaipur Ropeway, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Udaipur_Ropeway%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Udaipur_Ropeway%2C_Udaipur
+summary failed Bindaas, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bindaas%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bindaas%2C_Udaipur
+summary failed Princess Trails gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails
+summary failed Princess Trails, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur
+summary failed Animal Aid Unlimited, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur
+located on OSM 13
+photos found at the spot 10
+photos 366
+saved udaipur

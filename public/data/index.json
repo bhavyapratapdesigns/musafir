@@ -149,7 +149,7 @@
    "id": "hyderabad",
    "name": "Hyderabad",
    "state": "Telangana",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     216,
     467
@@ -165,7 +165,7 @@
    "id": "pune",
    "name": "Pune",
    "state": "Maharashtra",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     119,
     442
@@ -197,7 +197,7 @@
    "id": "amritsar",
    "name": "Amritsar",
    "state": "Punjab",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     140,
     138
@@ -229,7 +229,7 @@
    "id": "jodhpur",
    "name": "Jodhpur",
    "state": "Rajasthan",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     101,
     267
@@ -277,7 +277,7 @@
    "id": "panjim",
    "name": "Goa",
    "state": "Goa",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     118,
     508

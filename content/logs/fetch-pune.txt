@@ -2,21 +2,31 @@
 listings 205
 wikidata places 262
 dish candidates 340 wikidata dishes 30
-summary failed Ruby Hall Clinic metro station 'NoneType' object has no attribute 'json'
-summary failed RTO Pune metro station 'NoneType' object has no attribute 'json'
-summary failed Swargate 'NoneType' object has no attribute 'json'
-summary failed Koregaon Park 'NoneType' object has no attribute 'json'
-summary failed Baner Hill 'NoneType' object has no attribute 'json'
-summary failed National War Memorial Southern Command 'NoneType' object has no attribute 'json'
-summary failed Garnish (food) 'NoneType' object has no attribute 'json'
-summary failed Gas stove 'NoneType' object has no attribute 'json'
-summary failed Geography of Maharashtra 'NoneType' object has no attribute 'json'
-summary failed Goat meat 'NoneType' object has no attribute 'json'
-summary failed Gongura 'NoneType' object has no attribute 'json'
-summary failed Sociology of food 'NoneType' object has no attribute 'json'
-summary failed Solkadhi 'NoneType' object has no attribute 'json'
-summary failed Sorghum bicolor 'NoneType' object has no attribute 'json'
-summary failed Sorrel 'NoneType' object has no attribute 'json'
-summary failed Darshan Museum 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Darshan_Museum
-FAILED pune AttributeError("'NoneType' object has no attribute 'json'")
-failed cities: ['pune']
+summary failed Darshan Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Darshan_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Darshan_Museum
+summary failed Zero Stone gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Zero_Stone: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Zero_Stone
+summary failed Zero Stone, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Zero_Stone%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Zero_Stone%2C_Pune
+summary failed Fortune Art Gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fortune_Art_Gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fortune_Art_Gallery
+summary failed Fortune Art Gallery, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fortune_Art_Gallery%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fortune_Art_Gallery%2C_Pune
+summary failed Kasba Ganapati Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kasba_Ganapati_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kasba_Ganapati_Temple
+summary failed Kasba Ganapati Temple, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kasba_Ganapati_Temple%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kasba_Ganapati_Temple%2C_Pune
+summary failed Pune Music Cultural Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pune_Music_Cultural_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pune_Music_Cultural_Centre
+summary failed Pune Music Cultural Centre, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pune_Music_Cultural_Centre%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pune_Music_Cultural_Centre%2C_Pune
+summary failed Osho Teerth Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Osho_Teerth_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Osho_Teerth_Park
+summary failed Osho Teerth Park, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Osho_Teerth_Park%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Osho_Teerth_Park%2C_Pune
+summary failed Chapekar Wada gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chapekar_Wada: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chapekar_Wada
+summary failed Chapekar Wada, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chapekar_Wada%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chapekar_Wada%2C_Pune
+summary failed Japalouppe Equestrian Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japalouppe_Equestrian_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japalouppe_Equestrian_Centre
+summary failed Japalouppe Equestrian Centre, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japalouppe_Equestrian_Centre%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japalouppe_Equestrian_Centre%2C_Pune
+summary failed Pune University Heritage Tour gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pune_University_Heritage_Tour: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pune_University_Heritage_Tour
+summary failed Pune University Heritage Tour, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pune_University_Heritage_Tour%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pune_University_Heritage_Tour%2C_Pune
+summary failed Saras Baug, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Saras_Baug%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Saras_Baug%2C_Pune
+summary failed Shivsrushti gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shivsrushti: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shivsrushti
+summary failed Shivsrushti, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shivsrushti%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shivsrushti%2C_Pune
+summary failed Digvijay Pratishthan Horse Riding Academy gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Digvijay_Pratishthan_Horse_Riding_Academy: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Digvijay_Pratishthan_Horse_Riding_Academy
+summary failed Digvijay Pratishthan Horse Riding Academy, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Digvijay_Pratishthan_Horse_Riding_Academy%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Digvijay_Pratishthan_Horse_Riding_Academy%2C_Pune
+summary failed Dr. Babasaheb Ambedkar Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum
+summary failed Dr. Babasaheb Ambedkar Museum, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum%2C_Pune
+located on OSM 21
+photos found at the spot 44
+photos 645
+saved pune

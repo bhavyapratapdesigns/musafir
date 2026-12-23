@@ -32,7 +32,20 @@ summary failed Photo session at Court Park gave up on https://en.wikipedia.org/a
 summary failed Photo session at Court Park, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru
 summary failed Toy Train, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru
 summary failed University Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru
-located on OSM 4
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
 photos found at the spot 20
 photos 435
+climate failed gave up on https://archive-api.open-meteo.com/v1/archive: HTTP 429
 saved mysuru

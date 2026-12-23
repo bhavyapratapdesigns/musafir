@@ -42,8 +42,7 @@ summary failed JT Pac Cultural Theatre gave up on https://en.wikipedia.org/api/r
 summary failed JT Pac Cultural Theatre, Kochi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/JT_Pac_Cultural_Theatre%2C_Kochi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/JT_Pac_Cultural_Theatre%2C_Kochi
 summary failed Kalikotta gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalikotta: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalikotta
 summary failed Kalikotta, Kochi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalikotta%2C_Kochi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalikotta%2C_Kochi
-overpass retry Expecting value: line 1 column 1 (char 0)
 located on OSM 16
-photos found at the spot 40
-photos 698
+photos found at the spot 35
+photos 693
 saved kochi

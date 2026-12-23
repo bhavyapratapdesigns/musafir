@@ -2,35 +2,77 @@
 listings 124
 wikidata places 127
 dish candidates 267 wikidata dishes 41
-summary failed Sogara 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sogara
-summary failed Batasha 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Batasha
-summary failed Bathua ke saag 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag
-summary failed Bay leaf 'NoneType' object has no attribute 'json'
-summary failed Bharwa 'NoneType' object has no attribute 'json'
-summary failed Bhojpuri region 'NoneType' object has no attribute 'json'
-summary failed Bhoonja 'NoneType' object has no attribute 'json'
-summary failed Daal pithouri 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_pithouri
-summary failed Daal poori 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_poori
-summary failed Dahi chooda 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_chooda
-summary failed Gojha 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gojha
-summary failed Gujhiya 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gujhiya
-summary failed Gulgula sweet 'NoneType' object has no attribute 'json'
-summary failed Holy Basil 'NoneType' object has no attribute 'json'
-summary failed ISBN (identifier) 'NoneType' object has no attribute 'json'
-summary failed Jaggery 'NoneType' object has no attribute 'json'
-summary failed Kachauri 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kachauri
-summary failed Khas Paanak 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khas_Paanak
-summary failed Laktho 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Laktho
-summary failed Mal Pua 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mal_Pua
-summary failed Mardua and Thekua 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mardua_and_Thekua
-summary failed Nimona (dish) 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nimona_%28dish%29
-summary failed Padukiya 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Padukiya
-summary failed Papaver somniferum 'NoneType' object has no attribute 'json'
-summary failed Peanut 'NoneType' object has no attribute 'json'
-summary failed Pearl Millet 'NoneType' object has no attribute 'json'
-summary failed Pua (food) 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pua_%28food%29
-summary failed Sevaiyan 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sevaiyan
-summary failed sankatmochan Mandir, Varanasi 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/sankatmochan_Mandir%2C_Varanasi
-photos 360
+summary failed Sogara gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sogara: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sogara
+summary failed Batasha gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Batasha: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Batasha
+summary failed Bathua ke saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag
+summary failed Bharwa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharwa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharwa
+summary failed Daal pithouri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Daal_pithouri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_pithouri
+summary failed Daal poori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Daal_poori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Daal_poori
+summary failed Dahi chooda gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_chooda: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dahi_chooda
+summary failed Gojha gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gojha: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gojha
+summary failed Gujhiya gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gujhiya: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gujhiya
+summary failed Kachauri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kachauri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kachauri
+summary failed Khas Paanak gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khas_Paanak: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khas_Paanak
+summary failed Laktho gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Laktho: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Laktho
+summary failed Mal Pua gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mal_Pua: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mal_Pua
+summary failed Mardua and Thekua gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mardua_and_Thekua: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mardua_and_Thekua
+summary failed Nimona (dish) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nimona_%28dish%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nimona_%28dish%29
+summary failed Padukiya gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Padukiya: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Padukiya
+summary failed Pua (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pua_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pua_%28food%29
+summary failed Sevaiyan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sevaiyan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sevaiyan
+summary failed sankatmochan Mandir, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/sankatmochan_Mandir%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/sankatmochan_Mandir%2C_Varanasi
+summary failed Rajghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajghat%2C_Varanasi
+summary failed Rani Laxmibai Janmasthali gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Laxmibai_Janmasthali: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Laxmibai_Janmasthali
+summary failed Rani Laxmibai Janmasthali, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Laxmibai_Janmasthali%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Laxmibai_Janmasthali%2C_Varanasi
+summary failed Rana Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rana_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rana_Ghat
+summary failed Rana Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rana_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rana_Ghat%2C_Varanasi
+summary failed Kedar Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kedar_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kedar_Ghat
+summary failed Kedar Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kedar_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kedar_Ghat%2C_Varanasi
+summary failed Narad Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Narad_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Narad_Ghat
+summary failed Narad Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Narad_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Narad_Ghat%2C_Varanasi
+summary failed Harishchandra Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Harishchandra_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Harishchandra_Ghat
+summary failed Harishchandra Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Harishchandra_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Harishchandra_Ghat%2C_Varanasi
+summary failed Hanuman Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hanuman_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hanuman_Ghat
+summary failed Hanuman Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hanuman_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hanuman_Ghat%2C_Varanasi
+summary failed Tulsi Ghat, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tulsi_Ghat%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tulsi_Ghat%2C_Varanasi
+summary failed Alamagir Mosque gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Alamagir_Mosque: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Alamagir_Mosque
+summary failed Alamagir Mosque, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Alamagir_Mosque%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Alamagir_Mosque%2C_Varanasi
+summary failed Bharat Mata Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mata_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mata_Temple%2C_Varanasi
+summary failed Gauri Matha Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gauri_Matha_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gauri_Matha_Temple
+summary failed Gauri Matha Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gauri_Matha_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gauri_Matha_Temple%2C_Varanasi
+summary failed Kaal Bhairav Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kaal_Bhairav_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kaal_Bhairav_Temple%2C_Varanasi
+summary failed Tulsi Manas Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tulsi_Manas_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tulsi_Manas_Temple%2C_Varanasi
+summary failed Siddharth Yoga Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Siddharth_Yoga_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Siddharth_Yoga_Centre
+summary failed Siddharth Yoga Centre, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Siddharth_Yoga_Centre%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Siddharth_Yoga_Centre%2C_Varanasi
+summary failed Yoga Training Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Yoga_Training_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Yoga_Training_Centre
+summary failed Yoga Training Centre, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Yoga_Training_Centre%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Yoga_Training_Centre%2C_Varanasi
+summary failed Punarnava Health gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Punarnava_Health: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Punarnava_Health
+summary failed Punarnava Health, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Punarnava_Health%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Punarnava_Health%2C_Varanasi
+summary failed Ashoka Pillar, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ashoka_Pillar%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ashoka_Pillar%2C_Varanasi
+summary failed Mulagandhakuti Vihara gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandhakuti_Vihara: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandhakuti_Vihara
+summary failed Mulagandhakuti Vihara, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandhakuti_Vihara%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandhakuti_Vihara%2C_Varanasi
+summary failed Dharmarajika Stupa, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dharmarajika_Stupa%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dharmarajika_Stupa%2C_Varanasi
+summary failed Chinese Buddhist Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chinese_Buddhist_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chinese_Buddhist_Temple
+summary failed Chinese Buddhist Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chinese_Buddhist_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chinese_Buddhist_Temple%2C_Varanasi
+summary failed Tibetan Buddhist Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tibetan_Buddhist_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tibetan_Buddhist_Temple
+summary failed Tibetan Buddhist Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tibetan_Buddhist_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tibetan_Buddhist_Temple%2C_Varanasi
+summary failed Japanese Buddhist Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Buddhist_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Buddhist_Temple
+summary failed Japanese Buddhist Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Buddhist_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Buddhist_Temple%2C_Varanasi
+summary failed Thai Buddhist Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thai_Buddhist_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thai_Buddhist_Temple
+summary failed Thai Buddhist Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thai_Buddhist_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thai_Buddhist_Temple%2C_Varanasi
+summary failed Vishwa Shanti Stupa, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vishwa_Shanti_Stupa%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vishwa_Shanti_Stupa%2C_Varanasi
+summary failed Mulagandha Kuti Vihara gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandha_Kuti_Vihara: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandha_Kuti_Vihara
+summary failed Mulagandha Kuti Vihara, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandha_Kuti_Vihara%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mulagandha_Kuti_Vihara%2C_Varanasi
+summary failed Maha Bodhi Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maha_Bodhi_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maha_Bodhi_Temple%2C_Varanasi
+summary failed Shechen Stupa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shechen_Stupa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shechen_Stupa
+summary failed Shechen Stupa, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shechen_Stupa%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shechen_Stupa%2C_Varanasi
+summary failed Padma Samye Chokhor Ling Monastery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Padma_Samye_Chokhor_Ling_Monastery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Padma_Samye_Chokhor_Ling_Monastery
+summary failed Padma Samye Chokhor Ling Monastery, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Padma_Samye_Chokhor_Ling_Monastery%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Padma_Samye_Chokhor_Ling_Monastery%2C_Varanasi
+summary failed Sri Digamber Jain Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple
+summary failed Sri Digamber Jain Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple%2C_Varanasi
+summary failed Jain Paying Guest House gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House
+summary failed Jain Paying Guest House, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House%2C_Varanasi
 located on OSM 6
+photos found at the spot 40
+photos 412
 saved varanasi

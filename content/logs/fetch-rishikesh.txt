@@ -43,7 +43,11 @@ summary failed Bharat Mata Mandir, Rishikesh gave up on https://en.wikipedia.org
 summary failed Sureshwari Devi Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple
 summary failed Sureshwari Devi Temple, Rishikesh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple%2C_Rishikesh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple%2C_Rishikesh
 summary failed Patanjali Yogpeeth, Rishikesh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Patanjali_Yogpeeth%2C_Rishikesh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Patanjali_Yogpeeth%2C_Rishikesh
-located on OSM 7
-photos found at the spot 15
-photos 116
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 5
+photos found at the spot 14
+photos 115
 saved rishikesh

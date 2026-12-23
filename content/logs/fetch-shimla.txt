@@ -20,6 +20,6 @@ summary failed Photo Art Gallery, Shimla gave up on https://en.wikipedia.org/api
 summary failed Himachal State Museum, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla
 summary failed Paragliding, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla
 located on OSM 1
-photos found at the spot 19
-photos 82
+photos found at the spot 16
+photos 79
 saved shimla

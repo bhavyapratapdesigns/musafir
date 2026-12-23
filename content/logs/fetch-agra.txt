@@ -51,9 +51,17 @@ summary failed Agra Golf Course gave up on https://en.wikipedia.org/api/rest_v1/
 summary failed Agra Golf Course, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra
 summary failed Taj Nature Walk gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk
 summary failed Taj Nature Walk, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 overpass retry Expecting value: line 1 column 1 (char 0)
 located on OSM 0
 photos found at the spot 18

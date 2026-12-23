@@ -2,45 +2,92 @@
 listings 383
 wikidata places 549
 dish candidates 450 wikidata dishes 6
-summary failed Nizam's Institute of Medical Sciences 'NoneType' object has no attribute 'json'
-summary failed Sultan Bazar 'NoneType' object has no attribute 'json'
-summary failed Punjagutta 'NoneType' object has no attribute 'json'
-summary failed Puppalguda 'NoneType' object has no attribute 'json'
-summary failed CARE Hospitals 'NoneType' object has no attribute 'json'
-summary failed Jamiat Ul Mominat 'NoneType' object has no attribute 'json'
-summary failed Neredmet 'NoneType' object has no attribute 'json'
-summary failed Padmarao Nagar 'NoneType' object has no attribute 'json'
-summary failed RTC X Roads 'NoneType' object has no attribute 'json'
-summary failed Sainikpuri 'NoneType' object has no attribute 'json'
-summary failed Sindhi Colony, Secunderabad 'NoneType' object has no attribute 'json'
-summary failed Bazarghat 'NoneType' object has no attribute 'json'
-summary failed Secunderabad Assembly constituency 'NoneType' object has no attribute 'json'
-summary failed Uppal Assembly constituency 'NoneType' object has no attribute 'json'
-summary failed Amberpet Assembly constituency 'NoneType' object has no attribute 'json'
-summary failed Consulate General of the United States, Hyderabad 'NoneType' object has no attribute 'json'
-summary failed State Gallery of Art, Chitramayee 'NoneType' object has no attribute 'json'
-summary failed Khairatabad Mosque 'NoneType' object has no attribute 'json'
-summary failed Ramoji Film City 'NoneType' object has no attribute 'json'
-summary failed Biryani and Tahari 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Biryani_and_Tahari
-summary failed Coastal India 'NoneType' object has no attribute 'json'
-summary failed Coinage of India 'NoneType' object has no attribute 'json'
-summary failed Colonial India 'NoneType' object has no attribute 'json'
-summary failed Commander-in-Chief, India 'NoneType' object has no attribute 'json'
-summary failed Communism in India 'NoneType' object has no attribute 'json'
-summary failed Gambling in India 'NoneType' object has no attribute 'json'
-summary failed Gandhi Medical College 'NoneType' object has no attribute 'json'
-summary failed Genome Valley 'NoneType' object has no attribute 'json'
-summary failed Geography of India 'NoneType' object has no attribute 'json'
-summary failed Geology of India 'NoneType' object has no attribute 'json'
-summary failed Kalyana-Karanataka 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalyana-Karanataka
-summary failed Khatti dal 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khatti_dal
-summary failed Kheema 'NoneType' object has no attribute 'json'
-summary failed Kheer 'NoneType' object has no attribute 'json'
-summary failed Khichdi 'NoneType' object has no attribute 'json'
-summary failed Khubani-ka-Meetha 'NoneType' object has no attribute 'json'
-summary failed Pathar-ka-gosht 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pathar-ka-gosht
-summary failed Hayat Bakshi Mosque 'NoneType' object has no attribute 'json'
-summary failed Rythu bazaar 'NoneType' object has no attribute 'json'
-summary failed All Saints Church (Secunderabad) 'NoneType' object has no attribute 'json'
-FAILED hyderabad AttributeError("'NoneType' object has no attribute 'json'")
-failed cities: ['hyderabad']
+summary failed Biryani and Tahari gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Biryani_and_Tahari: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Biryani_and_Tahari
+summary failed Kalyana-Karanataka gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalyana-Karanataka: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalyana-Karanataka
+summary failed Khatti dal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khatti_dal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khatti_dal
+summary failed Pathar-ka-gosht gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pathar-ka-gosht: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pathar-ka-gosht
+summary failed Heritage walk gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Heritage_walk: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Heritage_walk
+summary failed Heritage walk, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Heritage_walk%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Heritage_walk%2C_Hyderabad
+summary failed Friends of Snakes Society, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Friends_of_Snakes_Society%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Friends_of_Snakes_Society%2C_Hyderabad
+summary failed Hatsclub Hyderabad Adventure & Trekker’s club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hatsclub_Hyderabad_Adventure_%26_Trekker%E2%80%99s_club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hatsclub_Hyderabad_Adventure_%26_Trekker%E2%80%99s_club
+summary failed Hatsclub Hyderabad Adventure & Trekker’s club, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hatsclub_Hyderabad_Adventure_%26_Trekker%E2%80%99s_club%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hatsclub_Hyderabad_Adventure_%26_Trekker%E2%80%99s_club%2C_Hyderabad
+summary failed Le Cafe De Art gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Le_Cafe_De_Art: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Le_Cafe_De_Art
+summary failed Le Cafe De Art, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Le_Cafe_De_Art%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Le_Cafe_De_Art%2C_Hyderabad
+summary failed Exhibition, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Exhibition%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Exhibition%2C_Hyderabad
+summary failed Gallery Space gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gallery_Space: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gallery_Space
+summary failed Gallery Space, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gallery_Space%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gallery_Space%2C_Hyderabad
+summary failed Kala Bhavan, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kala_Bhavan%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kala_Bhavan%2C_Hyderabad
+summary failed Kalahita Art Foundation gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalahita_Art_Foundation: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalahita_Art_Foundation
+summary failed Kalahita Art Foundation, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalahita_Art_Foundation%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalahita_Art_Foundation%2C_Hyderabad
+summary failed Pegasus Art Gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pegasus_Art_Gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pegasus_Art_Gallery
+summary failed Pegasus Art Gallery, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pegasus_Art_Gallery%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pegasus_Art_Gallery%2C_Hyderabad
+summary failed Vishwakarma arts gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vishwakarma_arts_gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vishwakarma_arts_gallery
+summary failed Vishwakarma arts gallery, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vishwakarma_arts_gallery%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vishwakarma_arts_gallery%2C_Hyderabad
+summary failed Lutheran Church, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lutheran_Church%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lutheran_Church%2C_Hyderabad
+summary failed St George's Church, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/St_George%27s_Church%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/St_George%27s_Church%2C_Hyderabad
+summary failed statue of the Buddha gave up on https://en.wikipedia.org/api/rest_v1/page/summary/statue_of_the_Buddha: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/statue_of_the_Buddha
+summary failed statue of the Buddha, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/statue_of_the_Buddha%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/statue_of_the_Buddha%2C_Hyderabad
+summary failed Chacha Nehru Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chacha_Nehru_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chacha_Nehru_Park
+summary failed Chacha Nehru Park, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chacha_Nehru_Park%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chacha_Nehru_Park%2C_Hyderabad
+summary failed Krishna Kanth Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Kanth_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Kanth_Park
+summary failed Krishna Kanth Park, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Kanth_Park%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Krishna_Kanth_Park%2C_Hyderabad
+summary failed Shilparamam, Uppal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shilparamam%2C_Uppal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shilparamam%2C_Uppal
+summary failed Shilparamam, Uppal, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shilparamam%2C_Uppal%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shilparamam%2C_Uppal%2C_Hyderabad
+summary failed Telangana State Archives and Research Institute gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Telangana_State_Archives_and_Research_Institute: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Telangana_State_Archives_and_Research_Institute
+summary failed Telangana State Archives and Research Institute, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Telangana_State_Archives_and_Research_Institute%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Telangana_State_Archives_and_Research_Institute%2C_Hyderabad
+summary failed High View Swimming Pool gave up on https://en.wikipedia.org/api/rest_v1/page/summary/High_View_Swimming_Pool: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/High_View_Swimming_Pool
+summary failed High View Swimming Pool, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/High_View_Swimming_Pool%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/High_View_Swimming_Pool%2C_Hyderabad
+summary failed Banjari Darwaza gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Banjari_Darwaza: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Banjari_Darwaza
+summary failed Banjari Darwaza, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Banjari_Darwaza%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Banjari_Darwaza%2C_Hyderabad
+summary failed Ambar Khana gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ambar_Khana: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ambar_Khana
+summary failed Ambar Khana, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ambar_Khana%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ambar_Khana%2C_Hyderabad
+summary failed Aslah Khana gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aslah_Khana: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aslah_Khana
+summary failed Aslah Khana, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aslah_Khana%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aslah_Khana%2C_Hyderabad
+summary failed Balahissar Darwaza gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Balahissar_Darwaza: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Balahissar_Darwaza
+summary failed Balahissar Darwaza, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Balahissar_Darwaza%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Balahissar_Darwaza%2C_Hyderabad
+summary failed Bhagmati Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bhagmati_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bhagmati_Palace
+summary failed Bhagmati Palace, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bhagmati_Palace%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bhagmati_Palace%2C_Hyderabad
+summary failed Ibrahim Quli Qutb Shah Mosque gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ibrahim_Quli_Qutb_Shah_Mosque: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ibrahim_Quli_Qutb_Shah_Mosque
+summary failed Ibrahim Quli Qutb Shah Mosque, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ibrahim_Quli_Qutb_Shah_Mosque%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ibrahim_Quli_Qutb_Shah_Mosque%2C_Hyderabad
+summary failed Mahakali Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahakali_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahakali_Temple
+summary failed Mahakali Temple, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahakali_Temple%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahakali_Temple%2C_Hyderabad
+summary failed Nagina Bagh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nagina_Bagh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nagina_Bagh
+summary failed Nagina Bagh, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nagina_Bagh%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nagina_Bagh%2C_Hyderabad
+summary failed Rani Mahal, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Mahal%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rani_Mahal%2C_Hyderabad
+summary failed Taramati Mosque gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taramati_Mosque: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taramati_Mosque
+summary failed Taramati Mosque, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taramati_Mosque%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taramati_Mosque%2C_Hyderabad
+summary failed Zenana Mosque gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mosque: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mosque
+summary failed Zenana Mosque, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mosque%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Zenana_Mosque%2C_Hyderabad
+summary failed Light and Sound Show gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Light_and_Sound_Show: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Light_and_Sound_Show
+summary failed Light and Sound Show, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Light_and_Sound_Show%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Light_and_Sound_Show%2C_Hyderabad
+summary failed Baobab Tree, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Baobab_Tree%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Baobab_Tree%2C_Hyderabad
+summary failed Deccan Park, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Deccan_Park%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Deccan_Park%2C_Hyderabad
+summary failed The Hyderabad Public School gave up on https://en.wikipedia.org/api/rest_v1/page/summary/The_Hyderabad_Public_School: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/The_Hyderabad_Public_School
+summary failed The Hyderabad Public School, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/The_Hyderabad_Public_School%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/The_Hyderabad_Public_School%2C_Hyderabad
+summary failed Ace Tennis Academy gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ace_Tennis_Academy: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ace_Tennis_Academy
+summary failed Ace Tennis Academy, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ace_Tennis_Academy%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ace_Tennis_Academy%2C_Hyderabad
+summary failed Army Golf Course Club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Army_Golf_Course_Club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Army_Golf_Course_Club
+summary failed Army Golf Course Club, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Army_Golf_Course_Club%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Army_Golf_Course_Club%2C_Hyderabad
+summary failed Park View Enclave Tennis Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Park_View_Enclave_Tennis_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Park_View_Enclave_Tennis_Centre
+summary failed Park View Enclave Tennis Centre, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Park_View_Enclave_Tennis_Centre%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Park_View_Enclave_Tennis_Centre%2C_Hyderabad
+summary failed Jama Masjid Darushafa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid_Darushafa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid_Darushafa
+summary failed Jama Masjid Darushafa, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid_Darushafa%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid_Darushafa%2C_Hyderabad
+summary failed The Natural History Museum, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/The_Natural_History_Museum%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/The_Natural_History_Museum%2C_Hyderabad
+summary failed Wonderla Amusement Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Wonderla_Amusement_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Wonderla_Amusement_Park
+summary failed Wonderla Amusement Park, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Wonderla_Amusement_Park%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Wonderla_Amusement_Park%2C_Hyderabad
+summary failed Aalankritha Art Gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aalankritha_Art_Gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aalankritha_Art_Gallery
+summary failed Aalankritha Art Gallery, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aalankritha_Art_Gallery%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aalankritha_Art_Gallery%2C_Hyderabad
+summary failed Hussain Shah Wali Dargah gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hussain_Shah_Wali_Dargah: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hussain_Shah_Wali_Dargah
+summary failed Hussain Shah Wali Dargah, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hussain_Shah_Wali_Dargah%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hussain_Shah_Wali_Dargah%2C_Hyderabad
+summary failed Ocean Park, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ocean_Park%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ocean_Park%2C_Hyderabad
+summary failed Treasure Island, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Treasure_Island%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Treasure_Island%2C_Hyderabad
+summary failed Emaar MGF Boulder Hills Golf and Country Club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club
+summary failed Emaar MGF Boulder Hills Golf and Country Club, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club%2C_Hyderabad
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 37
+photos found at the spot 30
+photos 911
+saved hyderabad

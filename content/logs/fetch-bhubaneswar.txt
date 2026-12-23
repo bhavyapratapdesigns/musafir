@@ -61,8 +61,7 @@ summary failed Rail Sadan gave up on https://en.wikipedia.org/api/rest_v1/page/s
 summary failed Rail Sadan, Bhubaneswar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Sadan%2C_Bhubaneswar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Sadan%2C_Bhubaneswar
 summary failed Regional Science Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Science_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Science_Centre
 summary failed Regional Science Centre, Bhubaneswar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Science_Centre%2C_Bhubaneswar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Science_Centre%2C_Bhubaneswar
-overpass retry Expecting value: line 1 column 1 (char 0)
 located on OSM 1
-photos found at the spot 25
-photos 408
+photos found at the spot 20
+photos 403
 saved bhubaneswar
