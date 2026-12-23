@@ -293,7 +293,7 @@
    "id": "agra",
    "name": "Agra",
    "state": "Uttar Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     206,
     245
@@ -309,7 +309,7 @@
    "id": "lucknow",
    "name": "Lucknow",
    "state": "Uttar Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     267,
     253
@@ -325,7 +325,7 @@
    "id": "rishikesh",
    "name": "Rishikesh",
    "state": "Uttarakhand",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     211,
     180
@@ -341,7 +341,7 @@
    "id": "mysuru",
    "name": "Mysuru",
    "state": "Karnataka",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     177,
     581
@@ -357,7 +357,7 @@
    "id": "kochi",
    "name": "Kochi",
    "state": "Kerala",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     169,
     635
@@ -373,7 +373,7 @@
    "id": "shimla",
    "name": "Shimla",
    "state": "Himachal Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     188,
     157
@@ -389,7 +389,7 @@
    "id": "darjeeling",
    "name": "Darjeeling",
    "state": "West Bengal",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     420,
     248
@@ -405,7 +405,7 @@
    "id": "madurai",
    "name": "Madurai",
    "state": "Tamil Nadu",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     208,
     635
@@ -421,7 +421,7 @@
    "id": "puducherry",
    "name": "Puducherry",
    "state": "Puducherry",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     243,
     589
@@ -437,7 +437,7 @@
    "id": "bhubaneswar",
    "name": "Bhubaneswar",
    "state": "Odisha",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     369,
     401
@@ -453,7 +453,7 @@
    "id": "chandigarh",
    "name": "Chandigarh",
    "state": "Chandigarh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     180,
     165
@@ -469,7 +469,7 @@
    "id": "bhopal",
    "name": "Bhopal",
    "state": "Madhya Pradesh",
-   "status": "soon",
+   "status": "draft",
    "pin": [
     193,
     334

@@ -1,0 +1,41 @@
+=== puducherry
+listings 68
+wikidata places 93
+dish candidates 293 wikidata dishes 22
+summary failed Coriander chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Coriander_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Coriander_chutney
+summary failed Kara Sev gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kara_Sev: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kara_Sev
+summary failed Kara chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kara_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kara_chutney
+summary failed Puli chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Puli_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Puli_chutney
+summary failed Seedai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Seedai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Seedai
+summary failed Seeraga samba rice gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Seeraga_samba_rice: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Seeraga_samba_rice
+summary failed Thovaiyal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thovaiyal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thovaiyal
+summary failed Chunnambar Boat House gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar_Boat_House: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar_Boat_House
+summary failed Chunnambar Boat House, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar_Boat_House%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar_Boat_House%2C_Puducherry
+summary failed Gandhi Statue gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Statue: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Statue
+summary failed Gandhi Statue, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Statue%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Statue%2C_Puducherry
+summary failed Casablanca and Titanic gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Casablanca_and_Titanic: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Casablanca_and_Titanic
+summary failed Casablanca and Titanic, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Casablanca_and_Titanic%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Casablanca_and_Titanic%2C_Puducherry
+summary failed French Quarter Architecture gave up on https://en.wikipedia.org/api/rest_v1/page/summary/French_Quarter_Architecture: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/French_Quarter_Architecture
+summary failed French Quarter Architecture, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/French_Quarter_Architecture%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/French_Quarter_Architecture%2C_Puducherry
+summary failed Paradise Beach, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paradise_Beach%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paradise_Beach%2C_Puducherry
+summary failed University Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Beach
+summary failed University Beach, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Beach%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Beach%2C_Puducherry
+summary failed Temple Adventures gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures
+summary failed Temple Adventures, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry
+summary failed General Hospital, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 18
+photos 360
+saved puducherry

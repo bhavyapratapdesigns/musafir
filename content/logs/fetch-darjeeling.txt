@@ -1,0 +1,34 @@
+=== darjeeling
+listings 67
+wikidata places 80
+dish candidates 426 wikidata dishes 41
+summary failed Changkol (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Changkol_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Changkol_%28food%29
+summary failed Day-see gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Day-see: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Day-see
+summary failed Dtowa Katsa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dtowa_Katsa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dtowa_Katsa
+summary failed Pinjopo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pinjopo: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pinjopo
+summary failed Shab Ta gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shab_Ta: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shab_Ta
+summary failed Dhirdham Temple, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dhirdham_Temple%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dhirdham_Temple%2C_Darjeeling
+summary failed Japanese Peace Pagoda gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Peace_Pagoda: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Peace_Pagoda
+summary failed Japanese Peace Pagoda, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Peace_Pagoda%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Japanese_Peace_Pagoda%2C_Darjeeling
+summary failed Mahakal Mandir gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahakal_Mandir: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahakal_Mandir
+summary failed Mahakal Mandir, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahakal_Mandir%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahakal_Mandir%2C_Darjeeling
+summary failed Dali Monastery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery
+summary failed Dali Monastery, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery%2C_Darjeeling
+summary failed Shrubbery Health Club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club
+summary failed Shrubbery Health Club, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 25
+photos 470
+saved darjeeling

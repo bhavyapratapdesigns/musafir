@@ -1,0 +1,15 @@
+=== bhopal
+listings 35
+wikidata places 62
+dish candidates 299 wikidata dishes 80
+summary failed Idgah, Bhopal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Idgah%2C_Bhopal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Idgah%2C_Bhopal
+summary failed Jama Masjid, Bhopal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid%2C_Bhopal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jama_Masjid%2C_Bhopal
+summary failed Taj-ul-Masajid, Bhopal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj-ul-Masajid%2C_Bhopal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj-ul-Masajid%2C_Bhopal
+summary failed Manua Bhan Tekari gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Manua_Bhan_Tekari: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Manua_Bhan_Tekari
+summary failed Manua Bhan Tekari, Bhopal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Manua_Bhan_Tekari%2C_Bhopal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Manua_Bhan_Tekari%2C_Bhopal
+summary failed MP Tribal Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/MP_Tribal_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/MP_Tribal_Museum
+summary failed MP Tribal Museum, Bhopal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/MP_Tribal_Museum%2C_Bhopal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/MP_Tribal_Museum%2C_Bhopal
+located on OSM 3
+photos found at the spot 14
+photos 413
+saved bhopal

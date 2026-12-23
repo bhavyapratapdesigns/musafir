@@ -1,0 +1,23 @@
+=== chandigarh
+listings 61
+wikidata places 88
+dish candidates 353 wikidata dishes 26
+summary failed Water buffalo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Water_buffalo: HTTP 429
+summary failed Government Museum and Art Gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Government_Museum_and_Art_Gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Government_Museum_and_Art_Gallery
+summary failed Chandigarh Museum, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chandigarh_Museum%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chandigarh_Museum%2C_Chandigarh
+summary failed The Japanese Garden, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/The_Japanese_Garden%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/The_Japanese_Garden%2C_Chandigarh
+summary failed International Dolls Museum, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/International_Dolls_Museum%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/International_Dolls_Museum%2C_Chandigarh
+summary failed National Gallery of Portraits gave up on https://en.wikipedia.org/api/rest_v1/page/summary/National_Gallery_of_Portraits: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/National_Gallery_of_Portraits
+summary failed National Gallery of Portraits, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/National_Gallery_of_Portraits%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/National_Gallery_of_Portraits%2C_Chandigarh
+summary failed Pierre Jeanneret Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pierre_Jeanneret_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pierre_Jeanneret_Museum
+summary failed Pierre Jeanneret Museum, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pierre_Jeanneret_Museum%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pierre_Jeanneret_Museum%2C_Chandigarh
+summary failed Le Corbusier Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Le_Corbusier_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Le_Corbusier_Centre
+summary failed Le Corbusier Centre, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Le_Corbusier_Centre%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Le_Corbusier_Centre%2C_Chandigarh
+summary failed War Memorial, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/War_Memorial%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/War_Memorial%2C_Chandigarh
+summary failed Bird Park, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bird_Park%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bird_Park%2C_Chandigarh
+summary failed Maharaja Yadavindra Singh Stadium gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium
+summary failed Maharaja Yadavindra Singh Stadium, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh
+located on OSM 2
+photos found at the spot 14
+photos 398
+saved chandigarh
