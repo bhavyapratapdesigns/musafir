@@ -1,0 +1,44 @@
+=== indore
+listings 77
+wikidata places 49
+dish candidates 299 wikidata dishes 80
+summary failed Shorshe ilish gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shorshe_ilish: HTTP 429
+summary failed Annapurna Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore
+summary failed Bada Ganpati gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati
+summary failed Bada Ganpati, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore
+summary failed Bapna Statue gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bapna_Statue: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bapna_Statue
+summary failed Bapna Statue, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bapna_Statue%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bapna_Statue%2C_Indore
+summary failed Chhatris, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chhatris%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chhatris%2C_Indore
+summary failed Geeta Bhawan, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Geeta_Bhawan%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Geeta_Bhawan%2C_Indore
+summary failed Gomatgiri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gomatgiri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gomatgiri
+summary failed Gomatgiri, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gomatgiri%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gomatgiri%2C_Indore
+summary failed Kanch Mandir, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kanch_Mandir%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kanch_Mandir%2C_Indore
+summary failed Khajrana Ganesh Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khajrana_Ganesh_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khajrana_Ganesh_Temple%2C_Indore
+summary failed Lal Baag Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Baag_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Baag_Palace
+summary failed Lal Baag Palace, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Baag_Palace%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Baag_Palace%2C_Indore
+summary failed Rajawada gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajawada: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajawada
+summary failed Rajawada, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajawada%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajawada%2C_Indore
+summary failed Ravindra Natay Grah gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ravindra_Natay_Grah: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ravindra_Natay_Grah
+summary failed Ravindra Natay Grah, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ravindra_Natay_Grah%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ravindra_Natay_Grah%2C_Indore
+summary failed Sapna- Sangeeta Road gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sapna-_Sangeeta_Road: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sapna-_Sangeeta_Road
+summary failed Sapna- Sangeeta Road, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sapna-_Sangeeta_Road%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sapna-_Sangeeta_Road%2C_Indore
+summary failed Sirpur Lake, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sirpur_Lake%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sirpur_Lake%2C_Indore
+summary failed Town Hall, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Town_Hall%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Town_Hall%2C_Indore
+summary failed Vaishnav Dhaam gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vaishnav_Dhaam: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vaishnav_Dhaam
+summary failed Vaishnav Dhaam, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vaishnav_Dhaam%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vaishnav_Dhaam%2C_Indore
+summary failed Venkatesh Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Venkatesh_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Venkatesh_Temple
+summary failed Venkatesh Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Venkatesh_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Venkatesh_Temple%2C_Indore
+summary failed Meghdoot Uapvan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meghdoot_Uapvan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meghdoot_Uapvan
+summary failed Meghdoot Uapvan, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meghdoot_Uapvan%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meghdoot_Uapvan%2C_Indore
+summary failed Nakhrali Dhani Water Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nakhrali_Dhani_Water_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nakhrali_Dhani_Water_Park
+summary failed Nakhrali Dhani Water Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nakhrali_Dhani_Water_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nakhrali_Dhani_Water_Park%2C_Indore
+summary failed Regional Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore
+summary failed Shell City Water Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park
+summary failed Shell City Water Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 7
+photos found at the spot 2
+photos 370
+saved indore

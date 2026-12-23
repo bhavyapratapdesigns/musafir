@@ -1,0 +1,30 @@
+=== madurai
+listings 50
+wikidata places 69
+dish candidates 293 wikidata dishes 22
+summary failed Coriander chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Coriander_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Coriander_chutney
+summary failed Kara Sev gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kara_Sev: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kara_Sev
+summary failed Kara chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kara_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kara_chutney
+summary failed Puli chutney gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Puli_chutney: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Puli_chutney
+summary failed Seedai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Seedai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Seedai
+summary failed Seeraga samba rice gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Seeraga_samba_rice: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Seeraga_samba_rice
+summary failed Thovaiyal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thovaiyal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thovaiyal
+summary failed Melamadai Vandiyur Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake
+summary failed Melamadai Vandiyur Lake, Madurai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake%2C_Madurai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake%2C_Madurai
+summary failed Mandi Kovil gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil
+summary failed Mandi Kovil, Madurai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil%2C_Madurai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil%2C_Madurai
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 13
+photos 302
+saved madurai

@@ -1,0 +1,25 @@
+=== shimla
+listings 64
+wikidata places 50
+dish candidates 0 wikidata dishes 0
+summary failed Chadwick Falls gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls
+summary failed Chadwick Falls, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls%2C_Shimla
+summary failed Hip Hip Hurray Amusement Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park
+summary failed Hip Hip Hurray Amusement Park, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park%2C_Shimla
+summary failed Lower Bazaar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lower_Bazaar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lower_Bazaar
+summary failed The Mall, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/The_Mall%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/The_Mall%2C_Shimla
+summary failed Shimla Water Catchment Sanctuary gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shimla_Water_Catchment_Sanctuary: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shimla_Water_Catchment_Sanctuary
+summary failed Shimla Water Catchment Sanctuary, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shimla_Water_Catchment_Sanctuary%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shimla_Water_Catchment_Sanctuary%2C_Shimla
+summary failed Viceregal Lodge, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Viceregal_Lodge%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Viceregal_Lodge%2C_Shimla
+summary failed Statue of Lala Lajpat Rai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Statue_of_Lala_Lajpat_Rai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Statue_of_Lala_Lajpat_Rai
+summary failed Statue of Lala Lajpat Rai, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Statue_of_Lala_Lajpat_Rai%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Statue_of_Lala_Lajpat_Rai%2C_Shimla
+summary failed Jakhu Ropeway gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jakhu_Ropeway: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jakhu_Ropeway
+summary failed Jakhu Ropeway, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jakhu_Ropeway%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jakhu_Ropeway%2C_Shimla
+summary failed Photo Art Gallery gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery
+summary failed Photo Art Gallery, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery%2C_Shimla
+summary failed Himachal State Museum, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla
+summary failed Paragliding, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla
+located on OSM 1
+photos found at the spot 16
+photos 79
+saved shimla

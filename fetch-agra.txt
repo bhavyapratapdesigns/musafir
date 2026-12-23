@@ -1,0 +1,69 @@
+=== agra
+listings 116
+wikidata places 104
+dish candidates 408 wikidata dishes 39
+summary failed Bangladeshi bread gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_bread: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_bread
+summary failed Bangladeshi fast food gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_fast_food: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bangladeshi_fast_food
+summary failed Bicchuri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bicchuri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bicchuri
+summary failed Bini Pitha gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bini_Pitha: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bini_Pitha
+summary failed Dim Telani gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dim_Telani: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dim_Telani
+summary failed Etiquette of Bangladeshi dining gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Etiquette_of_Bangladeshi_dining: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Etiquette_of_Bangladeshi_dining
+summary failed Hangro gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hangro: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hangro
+summary failed Hebang gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hebang: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hebang
+summary failed Kalai Ruti gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalai_Ruti: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalai_Ruti
+summary failed Nakham gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nakham: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nakham
+summary failed Pachon Tone gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pachon_Tone: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pachon_Tone
+summary failed Shidol gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shidol: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shidol
+summary failed Sholka gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sholka: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sholka
+summary failed Snidol gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Snidol: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Snidol
+summary failed Thaingjaba gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thaingjaba: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thaingjaba
+summary failed Sogara gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sogara: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sogara
+summary failed Tomb of John Russel Colvin gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_John_Russel_Colvin: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_John_Russel_Colvin
+summary failed Tomb of John Russel Colvin, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_John_Russel_Colvin%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_John_Russel_Colvin%2C_Agra
+summary failed Soami Bagh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Soami_Bagh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Soami_Bagh
+summary failed Soami Bagh, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Soami_Bagh%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Soami_Bagh%2C_Agra
+summary failed St John's Church, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/St_John%27s_Church%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/St_John%27s_Church%2C_Agra
+summary failed Adlabs Multiplex gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Adlabs_Multiplex: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Adlabs_Multiplex
+summary failed Adlabs Multiplex, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Adlabs_Multiplex%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Adlabs_Multiplex%2C_Agra
+summary failed Meher Theatre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meher_Theatre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meher_Theatre
+summary failed Meher Theatre, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meher_Theatre%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meher_Theatre%2C_Agra
+summary failed Hawd al-Kawthar, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hawd_al-Kawthar%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hawd_al-Kawthar%2C_Agra
+summary failed Naubat Khana, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Naubat_Khana%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Naubat_Khana%2C_Agra
+summary failed Taj Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Museum
+summary failed Taj Museum, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Museum%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Museum%2C_Agra
+summary failed Well, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Well%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Well%2C_Agra
+summary failed Mausoleum, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mausoleum%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mausoleum%2C_Agra
+summary failed Mosque and Jawab gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mosque_and_Jawab: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mosque_and_Jawab
+summary failed Mosque and Jawab, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mosque_and_Jawab%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mosque_and_Jawab%2C_Agra
+summary failed Yamuna River, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Yamuna_River%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Yamuna_River%2C_Agra
+summary failed Dussehra Ghat gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dussehra_Ghat: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dussehra_Ghat
+summary failed Dussehra Ghat, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dussehra_Ghat%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dussehra_Ghat%2C_Agra
+summary failed Hazrat Ahmad Shah Bukhari Rahmatullah Aleh Dargah gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hazrat_Ahmad_Shah_Bukhari_Rahmatullah_Aleh_Dargah: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hazrat_Ahmad_Shah_Bukhari_Rahmatullah_Aleh_Dargah
+summary failed Hazrat Ahmad Shah Bukhari Rahmatullah Aleh Dargah, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hazrat_Ahmad_Shah_Bukhari_Rahmatullah_Aleh_Dargah%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hazrat_Ahmad_Shah_Bukhari_Rahmatullah_Aleh_Dargah%2C_Agra
+summary failed Kalakriti Cultural and Convention Centre gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalakriti_Cultural_and_Convention_Centre: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalakriti_Cultural_and_Convention_Centre
+summary failed Kalakriti Cultural and Convention Centre, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kalakriti_Cultural_and_Convention_Centre%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kalakriti_Cultural_and_Convention_Centre%2C_Agra
+summary failed Tomb of Kandhari Begum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_Kandhari_Begum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_Kandhari_Begum
+summary failed Tomb of Kandhari Begum, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_Kandhari_Begum%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Tomb_of_Kandhari_Begum%2C_Agra
+summary failed Shahjahan Garden gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shahjahan_Garden: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shahjahan_Garden
+summary failed Shahjahan Garden, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shahjahan_Garden%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shahjahan_Garden%2C_Agra
+summary failed Fatehpuri Masjid, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fatehpuri_Masjid%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fatehpuri_Masjid%2C_Agra
+summary failed Agra Golf Course gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course
+summary failed Agra Golf Course, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra
+summary failed Taj Nature Walk gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk
+summary failed Taj Nature Walk, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 18
+photos 490
+saved agra

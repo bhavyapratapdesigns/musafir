@@ -1,0 +1,51 @@
+=== mysuru
+listings 140
+wikidata places 102
+dish candidates 450 wikidata dishes 4
+summary failed Jwalamukhi Tiruparasundari Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jwalamukhi_Tiruparasundari_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jwalamukhi_Tiruparasundari_Temple
+summary failed Jwalamukhi Tiruparasundari Temple, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jwalamukhi_Tiruparasundari_Temple%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jwalamukhi_Tiruparasundari_Temple%2C_Mysuru
+summary failed Lookout View Point gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lookout_View_Point: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lookout_View_Point
+summary failed Lookout View Point, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lookout_View_Point%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lookout_View_Point%2C_Mysuru
+summary failed Melody World Wax Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melody_World_Wax_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melody_World_Wax_Museum
+summary failed Melody World Wax Museum, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melody_World_Wax_Museum%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melody_World_Wax_Museum%2C_Mysuru
+summary failed Oriental Research Institute, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Oriental_Research_Institute%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Oriental_Research_Institute%2C_Mysuru
+summary failed Datta Peetham, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Datta_Peetham%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Datta_Peetham%2C_Mysuru
+summary failed Buddha Temple, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Buddha_Temple%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Buddha_Temple%2C_Mysuru
+summary failed Rabindranath Nath Tagore Layout gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rabindranath_Nath_Tagore_Layout: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rabindranath_Nath_Tagore_Layout
+summary failed Rabindranath Nath Tagore Layout, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rabindranath_Nath_Tagore_Layout%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rabindranath_Nath_Tagore_Layout%2C_Mysuru
+summary failed Climb the Chamundi Hills by steps gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Climb_the_Chamundi_Hills_by_steps: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Climb_the_Chamundi_Hills_by_steps
+summary failed Climb the Chamundi Hills by steps, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Climb_the_Chamundi_Hills_by_steps%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Climb_the_Chamundi_Hills_by_steps%2C_Mysuru
+summary failed Rajayoga at Brahmakumaris gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajayoga_at_Brahmakumaris: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajayoga_at_Brahmakumaris
+summary failed Rajayoga at Brahmakumaris, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajayoga_at_Brahmakumaris%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajayoga_at_Brahmakumaris%2C_Mysuru
+summary failed Ride the Toy Train gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ride_the_Toy_Train: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ride_the_Toy_Train
+summary failed Ride the Toy Train, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ride_the_Toy_Train%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ride_the_Toy_Train%2C_Mysuru
+summary failed City watch at Hardinge Circle gave up on https://en.wikipedia.org/api/rest_v1/page/summary/City_watch_at_Hardinge_Circle: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/City_watch_at_Hardinge_Circle
+summary failed City watch at Hardinge Circle, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/City_watch_at_Hardinge_Circle%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/City_watch_at_Hardinge_Circle%2C_Mysuru
+summary failed Brindavan Gardens, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Brindavan_Gardens%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Brindavan_Gardens%2C_Mysuru
+summary failed Dalavayi Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dalavayi_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dalavayi_Lake
+summary failed Dalavayi Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dalavayi_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dalavayi_Lake%2C_Mysuru
+summary failed Happy Man Park, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Happy_Man_Park%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Happy_Man_Park%2C_Mysuru
+summary failed Jog at J.P. Nagar Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jog_at_J.P._Nagar_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jog_at_J.P._Nagar_Park
+summary failed Jog at J.P. Nagar Park, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jog_at_J.P._Nagar_Park%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jog_at_J.P._Nagar_Park%2C_Mysuru
+summary failed Karanji Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Karanji_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Karanji_Lake%2C_Mysuru
+summary failed Photo session at Court Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park
+summary failed Photo session at Court Park, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru
+summary failed Toy Train, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru
+summary failed University Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 0
+photos found at the spot 20
+photos 435
+climate failed gave up on https://archive-api.open-meteo.com/v1/archive: HTTP 429
+saved mysuru
