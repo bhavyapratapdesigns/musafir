@@ -319,7 +319,7 @@ def build_city(cfg, raw):
         if title.lower() in ('curry', 'rice', 'bread', 'yogurt', 'dal', 'roti', 'tea', 'chutney', 'pickle', 'salad', 'soup', 'milk', 'butter', 'ghee') or re.search(r'\bin\b|^diet|^list|cuisine', title, re.I):
             continue
         first = ' '.join(sentences(s['extract'])[:1]).lower()
-        if re.search(r'\b(city|town|village|district|battle|war|economy|region|empire|subah|province|ceremony|ritual|festival|census|municipality|island|river|dynasty|kingdom|language|people|caste|tribe|company|hills?|mountains?|geography|holiday|observance|diet|vegetarianism|day|carbohydrates?|chemicals?|compounds?|minerals?|sweeteners?|crops?|plants?|administrative)\b', desc + ' ' + first[:120]):
+        if re.search(r'\b(city|town|village|district|battle|war|economy|region|empire|subah|province|ceremony|ritual|festival|census|municipality|island|river|dynasty|kingdom|language|people|caste|tribe|company|hills?|mountains?|geography|holiday|observance|diet|vegetarianism|veganism|day|carbohydrates?|chemicals?|compounds?|minerals?|sweeteners?|crops?|plants?|administrative)\b', desc + ' ' + first[:120]):
             continue
         if re.match(r'(geography|history|culture|economy|demographics|politics|tourism|divisions|districts) of', title, re.I) or title.lower().endswith(' day'):
             continue
