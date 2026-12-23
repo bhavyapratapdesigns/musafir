@@ -43,6 +43,8 @@ def sentences(t):
     t = re.sub(r'\s*\([^()]*\)', '', t or '')          # drop bracketed asides (pronunciations, dates)
     t = re.sub(r'^(?:[^|\n]{0,80}\|)+', '', t) if '|' in t[:120] else t   # leftover image captions
     t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s+([,;.])', r'\1', t)
+    t = re.sub(r',\s*,', ',', t)
     t = ABBR.sub(lambda m: m.group(1) + '§', t)
     parts = re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"‘“])', t)
     return [p.replace('§', '.').strip() for p in parts if len(p.strip()) > 2]
