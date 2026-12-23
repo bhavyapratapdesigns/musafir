@@ -24,6 +24,7 @@ summary failed Temple Adventures gave up on https://en.wikipedia.org/api/rest_v1
 summary failed Temple Adventures, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry
 summary failed General Hospital, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry
 located on OSM 5
-photos found at the spot 19
-photos 361
+located by address search 1
+photos found at the spot 12
+photos 355
 saved puducherry

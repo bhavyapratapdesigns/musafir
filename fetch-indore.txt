@@ -2,7 +2,7 @@
 listings 77
 wikidata places 49
 dish candidates 299 wikidata dishes 80
-summary failed Shorshe ilish gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shorshe_ilish: HTTP 429
+summary failed Kaju katli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kaju_katli: HTTP 429
 summary failed Annapurna Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore
 summary failed Bada Ganpati gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati
 summary failed Bada Ganpati, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore
@@ -35,10 +35,8 @@ summary failed Nakhrali Dhani Water Park, Indore gave up on https://en.wikipedia
 summary failed Regional Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore
 summary failed Shell City Water Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park
 summary failed Shell City Water Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 7
-photos found at the spot 2
-photos 370
+located on OSM 8
+located by address search 8
+photos found at the spot 3
+photos 371
 saved indore

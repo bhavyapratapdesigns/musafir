@@ -27,6 +27,7 @@ summary failed Digvijay Pratishthan Horse Riding Academy, Pune gave up on https:
 summary failed Dr. Babasaheb Ambedkar Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum
 summary failed Dr. Babasaheb Ambedkar Museum, Pune gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum%2C_Pune: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dr._Babasaheb_Ambedkar_Museum%2C_Pune
 located on OSM 21
-photos found at the spot 44
-photos 645
+located by address search 3
+photos found at the spot 29
+photos 630
 saved pune

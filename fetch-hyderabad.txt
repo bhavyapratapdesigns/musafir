@@ -83,11 +83,8 @@ summary failed Ocean Park, Hyderabad gave up on https://en.wikipedia.org/api/res
 summary failed Treasure Island, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Treasure_Island%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Treasure_Island%2C_Hyderabad
 summary failed Emaar MGF Boulder Hills Golf and Country Club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club
 summary failed Emaar MGF Boulder Hills Golf and Country Club, Hyderabad gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club%2C_Hyderabad: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Emaar_MGF_Boulder_Hills_Golf_and_Country_Club%2C_Hyderabad
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 37
-photos found at the spot 30
-photos 911
+located on OSM 36
+located by address search 4
+photos found at the spot 37
+photos 918
 saved hyderabad

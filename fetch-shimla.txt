@@ -1,7 +1,7 @@
 === shimla
 listings 64
 wikidata places 50
-dish candidates 0 wikidata dishes 0
+dish candidates 299 wikidata dishes 80
 summary failed Chadwick Falls gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls
 summary failed Chadwick Falls, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chadwick_Falls%2C_Shimla
 summary failed Hip Hip Hurray Amusement Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Hip_Hip_Hurray_Amusement_Park
@@ -20,6 +20,7 @@ summary failed Photo Art Gallery, Shimla gave up on https://en.wikipedia.org/api
 summary failed Himachal State Museum, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla
 summary failed Paragliding, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla
 located on OSM 1
-photos found at the spot 16
-photos 79
+located by address search 0
+photos found at the spot 19
+photos 410
 saved shimla
