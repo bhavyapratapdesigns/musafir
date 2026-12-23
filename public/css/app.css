@@ -1279,3 +1279,20 @@ img{-webkit-user-drag:none}
 .phrase .local.ml{font-family:"Noto Sans Malayalam","Nirmala UI",Kartika,sans-serif}
 .phrase .local.ne{font-family:var(--deva)}
 .phrase .local.or{font-family:"Noto Sans Oriya","Nirmala UI",Kalinga,sans-serif}
+/* ===== Dec 24: phone-safe, simpler menu bar; bigger trip title; city name colour ===== */
+/* Menu bar floats clear of the bottom edge on every phone (home-indicator phones get their safe area plus a gap). */
+:root[data-look="rang"] .nav{bottom:max(22px,calc(env(safe-area-inset-bottom,0px) + 10px))}
+:root[data-look="rang"] .app{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+/* Simpler: flat ink bar, no glow, one rounded shape language, bigger labels */
+:root[data-look="rang"] .nav-in{padding:6px;border-radius:26px;background:#22183A;box-shadow:0 10px 24px rgba(34,24,58,.22)}
+:root[data-look="rang"] .nav button,:root[data-look="rang"] .nav button[aria-current="page"]{width:68px;min-width:68px;height:58px;gap:4px;border-radius:20px;color:rgba(255,247,238,.7)}
+:root[data-look="rang"] .nav button[aria-current="page"]{color:#22183A}
+:root[data-look="rang"] .nav button svg,:root[data-look="rang"] .nav button[aria-current="page"] svg{width:22px;height:22px}
+:root[data-look="rang"] .nav button .lb,:root[data-look="rang"] .nav button[aria-current="page"] .lb{font:600 .76rem/1 var(--sans);letter-spacing:0}
+:root[data-look="rang"] .nav-glide{top:6px;width:68px;height:58px;border-radius:20px;box-shadow:none}
+@media (max-width:370px){:root[data-look="rang"] .nav button,:root[data-look="rang"] .nav button[aria-current="page"],:root[data-look="rang"] .nav-glide{width:60px;min-width:60px}:root[data-look="rang"] .nav button .lb{font-size:.7rem}}
+/* Trip title: big and clear over the photo */
+:root[data-look="rang"] .trip-head .h1{font:800 2.3rem/1.02 "Baloo 2",var(--sans);letter-spacing:-.015em;text-shadow:0 2px 16px rgba(0,0,0,.55),0 1px 2px rgba(0,0,0,.45)}
+@media (max-width:370px){:root[data-look="rang"] .trip-head .h1{font-size:2rem}}
+/* City name: cream white with the rani-pink offset shadow (no yellow) */
+:root[data-look="rang"] .ch-name{color:#FFF7EE;text-shadow:3px 3px 0 #D6156C}

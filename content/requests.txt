@@ -1,21 +1,3 @@
 # City ids to fetch on the next robot run, one per line
-# Cities with few restaurants: refetch with the address search
-varanasi
-udaipur
+# short run: rebuild everything and download newly chosen photos
 jaisalmer
-indore
-agra
-lucknow
-rishikesh
-mysuru
-shimla
-darjeeling
-madurai
-puducherry
-bhubaneswar
-bhopal
-hyderabad
-pune
-amritsar
-jodhpur
-panjim

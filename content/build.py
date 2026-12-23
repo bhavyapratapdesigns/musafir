@@ -175,8 +175,8 @@ def photo_for(raw, image_url_or_file):
     info = raw.get('commons', {}).get(name)
     if not info or not info.get('url'):
         return None
-    if info.get('w') and info.get('h') and info['w'] < 500:
-        return None
+    if info.get('w') and info.get('h') and min(info['w'], info['h'] * 1.5) < 1000:
+        return None   # too small to look sharp on a phone
     return {'url': info['url'], 'credit': info['credit'], 'src': info.get('page', '')}
 
 
@@ -537,11 +537,13 @@ def fill_gaps(cfg, raw, path):
     return out, added
 
 
-def prefer_local(photos):
-    """Use the downloaded copy in public/photos when the robot has already saved one."""
+def prefer_local(photos, old=None):
+    """Use the downloaded copy in public/photos when the robot already saved this same photo (same source page)."""
+    old = old or {}
     for k, v in photos.items():
-        if v and v.get('url') and os.path.exists(os.path.join(PUB, 'photos', f'{k}.jpg')):
-            v = dict(v); v['file'] = f'{k}.jpg'; v.pop('url', None); photos[k] = v
+        prev = old.get(k) or {}
+        if v and v.get('url') and prev.get('file') and prev.get('src') == v.get('src') and os.path.exists(os.path.join(PUB, 'photos', prev['file'])):
+            v = dict(v); v['file'] = prev['file']; v.pop('url', None); photos[k] = v
     return photos
 
 
@@ -659,12 +661,13 @@ def main(want):
             path = os.path.join(PUB, 'data', 'cities', f'{cid}.json')
             if os.path.exists(path):
                 out, added = fill_gaps(cfg, raw, path)
-                prefer_local(out['photos'])
                 json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
                 print(f'{cid}: hand-written, {added} missing photos added')
             continue
         out = build_city(cfg, raw)
-        prefer_local(out['photos'])
+        dest = os.path.join(PUB, 'data', 'cities', f'{cid}.json')
+        old = json.load(open(dest, encoding='utf-8')).get('photos', {}) if os.path.exists(dest) else {}
+        prefer_local(out['photos'], old)
         c = out['city']
         print(f'{cid}: {len(c["places"])} places ({sum(1 for p in c["places"] if p.get("gem"))} gems), {len(c["food"])} food, '
               f'{len(c["dishes"])} dishes, {len(out["photos"])} photos')
