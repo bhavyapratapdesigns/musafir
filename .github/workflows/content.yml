@@ -79,6 +79,7 @@ jobs:
           # keep earlier raw downloads for cities not fetched this time
           git fetch origin raw-data && for f in $(git ls-tree --name-only origin/raw-data raw/ 2>/dev/null); do b=$(basename $f); [ -f content/raw/$b ] || git show origin/raw-data:$f > content/raw/$b; done || true
       - run: python content/build.py 2>&1 | tee content/logs/build.txt
+      - run: python content/localize_photos.py 2>&1 | tee content/logs/photos.txt
       - name: Publish
         run: |
           git config user.name "musafir-content-robot"
