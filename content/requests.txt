@@ -1,29 +1,21 @@
 # City ids to fetch on the next robot run, one per line
-hyderabad
-pune
-amritsar
-jodhpur
-panjim
+# Cities with few restaurants: refetch with the address search
+varanasi
 udaipur
 jaisalmer
 indore
-varanasi
-kolkata
 agra
 lucknow
 rishikesh
 mysuru
-kochi
 shimla
 darjeeling
 madurai
 puducherry
 bhubaneswar
-chandigarh
 bhopal
-jaipur
-ahmedabad
-mumbai
-delhi
-bengaluru
-chennai
+hyderabad
+pune
+amritsar
+jodhpur
+panjim

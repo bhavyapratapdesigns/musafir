@@ -110,7 +110,8 @@ EXCLUDE = re.compile(r'\b(city|town|village|human settlement|census|district|nei
                      r'river|canal|railway|film|television|cricket team|football club|airline|port|harbour|military|cantonment|prison|hill station|period|era|empire|dynasty|'
                      r'political party|association|society|institution|secretariat|assembly|parliament|high court|official residence|diocese|'
                      r'high-rise|tower block|residential building|software|event|festival|battle|war|siege|incident|massacre|agency)\b', re.I)
-NOTSIGHT = re.compile(r'legislat|residential|locality|neighbourhood|suburb|research institute|statistical|university|secretariat|official residence|political party|government office|company|apartment|skyscraper|film industry|high court', re.I)
+GENERIC_DISHES = {'biryani', 'samosa', 'lassi', 'gulab jamun', 'masala chai', 'tandoori chicken', 'rogan josh', 'dosa', 'puri', 'upma', 'curd rice', 'chicken tikka', 'butter chicken', 'naan', 'paratha', 'jalebi', 'pakora', 'raita', 'kheer', 'chai', 'idli', 'poori', 'halwa', 'mutton biryani', 'chicken biryani', 'dal makhani', 'paneer tikka'}
+NOTSIGHT = re.compile(r'denomination|church sui iuris|eparchy|diocese|religious organi|rite of|research institute|\binstitute\b|official residence|governor|tiffin|legislat|residential|locality|neighbourhood|suburb|research institute|statistical|university|secretariat|official residence|political party|government office|company|apartment|skyscraper|film industry|high court', re.I)
 CATS = [
     ('spiritual', r'temple|mandir|gurdwara|mosque|masjid|church|cathedral|basilica|dargah|shrine|ghat|monastery|stupa|jain|place of worship|religious|chapel|convent'),
     ('art', r'museum|gallery|art|theatre|cultural|library|planetarium|science centre'),
@@ -226,6 +227,12 @@ def build_city(cfg, raw):
         title = title_of(a)
         cands.append({'qid': q, 'name': a['name'], 'lat': a['lat'], 'lng': a['lng'], 'cat': cat, 'title': title, 'image': a.get('image', ''),
                       'sl': a['sitelinks'], 'wdesc': a.get('wdesc', ''), 'insts': insts, 'score': views.get(title, 0) + a['sitelinks'] * 800})
+    for c in cands:
+        if re.search(r'stadium|cricket|arena|mall\b', c['name'] + ' ' + c['insts'], re.I):
+            c['score'] *= 0.25
+        if re.search(r'\briver\b', c['name'], re.I) and not re.search(r'front|ghat|cruise', c['name'], re.I):
+            c['score'] = -1
+    cands = [c for c in cands if c['score'] >= 0 and not re.fullmatch(r'Q\d+', c['name'].strip())]
     cands.sort(key=lambda c: c['score'], reverse=True)
     picked = []
     for c in cands:
@@ -312,6 +319,12 @@ def build_city(cfg, raw):
         if title.lower() in ('curry', 'rice', 'bread', 'yogurt', 'dal', 'roti', 'tea', 'chutney', 'pickle', 'salad', 'soup', 'milk', 'butter', 'ghee') or re.search(r'\bin\b|^diet|^list|cuisine', title, re.I):
             continue
         first = ' '.join(sentences(s['extract'])[:1]).lower()
+        if re.search(r'\b(city|town|village|district|battle|war|economy|region|empire|subah|province|ceremony|ritual|festival|census|municipality|island|river|dynasty|kingdom|language|people|caste|tribe|company|hills?|mountains?|geography|holiday|observance|diet|vegetarianism|day|carbohydrates?|chemicals?|compounds?|minerals?|sweeteners?|crops?|plants?|administrative)\b', desc + ' ' + first[:120]):
+            continue
+        if re.match(r'(geography|history|culture|economy|demographics|politics|tourism|divisions|districts) of', title, re.I) or title.lower().endswith(' day'):
+            continue
+        if title.lower() in ('fast food', 'noodles', 'dumpling', 'street food', 'snack', 'dessert', 'sweets', 'bread'):
+            continue
         if not re.search(r'dish|sweet|dessert|snack|bread|curry|stew|beverage|drink|food|preparation|confection|rice|fish|meat|pastry|pudding|cake|roll|fritter|flatbread|delicacy|street|kebab|mithai|savoury|savory|fried|pancake|dumpling|chaat|biryani|pulao', first):
             continue
         ph = photo_for(raw, d.get('image') or s.get('image'))
@@ -319,8 +332,12 @@ def build_city(cfg, raw):
             continue
         nm = title.split(' (')[0].lower()
         boost = (6000 if nm in local_txt else 0) + (2500 if nm in city_txt else 0) + (8000 if region.search(s['extract']) else 0) + (1500 if title in wd_dishes else 0)
+        if nm in GENERIC_DISHES and not region.search(s['extract']):
+            boost -= 4000   # pan-Indian staples only if nothing more local is found
         dish_rows.append((math.sqrt(views.get(title, 0)) + boost, title, s, ph))
     dish_rows.sort(reverse=True)
+    seen_d = set()
+    dish_rows = [r for r in dish_rows if not (r[1].split(' (')[0].lower() in seen_d or seen_d.add(r[1].split(' (')[0].lower()))]
     dishes, dish_photos = [], []
     for v, title, s, ph in dish_rows[:10]:
         ext = s['extract']
@@ -343,6 +360,8 @@ def build_city(cfg, raw):
         if lat is None or key in seen_food or _dist({'lat': lat, 'lng': lng}, cfg) > cfg.get('radius', 15) * 1.6:
             continue
         seen_food.add(key)
+        if re.search(r'tiffin|catering|delivery|home ?stay|hostel|guest ?house', l['name'], re.I):
+            continue
         txt = (l['name'] + ' ' + l['content'] + ' ' + l.get('section', '')).lower()
         fid = slug(l['name'], fused)
         nonveg = re.search(r'chicken|mutton|kebab|kabab|biryani|fish|prawn|meat|beef|pork|egg|non-veg|seafood|lamb|crab|haleem|nihari', txt)
@@ -622,7 +641,10 @@ def main(want):
         rp = os.path.join(ROOT, 'raw', f'{cid}.json')
         if not os.path.exists(rp):
             continue
-        raw = json.load(open(rp, encoding='utf-8'))
+        try:
+            raw = json.load(open(rp, encoding='utf-8'))
+        except ValueError:
+            print(f'{cid}: raw file unreadable, skipped'); continue
         if not cfg.get('auto', True):
             path = os.path.join(PUB, 'data', 'cities', f'{cid}.json')
             if os.path.exists(path):

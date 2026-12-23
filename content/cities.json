@@ -266,7 +266,8 @@
    ],
    "wp": "Udaipur",
    "cuisine": [
-    "Rajasthani cuisine"
+    "Rajasthani cuisine",
+    "Marwari cuisine"
    ],
    "lang": "hi",
    "regionWords": [
@@ -426,6 +427,7 @@
    ],
    "wp": "Rishikesh",
    "cuisine": [
+    "Cuisine of Uttarakhand",
     "Garhwali cuisine",
     "Kumaoni cuisine"
    ],
@@ -495,7 +497,9 @@
    ],
    "wp": "Shimla",
    "cuisine": [
-    "Himachali cuisine"
+    "Cuisine of Himachal Pradesh",
+    "Himachali cuisine",
+    "Pahari cuisine"
    ],
    "lang": "hi",
    "regionWords": [

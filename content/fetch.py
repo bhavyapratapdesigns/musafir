@@ -358,6 +358,28 @@ def osm_locate(listings, lat, lng, km):
     return found
 
 
+def nominatim_locate(listings, cfg, lat, lng, km):
+    """Restaurants and sights still without coordinates: OpenStreetMap's address search, by name within the city (1 request a second)."""
+    need = [l for l in listings if not l.get('lat') and l['kind'] in ('eat', 'drink', 'see', 'do')]
+    need.sort(key=lambda l: (l['kind'] not in ('eat', 'drink'), -len(l.get('content', ''))))
+    d = km / 111
+    found = 0
+    for l in need[:70]:
+        q = l['name'] + (', ' + l['address'] if l.get('address') else '') + ', ' + cfg['name']
+        try:
+            r = get('https://nominatim.openstreetmap.org/search', {'q': q, 'format': 'jsonv2', 'limit': 1, 'countrycodes': 'in',
+                                                                   'viewbox': f'{lng - d},{lat + d},{lng + d},{lat - d}', 'bounded': 1}, tries=2)
+            hits = r.json()
+            if hits:
+                l['lat'], l['lng'] = hits[0]['lat'], hits[0]['lon']
+                l['geocoded'] = 1
+                found += 1
+        except Exception as e:
+            log('nominatim', l['name'], e)
+        time.sleep(1.1)
+    return found
+
+
 def climate(lat, lng):
     r = get('https://archive-api.open-meteo.com/v1/archive', {'latitude': lat, 'longitude': lng, 'start_date': '2015-01-01', 'end_date': '2024-12-31',
                                                              'daily': 'temperature_2m_max,temperature_2m_min,precipitation_sum', 'timezone': 'Asia/Kolkata'}, timeout=120)
@@ -512,6 +534,7 @@ def fetch_city(cfg):
     files += [l['image'] for l in listings if l.get('image')]
     raw['osm_hours'] = safe('osm hours', lambda: osm_hours(lat, lng, radius), {})
     log('located on OSM', safe('osm locate', lambda: osm_locate(listings, lat, lng, radius), 0))
+    log('located by address search', safe('nominatim', lambda: nominatim_locate(listings, cfg, lat, lng, radius), 0))
     # photos taken at the spot, for sights that have coordinates but no photo yet
     geo = {}
     cand = [(l['name'], _num(l['lat']), _num(l['lng'])) for l in listings if l['kind'] in ('see', 'do') and not l.get('image')]
