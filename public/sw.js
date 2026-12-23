@@ -2,7 +2,7 @@
    App files: network first, so new versions show up straight away.
    Photos (ours and Wikimedia's) and fonts: cache first, since they rarely change, so saved trips keep their pictures offline.
    Bump VERSION when you want every phone to drop its old cache. */
-const VERSION = "musafir-v4";
+const VERSION = "musafir-v5";
 const SHELL = ["/", "/index.html", "/css/app.css", "/js/boot.js", "/js/data.js", "/js/app.js",
   "/js/01-native-names.js", "/js/02-cards-and-splash.js", "/js/03-trip-and-city.js",
   "/js/04-profile.js", "/js/05-onboarding-and-nav.js", "/manifest.webmanifest", "/icons/icon-192.png"];

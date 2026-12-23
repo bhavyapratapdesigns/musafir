@@ -2,7 +2,7 @@
 (function(){
   /* Intro slides, then Create your profile */
   const OBS=[
-    {k:pKey("jaipur","amber"),t:"India, city by city",d:"Forts, bazaars, temples and hidden gems in 8 cities, each one picked by hand."},
+    {k:pKey("jaipur","amber"),t:"India, city by city",d:`Forts, bazaars, temples and hidden gems across ${Object.keys(DATA).length} Indian cities, and more on the way.`},
     {k:pKey("jaipur","jalmahal"),t:"Plans that fit your day",d:"Pick your days, food and budget. Musafir lays out each day, hour by hour, with travel times."},
     {k:(()=>{const i=DATA.jaipur.dishes.findIndex(d=>/baati/i.test(d.name));return i>=0&&PH[dKey("jaipur",i)]?dKey("jaipur",i):"f-ahmedabad-manek"})(),t:"Eat like a local",d:"Every city's signature dishes, and the places that make them best."}];
   const _vo=viewOnboard;

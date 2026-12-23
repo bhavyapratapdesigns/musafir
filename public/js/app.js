@@ -559,7 +559,7 @@ function mzZoomAt(box,f,px,py){const id=box.dataset.mz,s=MZ[id]||(MZ[id]={z:1,x:
   document.addEventListener("click",e=>{if(moved&&e.target.closest(".zoomable")&&!e.target.closest(".im-zoom")){e.stopPropagation();e.preventDefault();moved=false}},true);
   document.addEventListener("wheel",e=>{const b=e.target.closest(".zoomable");if(!b||!e.ctrlKey)return;e.preventDefault();const r=b.getBoundingClientRect();mzZoomAt(b,Math.exp(-e.deltaY*.01),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 })();
-const IM_CITIES=MUSAFIR.index.cities.filter(c=>c.pin).map(c=>c.status==="live"&&DATA[c.id]?[c.id,c.pin[0],c.pin[1]]:[c.name,c.pin[0],c.pin[1],c.state]);
+const IM_CITIES=MUSAFIR.index.cities.filter(c=>c.pin).map(c=>DATA[c.id]?[c.id,c.pin[0],c.pin[1]]:[c.name,c.pin[0],c.pin[1],c.state]);
 const IMB=[-66,-14,700,724];let IMV=null,IMSEL=null;
 function indiaMapHTML(){
   const ready=IM_CITIES.filter(c=>DATA[c[0]]),soon=IM_CITIES.filter(c=>!DATA[c[0]]);
