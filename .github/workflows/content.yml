@@ -39,7 +39,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 5
       matrix:
         city: ${{ fromJson(needs.plan.outputs.cities) }}
     steps:
@@ -84,9 +84,17 @@ jobs:
         run: |
           git config user.name "musafir-content-robot"
           git config user.email "robot@users.noreply.github.com"
-          cp -r content/raw /tmp/raw
-          git add public/data public/photos content/logs
-          git commit -m "Content robot: update city data" || echo "nothing to commit"
-          git pull --rebase origin main && git push origin HEAD:main
-          git checkout --orphan raw-data && git rm -rq --cached . && rm -rf content/raw
-          mkdir -p raw && cp /tmp/raw/*.json raw/ && git add raw && git commit -qm "raw $(date -u +%F)" && git push -f origin raw-data
+          # 1. raw downloads first, so they are never lost (merged with earlier ones)
+          rm -rf /tmp/rawrepo && git worktree add --detach /tmp/rawrepo origin/raw-data 2>/dev/null || (git worktree add --detach /tmp/rawrepo HEAD && rm -rf /tmp/rawrepo/*)
+          mkdir -p /tmp/rawrepo/raw && cp content/raw/*.json /tmp/rawrepo/raw/ && cp content/logs/*.txt /tmp/rawrepo/ 2>/dev/null || true
+          (cd /tmp/rawrepo && git add -A && git commit -qm "raw $(date -u +%F)" && git push -f origin HEAD:raw-data) || echo "raw push failed"
+          # 2. built files onto the newest main (the robot's output wins for the files it writes)
+          rm -rf /tmp/mainrepo && git fetch origin main && git worktree add --detach /tmp/mainrepo origin/main
+          cp public/data/index.json /tmp/mainrepo/public/data/index.json
+          cp public/data/cities/*.json /tmp/mainrepo/public/data/cities/
+          cp -n public/photos/* /tmp/mainrepo/public/photos/ 2>/dev/null || true
+          for f in public/photos/map-*.jpg; do cp "$f" /tmp/mainrepo/public/photos/; done
+          mkdir -p /tmp/mainrepo/content/logs && cp content/logs/*.txt /tmp/mainrepo/content/logs/ 2>/dev/null || true
+          cd /tmp/mainrepo && git add public/data public/photos content/logs
+          git commit -qm "Content robot: update city data" || echo "nothing to commit"
+          for i in 1 2 3; do git push origin HEAD:main && break; git fetch origin main && git rebase -X theirs origin/main; done

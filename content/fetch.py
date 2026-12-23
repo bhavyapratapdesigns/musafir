@@ -422,7 +422,7 @@ def fetch_city(cfg):
             log('no wikivoyage page', title); continue
         listings += parse_listings(text, real)
         sections[real] = wv_sections(text)
-        for d in wv_districts(text, real):
+        for d in ([] if not cfg.get('auto', True) else wv_districts(text, real)):
             try:
                 dt, dreal = wv_wikitext(d)
                 if dt:
@@ -450,9 +450,10 @@ def fetch_city(cfg):
                            'image': (claim(e, 'P18') or [''])[0], 'coord': (claim(e, 'P625') or [None])[0],
                            'heritage': [v.get('id') for v in claim(e, 'P1435') if isinstance(v, dict)]} for q, e in ents.items()}
 
+    light = not cfg.get('auto', True)   # hand-written city: only photos are needed
     # Dishes: links in the regional cuisine articles that are foods
     links = []
-    for art in cfg.get('cuisine', []):
+    for art in ([] if light else cfg.get('cuisine', [])):
         try:
             links += wp_links(art)
         except Exception as e:
@@ -465,12 +466,13 @@ def fetch_city(cfg):
     log('dish candidates', len(links), 'wikidata dishes', len(dishes))
 
     # Wikipedia summaries and page views
-    titles = [requests.utils.unquote(p['article'].rsplit('/wiki/', 1)[1]).replace('_', ' ') for p in places]
-    titles += [e['enwiki'] for e in raw['entities'].values() if e['enwiki']]
-    titles += links
-    titles += [l['wikipedia'] for l in listings if l.get('wikipedia')]
+    titles = [] if light else [requests.utils.unquote(p['article'].rsplit('/wiki/', 1)[1]).replace('_', ' ') for p in places]
+    if not light:
+        titles += [e['enwiki'] for e in raw['entities'].values() if e['enwiki']]
+        titles += links
+        titles += [l['wikipedia'] for l in listings if l.get('wikipedia')]
     # listings with no Wikidata link: try their names as Wikipedia titles too
-    for l in listings:
+    for l in ([] if light else listings):
         if l['kind'] in ('see', 'do') and not l.get('wikidata') and not l.get('wikipedia'):
             titles += [l['name'], f"{l['name']}, {cfg['name']}"]
     # hand-written cities: also look up their own places and dishes so missing photos can be filled
@@ -483,8 +485,16 @@ def fetch_city(cfg):
             titles += [base, f'{base}, {cfg["name"]}', f'{base} ({cfg["name"]})']
     titles = list(dict.fromkeys(titles))
     raw['summaries'] = wp_summaries(titles)
-    raw['pageviews'] = wp_pageviews(titles)
+    raw['pageviews'] = {} if light else wp_pageviews(titles)
 
+    if light:
+        files = [file_from_url(p['image']) for p in places] + [l['image'] for l in listings if l.get('image')]
+        files += [file_from_url(s['image']) for s in raw['summaries'].values() if s.get('image')]
+        raw['commons'] = safe('commons', lambda: commons_info([f for f in files if f]), {})
+        os.makedirs(os.path.join(ROOT, 'raw'), exist_ok=True)
+        json.dump(raw, open(os.path.join(ROOT, 'raw', f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        log('saved (photos only)', cid)
+        return
     # City article: history and facts
     text, cq = safe('city article', lambda: wp_plaintext(cfg.get('wp', cfg['name'])), ('', ''))
     raw['city_article'] = text[:40000]

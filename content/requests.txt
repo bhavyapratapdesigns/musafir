@@ -1,4 +1,14 @@
 # City ids to fetch on the next robot run, one per line
+hyderabad
+pune
+amritsar
+jodhpur
+panjim
+udaipur
+jaisalmer
+indore
+varanasi
+kolkata
 agra
 lucknow
 rishikesh
@@ -11,3 +21,9 @@ puducherry
 bhubaneswar
 chandigarh
 bhopal
+jaipur
+ahmedabad
+mumbai
+delhi
+bengaluru
+chennai
