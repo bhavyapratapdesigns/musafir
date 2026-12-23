@@ -38,7 +38,10 @@ summary failed Pilar Seminary Museum gave up on https://en.wikipedia.org/api/res
 summary failed Pilar Seminary Museum, Goa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pilar_Seminary_Museum%2C_Goa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pilar_Seminary_Museum%2C_Goa
 summary failed Sound and Light Gallery Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum
 summary failed Sound and Light Gallery Museum, Goa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum%2C_Goa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum%2C_Goa
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
 located on OSM 2
-photos found at the spot 23
-photos 412
+located by address search 1
+photos found at the spot 20
+photos 409
 saved panjim

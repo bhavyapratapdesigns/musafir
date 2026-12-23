@@ -47,7 +47,10 @@ summary failed Bindaas, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/
 summary failed Princess Trails gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails
 summary failed Princess Trails, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur
 summary failed Animal Aid Unlimited, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur
-located on OSM 13
-photos found at the spot 10
-photos 366
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 5
+located by address search 4
+photos found at the spot 8
+photos 364
 saved udaipur

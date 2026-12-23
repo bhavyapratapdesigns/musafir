@@ -2,7 +2,6 @@
 listings 119
 wikidata places 109
 dish candidates 353 wikidata dishes 26
-summary failed Specialty food gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Specialty_food: HTTP 429
 summary failed Toot Sahib gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Toot_Sahib: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Toot_Sahib
 summary failed Maharaja Ranjith Singh Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjith_Singh_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjith_Singh_Museum
 summary failed Maharaja Ranjith Singh Museum, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjith_Singh_Museum%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjith_Singh_Museum%2C_Amritsar
@@ -64,17 +63,8 @@ summary failed Amritsar Heritage Walk gave up on https://en.wikipedia.org/api/re
 summary failed Amritsar Heritage Walk, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amritsar_Heritage_Walk%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amritsar_Heritage_Walk%2C_Amritsar
 summary failed Old City Shopping gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping
 summary failed Old City Shopping, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 located on OSM 3
-photos found at the spot 6
-photos 387
+located by address search 3
+photos found at the spot 10
+photos 389
 saved amritsar

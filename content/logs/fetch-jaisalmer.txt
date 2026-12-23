@@ -21,7 +21,11 @@ summary failed Sunset point gave up on https://en.wikipedia.org/api/rest_v1/page
 summary failed Sunset point, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer
 overpass retry Expecting value: line 1 column 1 (char 0)
 overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 6
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+overpass retry Expecting value: line 1 column 1 (char 0)
+located on OSM 4
+located by address search 1
 photos found at the spot 6
 photos 334
 saved jaisalmer
