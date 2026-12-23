@@ -19,13 +19,8 @@ summary failed Sam Sand Dunes, Jaisalmer gave up on https://en.wikipedia.org/api
 summary failed Suryagarh, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Suryagarh%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Suryagarh%2C_Jaisalmer
 summary failed Sunset point gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point
 summary failed Sunset point, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
 located on OSM 4
 located by address search 1
-photos found at the spot 6
-photos 334
+photos found at the spot 2
+photos 330
 saved jaisalmer
