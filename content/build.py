@@ -535,6 +535,14 @@ def fill_gaps(cfg, raw, path):
     return out, added
 
 
+def prefer_local(photos):
+    """Use the downloaded copy in public/photos when the robot has already saved one."""
+    for k, v in photos.items():
+        if v and v.get('url') and os.path.exists(os.path.join(PUB, 'photos', f'{k}.jpg')):
+            v = dict(v); v['file'] = f'{k}.jpg'; v.pop('url', None); photos[k] = v
+    return photos
+
+
 def apply_overrides(out, cid):
     path = os.path.join(ROOT, 'overrides', f'{cid}.json')
     if not os.path.exists(path):
@@ -649,10 +657,12 @@ def main(want):
             path = os.path.join(PUB, 'data', 'cities', f'{cid}.json')
             if os.path.exists(path):
                 out, added = fill_gaps(cfg, raw, path)
+                prefer_local(out['photos'])
                 json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
                 print(f'{cid}: hand-written, {added} missing photos added')
             continue
         out = build_city(cfg, raw)
+        prefer_local(out['photos'])
         c = out['city']
         print(f'{cid}: {len(c["places"])} places ({sum(1 for p in c["places"] if p.get("gem"))} gems), {len(c["food"])} food, '
               f'{len(c["dishes"])} dishes, {len(out["photos"])} photos')
