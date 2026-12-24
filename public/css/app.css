@@ -1238,7 +1238,7 @@ img{-webkit-user-drag:none}
 :root[data-look="rang"] .daypill b{font-size:.95rem}
 :root[data-look="rang"] .daypill small{font-size:.62rem;max-width:92px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 :root[data-look="rang"] .app:has(.trip-head) .h1:not(.trip-head .h1),:root[data-look="rang"] .app:has(.trip-head) .h-sans{font-size:1.3rem;line-height:1.15}
-:root[data-look="rang"] .app:has(.trip-head) .daylabel{font-size:.66rem}
+:root[data-look="rang"] .app:has(.trip-head) .daylabel{font-size:.72rem}
 :root[data-look="rang"] .tl-item{grid-template-columns:50px 18px minmax(0,1fr)}
 :root[data-look="rang"] .tl-time{font-size:.8rem;padding-top:12px}
 :root[data-look="rang"] .tl-time small{font-size:.64rem}
@@ -1296,3 +1296,16 @@ img{-webkit-user-drag:none}
 @media (max-width:370px){:root[data-look="rang"] .trip-head .h1{font-size:2rem}}
 /* City name: cream white with the rani-pink offset shadow (no yellow) */
 :root[data-look="rang"] .ch-name{color:#FFF7EE;text-shadow:3px 3px 0 #D6156C}
+
+/* ===== Dec 25: app language picker (Profile → App settings) ===== */
+:root[data-look="rang"] .lang-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+:root[data-look="rang"] .lang-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:11px 14px;border:1.5px solid var(--line);border-radius:18px;background:transparent;color:var(--ink);text-align:left;cursor:pointer}
+:root[data-look="rang"] .lang-card b{font:700 1.15rem/1.25 "Baloo 2","Noto Sans Devanagari","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Bengali","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Malayalam",var(--sans)}
+:root[data-look="rang"] .lang-card small{font:500 .85rem/1.2 var(--sans);opacity:.68}
+:root[data-look="rang"] .lang-card[aria-checked="true"]{border:2.5px solid #D6156C;padding:10px 13px}
+:root[data-theme="dark"][data-look="rang"] .lang-card[aria-checked="true"]{border-color:#FF4F96}
+@media (prefers-color-scheme:dark){:root[data-look="rang"]:not([data-theme="light"]) .lang-card[aria-checked="true"]{border-color:#FF4F96}}
+:root[data-look="rang"] .lang-card:focus-visible{outline:3px solid var(--mango);outline-offset:2px}
+/* Indian-script labels run longer: keep menu labels on one line */
+:root[data-look="rang"]:not([data-ui-lang="en"]) .nav button .lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 2px;line-height:1.35}
+:root[data-look="rang"][data-ui-lang="ta"] .nav button .lb,:root[data-look="rang"][data-ui-lang="ml"] .nav button .lb,:root[data-look="rang"][data-ui-lang="te"] .nav button .lb,:root[data-look="rang"][data-ui-lang="kn"] .nav button .lb{font-size:.72rem}

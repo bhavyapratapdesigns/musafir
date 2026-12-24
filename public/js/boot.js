@@ -4,7 +4,7 @@
 (function () {
   const BASE = "/data";
   const APP_SCRIPTS = ["/js/data.js", "/js/app.js", "/js/01-native-names.js", "/js/02-cards-and-splash.js",
-    "/js/03-trip-and-city.js", "/js/04-profile.js", "/js/05-onboarding-and-nav.js"];
+    "/js/03-trip-and-city.js", "/js/04-profile.js", "/js/05-onboarding-and-nav.js", "/js/06-language.js"];
   let preview = false;
   try {
     if (/[?&]preview\b/.test(location.search)) localStorage.setItem("musafir.preview", "1");

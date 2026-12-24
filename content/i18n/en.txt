@@ -1,0 +1,383 @@
+Home
+Explore
+Plans
+Trips
+Saved
+Profile
+Back
+Close
+Next
+Previous
+Skip
+Done
+Save
+Delete
+Remove
+Open
+Search
+See all
+Show all
+Read more
+All
+Everything
+Featured
+For you
+Coming soon
+{0}, coming soon
+Good morning
+Hey, explorer!
+Hey, {0}!
+Where shall we wander today?
+Discover India
+India, city by city
+Ready to explore
+Start exploring
+Start with a city
+More cities soon
+Cities
+Places
+Food
+Dishes
+Phrases
+Overview
+History
+Good to know
+Must-see
+Hidden gem
+Hidden gems
+Top 10
+Top 10 places
+Things to do
+Things to do in {0}
+Food guide
+What to eat in {0}
+Taste of {0}
+{0} in {#1} days
+{0}, {#1} days
+Ready-made itinerary
+Itineraries
+Explore {0}
+Open the full {0} guide
+Open {0} guide
+Full city guide
+Guide coming soon
+Create a trip
+Create a trip in {0}
+Create my trip
+New trip
+Add to Plans
+Add to my {0} plan
+Add to a trip
+Add a city
+Add a stop
+Add anyway
+Add to day {#0}
+My Trips
+Your trip
+Your trip is ready
+No trips yet
+Nothing saved yet
+Your collection
+Your picks
+Create a trip here, or pick places in Plans and turn them into one.
+Tap the bookmark on any place, dish or restaurant to keep it here.
+Add the cities you're heading to. Then explore each one, pick the places you want, and turn them into a trip.
+Add cities to Plans and this shows guides for them. Until then, a few picks.
+Type a city to add
+Type a city name
+Search cities, places, dishes, restaurants
+Try a dish like kachori, a place like stepwell, or a city name.
+Filter and search
+Filter places
+Filter search
+Based on your recent searches
+Places to eat
+Where to eat
+Where to try it
+Dishes to try
+Famous local dishes
+Eat like a local
+Known for
+Also called
+Hours
+Price
+Cost
+Free
+Free entry
+Time needed
+Best time
+Best season
+Getting around
+Airport
+Language
+Weather through the year
+Typical temperatures by month
+Emergency numbers, all of India
+Emergency (police, fire, ambulance)
+Ambulance
+Tourist helpline
+Open in Google Maps
+See it on Google Maps
+Read about it on Wikipedia
+Photo credits
+Photos from Wikimedia Commons, used under their free licences.
+Copy phrase
+Copied
+Tap a dot · pinch or use + to zoom
+Tap a pin
+Zoom in
+Zoom out
+Reset map
+Day route
+All days
+Day {#0}
+DAY {#0}
+Edit day
+Move up
+Move down
+Move to another day
+Swap for something else
+This day is empty. Add a stop to get started.
+Nothing planned yet.
+Didn't fit this day
+Start {#0} from your stay
+Walk, about {#0} min
+Auto or cab, about {#0} min
+free time, {0}
+until {#0}
+{#0} h {#1} min
+{#0} h
+{#0} min
+{#0} min before
+Breakfast
+Brunch
+Lunch
+Snack
+Dinner
+Morning
+Late afternoon
+Evenings
+Rest break after lunch
+Estimated spend
+Estimate for this plan
+per person
+per person for {#0} days
+≈ {0} a day
+Food {0}
+Tickets {0}
+Local travel {0}
+Rough figures, not counting your stay or shopping. They update as you edit the plan.
+Not counting your stay or shopping.
+Travel times are estimates from distance. Check opening hours and closing days before you go.
+Trip start date
+Add dates to get reminders
+Turn on reminders in Profile
+Trip style
+Pace and comfort
+Who's going
+Solo
+Couple
+Family with kids
+With elders
+Friends
+Work trip
+{#0} adult
+How many days
+Fewer days
+More days
+{#0} days
+First day
+Start the day at
+Be back by
+I'm only free in the evenings
+When
+Where to
+What you want to see
+This trip is about
+Must include
+Only use these places
+Skip these
+Plan these meals
+Food for this trip
+Food style
+Non-veg you enjoy
+Avoid steep climbs and long stairs
+Tap a section to change it. Every choice changes the plan.
+Plans that fit your day
+How plans are made
+Relaxed
+Balanced
+Packed
+About 3 stops a day, late start
+About 4 stops a day
+5 stops, early start
+Balanced pace
+Up to 5
+Shoestring
+Comfortable
+Treat yourself
+Shoestring: free sights, street food
+Comfortable: tickets and sit-down meals
+Treat yourself: palaces, fine dining
+Vegetarian
+Jain
+Vegan
+Eggetarian
+Non-vegetarian
+Veg
+Non-veg
+Pure veg
+Pure-veg places only
+No onion, garlic or root vegetables
+No dairy; we flag what to ask for
+Vegetarian plus eggs
+Everything is on the table
+Showing pure-veg places, based on your food preference.
+History & heritage
+Shopping & markets
+Nature & views
+Art & culture
+Temples & spiritual
+Local experiences
+Evenings out
+Food & street food
+Heritage
+Markets
+Nature
+Art
+Spiritual
+Experiences
+Historic
+Palaces
+Temples
+Outdoors
+Architecture
+Restaurant
+Cafe
+Street food
+Sweets
+Snacks & sweets
+Thali
+Matches your interest in {0}
+{#0} interests
+Pick as many as you like
+Pick as many as you like.
+Your city companion
+Create your profile
+What should we call you?
+Your first name
+Your name
+Name
+Just a first name. It stays on this phone.
+How do you eat?
+How do you like to travel?
+What pulls you to a city?
+Step {#0} of {#1}
+{#0} of {#1}
+Skip and use defaults
+Skip setup, use defaults
+Skip the rest, use defaults
+Open Musafir
+Build trips your way
+Travel preferences
+Food, spice, budget, pace and interests
+Spice
+Mild
+Medium
+Bring it on
+Budget
+Used to cost your trips
+Pace
+Interests
+App settings
+Appearance and trip reminders
+Appearance, language and trip reminders
+Appearance
+System
+Light
+Dark
+App language
+Place names, descriptions and articles stay in English for now.
+Trip reminders
+Remind me before each stop
+Reminders show in Notifications on the home screen
+About Musafir
+How your plans are made
+Plans come from a set of rules, not AI. Each place in the guide carries its area, opening hours, time needed and who it suits. Your answers rank the places, nearby ones are grouped into the same day, and meals are picked to match your diet. No accounts, feeds or followers.
+See the welcome screens again
+Your data
+Stored only on this phone
+Your profile, photo, saved places and trips are stored only on this phone.
+Erase my data
+Tap again to erase everything
+Add your name
+Change profile photo
+Tap the circle to add a photo
+Remove photo
+Photo updated
+Photo removed
+Notifications
+No reminders coming up
+Reminders show here inside the app. Alerts on your phone's lock screen will need the installed app.
+Plans with a start date send a reminder before every stop.
+Back to plans
+Already in this plan
+Removed from saved
+Removed from your plan
+Plan deleted
+Saved to My Trips. Add a start date for reminders.
+{0} added to Plans
+{0} removed from Plans
+Added to your {0} plan
+Added to day {#0}
+Moved to day {#0}
+Added {0}
+Swapped in {0}
+No other places left to swap in
+Every place in this guide is already in your plan.
+{#0} min read
+{#0} dishes
+{#0} places to eat
+{#0} places
+{#0} stops
+Loading India, city by city…
+Try again
+about {0} a day
+{#0} stops a day
+Auto & cabs
+{#0} cities ready to explore
+{#0} on the way
+Forts, bazaars, temples and hidden gems across {#0} Indian cities, and more on the way.
+Pick your days, food and budget. Musafir lays out each day, hour by hour, with travel times.
+Every city's signature dishes, and the places that make them best.
+Reminders arrive {#0} minutes before each stop. You can change this in Profile.
+Days start at {#0}.
+The 10 places to see in {0}
+{#0} dishes to eat in {1}
+{0}'s quieter corners
+Know
+All places
+All food
+Shop, see and do
+{0}, India
+Save dish
+Save to My Trips
+Only on this phone
+See the list
+Late
+Main
+Once saved, you can set dates, rearrange stops and get reminders.
+No ticket needed. Just walk in during opening hours.
+Places, food and history in the city guide
+Restaurants, thalis & sweet shops
+Street food & night markets
+Copy {#0}
+{0} on the map of {1}
+Map of India with {#0} ready cities and {#1} upcoming cities
+Beyond the must-sees
+Hidden gems across India
+{#0} days in {1}
+{#0} places in {1} known for it
+A {0} speciality
+A great first city
+World Heritage India

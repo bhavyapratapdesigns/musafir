@@ -7,7 +7,7 @@ Musafir is Bhavya's India-first city guide and trip planner. Read this before ch
 - **Mobile only** (iPhone and Android). It ships first as an installable web app (PWA) on Netlify, and later gets wrapped with Capacitor for the Play Store and App Store.
 - **It is an online app.** City data is not built into the app: `public/js/boot.js` fetches `public/data/index.json` and every live city's `public/data/cities/<id>.json` when the app opens, then starts the app. The offline worker keeps the last copy, so trips and visited cities still open offline.
 - Plain HTML, CSS and JavaScript, with no framework and no build step. The site is the `public/` folder.
-- The user's own data (profile, saved items, trips) stays in the phone's `localStorage` (keys `musafir.v1`, `musafir.theme`, `musafir-avatar`).
+- The user's own data (profile, saved items, trips) stays in the phone's `localStorage` (keys `musafir.v1`, `musafir.theme`, `musafir-avatar`, `musafir.lang`).
 
 ## The look is final: "T4 / rang"
 Bhavya chose T4 as the final design. Keep every new screen consistent with it.
@@ -35,6 +35,8 @@ public/
   js/03-trip-and-city.js     trip header photo, explore-city bar, city cover choices
   js/04-profile.js           profile screen: photo, name, collapsible sections
   js/05-onboarding-and-nav.js cinematic onboarding, gliding nav pill
+  js/06-language.js          app language (10 Indian languages): picker in Profile → App settings, translates UI text on screen
+  i18n/<code>.json           built UI translations (do not edit; see content/i18n)
   photos/                    local photos for the first 8 cities and the city maps; newer photos are Wikimedia URLs
   sw.js, manifest.webmanifest, icons/
 content/                     the content robot (see below)
@@ -43,8 +45,15 @@ docs/CONTENT-GUIDE.md        how to add cities, places, food, dishes, articles a
 ```
 How it works:
 - `render()` rebuilds `#app` from the view map (`home, explore, list (Plans), trips, trip, city, plan, saved, me, alerts, collection, onboard`). Clicks are delegated through `data-act` / `data-arg` to `A[act]`.
-- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `05-…` and give them the next number.
+- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `06-…` and give them the next number.
 - Photos: `PH[key]` is a file name in /photos or a full URL; always go through `photoURL()`. Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
+
+## App language
+- 10 UI languages: English, Hindi, Marathi, Gujarati, Punjabi, Bengali, Tamil, Telugu, Kannada, Malayalam. Chosen in Profile → App settings; stored as `musafir.lang`.
+- Only the app's own words are translated (menus, buttons, labels, messages). Place names, descriptions and articles stay in English.
+- `content/i18n/en.txt` lists every UI string, one per line; each `<code>.txt` has the translation on the same line. `{0}` is any text (a city name), `{#0}` a number or time. Run `python3 content/build_i18n.py` to rebuild `public/i18n/*.json`.
+- New UI text: add the English line at the end of `en.txt` and the same line in every language file, then rebuild. `06-language.js` swaps text on screen after each render, so app code stays in English.
+- Long words: Tamil, Telugu, Kannada and Malayalam use shorter menu-bar words (`NAV` in `06-language.js`).
 
 ## Content robot (content/)
 - `content/cities.json` is the list of cities. `auto:false` = hand-written city (Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara): never rewrite its text; the robot only adds missing photos.
