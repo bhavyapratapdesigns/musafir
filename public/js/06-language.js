@@ -31,7 +31,7 @@
     if(r==null&&t.includes(" · ")){const ps=t.split(" · "),out=ps.map(part);if(out.some((x,i)=>x!==ps[i]))r=out.join(" · ")}
     return r==null?s:m[1]+r+m[3];
   }
-  window.T=s=>D?tr(s):s;
+  window.trUI=s=>D?tr(s):s;
 
   const ATTRS=["placeholder","aria-label","title","alt"];
   function walk(root){
@@ -64,7 +64,7 @@
   function setLang(code,quiet){
     const prev=lang;lang=code;try{localStorage.setItem(KEY,code)}catch(_){}
     applyLang();
-    return load(code).then(()=>{render();if(!quiet)toast(code==="en"?"Language: English":T("App language")+": "+LANGS.find(l=>l[0]===code)[1])})
+    return load(code).then(()=>{render();if(!quiet)toast(code==="en"?"Language: English":trUI("App language")+": "+LANGS.find(l=>l[0]===code)[1])})
       .catch(()=>{lang=prev;try{localStorage.setItem(KEY,prev)}catch(_){}applyLang();toast("Couldn't load that language. Check your connection and try again.")});
   }
 
