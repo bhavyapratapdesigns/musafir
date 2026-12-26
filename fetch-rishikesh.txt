@@ -2,7 +2,6 @@
 listings 120
 wikidata places 47
 dish candidates 182 wikidata dishes 3
-summary failed Kotdwar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kotdwar: HTTP 429
 summary failed Thechwani gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thechwani: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thechwani
 summary failed Bharat Mandir gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mandir: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mandir
 summary failed Bharat Mandir, Rishikesh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mandir%2C_Rishikesh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharat_Mandir%2C_Rishikesh
@@ -55,6 +54,7 @@ summary failed Shivpuri, Uttarakhand gave up on https://en.wikipedia.org/api/res
 summary failed Neer Garh Waterfall gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Neer_Garh_Waterfall: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Neer_Garh_Waterfall
 summary failed Kaudiyala gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kaudiyala: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kaudiyala
 summary failed Vashistha Cave gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vashistha_Cave: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vashistha_Cave
+summary failed Kunjapuri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kunjapuri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kunjapuri
 extra place Lakshman Jhula -> Lakshman Jhula {'lat': 30.12636111, 'lon': 78.32988889}
 extra place Ram Jhula -> Ram Jhula {'lat': 30.1233, 'lon': 78.3145}
 extra place Triveni Ghat -> Triveni Ghat {'lat': 29.98467611, 'lon': 78.91548139}
@@ -73,8 +73,13 @@ extra place not found Trayambakeshwar Temple, Rishikesh
 extra place not found Kaudiyala
 extra place Beatles Ashram -> Beatles Ashram {'lat': 30.109745, 'lon': 78.312774}
 extra place not found Vashistha Cave
+extra place not found Kunjapuri
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 located on OSM 7
 located by address search 0
 photos found at the spot 15
-photos 206
+photos 207
 saved rishikesh
