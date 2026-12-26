@@ -1,0 +1,77 @@
+{
+ "add_food": [
+  {
+   "id": "paldhaba",
+   "name": "Pal Dhaba",
+   "area": "Sector 28",
+   "lat": 30.719,
+   "lng": 76.805,
+   "hours": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Late-night dhaba famous for butter chicken.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Butter chicken"
+  },
+  {
+   "id": "sindhisweets",
+   "name": "Sindhi Sweets",
+   "area": "Sector 17",
+   "lat": 30.741,
+   "lng": 76.782,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Sweets and chole bhature since 1950s.",
+   "photoDish": "Chole bhature"
+  },
+  {
+   "id": "swagath",
+   "name": "Swagath",
+   "area": "Sector 26",
+   "lat": 30.728,
+   "lng": 76.81,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Coastal seafood and North Indian curries.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ]
+}

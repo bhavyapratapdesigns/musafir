@@ -1,0 +1,140 @@
+{
+ "add_food": [
+  {
+   "id": "vinayakamylari",
+   "name": "Vinayaka Mylari",
+   "area": "Nazarbad",
+   "lat": 12.308,
+   "lng": 76.664,
+   "hours": [
+    [
+     "07:00",
+     "12:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Soft, buttery Mylari dosa with coconut chutney, a Mysuru breakfast must.",
+   "photoDish": "Mysore masala dosa"
+  },
+  {
+   "id": "gurusweets",
+   "name": "Guru Sweet Mart",
+   "area": "Devaraja Market",
+   "lat": 12.3112,
+   "lng": 76.6522,
+   "hours": [
+    [
+     "09:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "The family shop said to descend from the inventor of Mysore pak.",
+   "photoDish": "Mysore pak"
+  },
+  {
+   "id": "rrr",
+   "name": "Hotel RRR",
+   "area": "Gandhi Square",
+   "lat": 12.3085,
+   "lng": 76.653,
+   "hours": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Andhra-style meals on banana leaf with spicy curries.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "hanumanthu",
+   "name": "Hanumanthu Mess",
+   "area": "Mandi Mohalla",
+   "lat": 12.315,
+   "lng": 76.65,
+   "hours": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Famous for mutton pulao and chops, sold out by mid-afternoon.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "dasaprakashmys",
+   "name": "Dasaprakash",
+   "area": "Gandhi Square",
+   "lat": 12.3088,
+   "lng": 76.6535,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Classic vegetarian hotel for idli, vada and filter coffee.",
+   "photoDish": "Idli"
+  },
+  {
+   "id": "malgudi",
+   "name": "Malgudi Cafe, The Green Hotel",
+   "area": "Jayalakshmipuram",
+   "lat": 12.322,
+   "lng": 76.623,
+   "hours": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack",
+    "lunch"
+   ],
+   "price": 2,
+   "dish": "Garden cafe in a heritage palace hotel.",
+   "photoDish": "Filter coffee"
+  }
+ ]
+}

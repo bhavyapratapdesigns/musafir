@@ -96,6 +96,80 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "natrajdining",
+   "name": "Natraj Dining Hall",
+   "area": "Bapu Bazaar",
+   "lat": 24.577,
+   "lng": 73.696,
+   "hours": [
+    [
+     "10:30",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Unlimited Rajasthani thali, a local favourite.",
+   "photoDish": "Dal baati"
+  },
+  {
+   "id": "savagegarden",
+   "name": "Savage Garden",
+   "area": "Gangaur Ghat",
+   "lat": 24.5805,
+   "lng": 73.6835,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Courtyard restaurant in an old haveli.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "jagatniwas",
+   "name": "Jagat Niwas Palace rooftop",
+   "area": "Lal Ghat",
+   "lat": 24.5788,
+   "lng": 73.6845,
+   "hours": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Lakeside rooftop dining in a heritage hotel.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
   }
  ],
  "photos": {

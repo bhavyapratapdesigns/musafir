@@ -1,0 +1,139 @@
+{
+ "add_food": [
+  {
+   "id": "baljees",
+   "name": "Baljees",
+   "area": "Mall Road",
+   "lat": 31.1042,
+   "lng": 77.1728,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Mall Road institution since 1950s for dosas, chole bhature and sweets."
+  },
+  {
+   "id": "wakeandbake",
+   "name": "Wake & Bake Cafe",
+   "area": "Mall Road",
+   "lat": 31.1045,
+   "lng": 77.1735,
+   "hours": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Upstairs cafe with valley views, pizzas and coffee.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "simlatimes",
+   "name": "Cafe Simla Times",
+   "area": "Mall Road",
+   "lat": 31.1043,
+   "lng": 77.174,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Bright rooftop cafe off the Mall for wood-fired pizza and music.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "himachalirasoi",
+   "name": "Himachali Rasoi",
+   "area": "Middle Bazaar",
+   "lat": 31.1035,
+   "lng": 77.1725,
+   "hours": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Local Himachali food: siddu, madra and a dham-style thali.",
+   "photoDish": "Dham"
+  },
+  {
+   "id": "honeyhut",
+   "name": "Honey Hut",
+   "area": "Mall Road",
+   "lat": 31.1046,
+   "lng": 77.1738,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Cosy cafe for honey-sweetened drinks, waffles and shakes."
+  },
+  {
+   "id": "krishnabakers",
+   "name": "Krishna Bakers",
+   "area": "Mall Road",
+   "lat": 31.1041,
+   "lng": 77.1722,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old bakery for patties, pastries and hot tea."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "add_food": [
+  {
+   "id": "idris",
+   "name": "Idris Biryani",
+   "area": "Raja Bazar, Chowk",
+   "lat": 26.868,
+   "lng": 80.905,
+   "hours": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Small shop for fragrant Awadhi mutton biryani.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Biryani"
+  },
+  {
+   "id": "rahims",
+   "name": "Rahim's Nihari",
+   "area": "Chowk",
+   "lat": 26.87,
+   "lng": 80.911,
+   "hours": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Slow-cooked nihari with soft kulcha, best in the morning.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Nihari"
+  },
+  {
+   "id": "prakashkulfi",
+   "name": "Prakash Kulfi",
+   "area": "Aminabad",
+   "lat": 26.8478,
+   "lng": 80.9298,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Kulfi with falooda, a Lucknow favourite.",
+   "photoDish": "Kulfi"
+  },
+  {
+   "id": "ramasrey",
+   "name": "Ram Asrey",
+   "area": "Chowk",
+   "lat": 26.8695,
+   "lng": 80.9105,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Historic sweet shop for malai gilori and makhan malai in winter.",
+   "photoDish": "Makhan malai"
+  },
+  {
+   "id": "sharmatea",
+   "name": "Sharma Tea Stall",
+   "area": "Lalbagh",
+   "lat": 26.8535,
+   "lng": 80.939,
+   "hours": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Tea with bun-makhan and samosa, a morning ritual."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "add_food": [
+  {
+   "id": "chotiwala",
+   "name": "Chotiwala",
+   "area": "Swarg Ashram",
+   "lat": 30.1235,
+   "lng": 78.316,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Famous old thali restaurant by Ram Jhula."
+  },
+  {
+   "id": "littlebuddha",
+   "name": "Little Buddha Cafe",
+   "area": "Lakshman Jhula",
+   "lat": 30.126,
+   "lng": 78.331,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Treehouse-style cafe with river views."
+  },
+  {
+   "id": "beatlescafe",
+   "name": "Beatles Cafe",
+   "area": "Lakshman Jhula",
+   "lat": 30.125,
+   "lng": 78.3295,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Riverside cafe with Ganga views and a Beatles theme."
+  },
+  {
+   "id": "bistronirvana",
+   "name": "Bistro Nirvana",
+   "area": "Tapovan",
+   "lat": 30.1305,
+   "lng": 78.3255,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Relaxed cafe for global vegetarian food."
+  },
+  {
+   "id": "madrascafe",
+   "name": "Madras Cafe",
+   "area": "Ram Jhula",
+   "lat": 30.1242,
+   "lng": 78.3152,
+   "hours": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "South Indian breakfasts and thalis near Ram Jhula."
+  },
+  {
+   "id": "ramanas",
+   "name": "Ramana's Garden Cafe",
+   "area": "Tapovan",
+   "lat": 30.131,
+   "lng": 78.324,
+   "hours": [
+    [
+     "12:00",
+     "20:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "lunch"
+   ],
+   "price": 2,
+   "dish": "Organic garden cafe that supports a children's home."
+  }
+ ]
+}

@@ -229,6 +229,18 @@
     "Kashi",
     "Uttar Pradesh",
     "Bhojpur"
+   ],
+   "dishes": [
+    "Kachori",
+    "Jalebi",
+    "Malaiyo",
+    "Banarasi paan",
+    "Lassi",
+    "Thandai",
+    "Litti chokha",
+    "Rabri",
+    "Chaat",
+    "Laung lata"
    ]
   },
   {
@@ -251,6 +263,18 @@
     "Punjab",
     "Punjabi",
     "Amritsari"
+   ],
+   "dishes": [
+    "Amritsari kulcha",
+    "Chole bhature",
+    "Amritsari fish",
+    "Lassi",
+    "Sarson da saag",
+    "Makki di roti",
+    "Butter chicken",
+    "Tandoori chicken",
+    "Jalebi",
+    "Phirni"
    ]
   },
   {
@@ -274,6 +298,32 @@
     "Rajasthan",
     "Rajasthani",
     "Mewar"
+   ],
+   "dishes": [
+    "Dal baati",
+    "Gatte ki sabzi",
+    "Ker sangri",
+    "Laal maas",
+    "Kadhi",
+    "Pyaaz kachori",
+    "Mirchi bada",
+    "Malpua",
+    "Ghevar",
+    "Rabri"
+   ],
+   "extraPlaces": [
+    "City Palace, Udaipur",
+    "Lake Pichola",
+    "Jag Mandir",
+    "Fateh Sagar Lake",
+    "Saheliyon-ki-Bari",
+    "Jagdish Temple",
+    "Bagore Ki Haveli",
+    "Sajjangarh Palace",
+    "Shilpgram",
+    "Eklingji",
+    "Ahar, Udaipur",
+    "Gulab Bagh and Zoo"
    ]
   },
   {
@@ -297,6 +347,31 @@
     "Rajasthani",
     "Marwar",
     "Marwari"
+   ],
+   "dishes": [
+    "Mirchi bada",
+    "Pyaaz kachori",
+    "Dal baati",
+    "Laal maas",
+    "Ker sangri",
+    "Gatte ki sabzi",
+    "Mawa kachori",
+    "Ghevar",
+    "Lassi",
+    "Rabri"
+   ],
+   "extraPlaces": [
+    "Mehrangarh",
+    "Jaswant Thada",
+    "Umaid Bhawan Palace",
+    "Mandore",
+    "Toorji Ka Jhalra",
+    "Rao Jodha Desert Rock Park",
+    "Balsamand Lake",
+    "Kaylana Lake",
+    "Mahamandir",
+    "Ghanta Ghar, Jodhpur",
+    "Sardar Market"
    ]
   },
   {
@@ -320,6 +395,34 @@
     "Rajasthani",
     "Marwar",
     "Thar"
+   ],
+   "dishes": [
+    "Ker sangri",
+    "Dal baati",
+    "Laal maas",
+    "Gatte ki sabzi",
+    "Mirchi bada",
+    "Pyaaz kachori",
+    "Kadhi",
+    "Ghevar",
+    "Mohanthal",
+    "Rabri"
+   ],
+   "extraPlaces": [
+    "Jaisalmer Fort",
+    "Patwon Ki Haveli",
+    "Gadisar Lake",
+    "Salim Singh ki Haveli",
+    "Nathmal Ki Haveli",
+    "Bada Bagh",
+    "Kuldhara",
+    "Sam Sand Dunes",
+    "Vyas Chhatri",
+    "Jaisalmer War Museum",
+    "Khaba Fort",
+    "Lodhruva",
+    "Amar Sagar Lake",
+    "Desert National Park"
    ]
   },
   {
@@ -342,6 +445,31 @@
     "Malwa",
     "Madhya Pradesh",
     "Indori"
+   ],
+   "dishes": [
+    "Poha",
+    "Jalebi",
+    "Bhutte ka kees",
+    "Garadu",
+    "Sabudana khichdi",
+    "Dahi vada",
+    "Kachori",
+    "Shikanji",
+    "Malpua",
+    "Rabri"
+   ],
+   "extraPlaces": [
+    "Rajwada",
+    "Lal Bagh Palace",
+    "Sarafa Bazaar",
+    "Khajrana Ganesh Temple",
+    "Kanch Mandir",
+    "Central Museum, Indore",
+    "Annapurna Temple, Indore",
+    "Patalpani Falls",
+    "Chhatri Baag",
+    "Gommatgiri",
+    "Ralamandal Wildlife Sanctuary"
    ]
   },
   {
@@ -365,6 +493,32 @@
     "Goa",
     "Goan",
     "Konkan"
+   ],
+   "dishes": [
+    "Xacuti",
+    "Vindaloo",
+    "Sorpotel",
+    "Bebinca",
+    "Balchão",
+    "Cafreal",
+    "Sanna (food)",
+    "Feni",
+    "Patoleo",
+    "Solkadhi"
+   ],
+   "extraPlaces": [
+    "Basilica of Bom Jesus",
+    "Se Cathedral",
+    "Fontainhas",
+    "Our Lady of the Immaculate Conception Church, Panaji",
+    "Miramar Beach, Goa",
+    "Dona Paula",
+    "Reis Magos Fort",
+    "Fort Aguada",
+    "Calangute",
+    "Church of St. Cajetan",
+    "Goa State Museum",
+    "Mangueshi Temple"
    ]
   },
   {
@@ -388,6 +542,18 @@
     "Agra",
     "Mughal",
     "Uttar Pradesh"
+   ],
+   "dishes": [
+    "Petha",
+    "Bedmi puri",
+    "Jalebi",
+    "Dalmoth",
+    "Tandoori chicken",
+    "Korma",
+    "Kachori",
+    "Biryani",
+    "Rabri",
+    "Kulfi"
    ]
   },
   {
@@ -411,6 +577,31 @@
     "Awadh",
     "Awadhi",
     "Nawab"
+   ],
+   "dishes": [
+    "Galouti kebab",
+    "Kakori kebab",
+    "Biryani",
+    "Nihari",
+    "Korma",
+    "Sheermal",
+    "Kulcha",
+    "Makhan malai",
+    "Kulfi",
+    "Shahi tukda"
+   ],
+   "extraPlaces": [
+    "Bara Imambara",
+    "Chota Imambara",
+    "Rumi Darwaza",
+    "The Residency, Lucknow",
+    "Hazratganj",
+    "Ambedkar Memorial Park",
+    "La Martinière Lucknow",
+    "Husainabad Clock Tower",
+    "Aminabad",
+    "Dilkusha Kothi",
+    "Chowk, Lucknow"
    ]
   },
   {
@@ -437,6 +628,31 @@
     "Garhwal",
     "Rishikesh",
     "Haridwar"
+   ],
+   "dishes": [
+    "Aloo ke gutke",
+    "Kafuli",
+    "Chainsoo",
+    "Phaanu",
+    "Bal mithai",
+    "Singori",
+    "Arsa",
+    "Chole bhature",
+    "Kachori",
+    "Lassi"
+   ],
+   "extraPlaces": [
+    "Lakshman Jhula",
+    "Ram Jhula",
+    "Triveni Ghat",
+    "Parmarth Niketan",
+    "Chaurasi Kutia",
+    "Neelkanth Mahadev Temple",
+    "Rajaji National Park",
+    "Kunjapuri Temple",
+    "Vashishta Gufa",
+    "Swarg Ashram",
+    "Shivpuri, Uttarakhand"
    ]
   },
   {
@@ -459,6 +675,32 @@
     "Mysore",
     "Mysuru",
     "Karnataka"
+   ],
+   "dishes": [
+    "Mysore pak",
+    "Mysore masala dosa",
+    "Bisi bele bath",
+    "Ragi mudde",
+    "Maddur vada",
+    "Chitranna",
+    "Kesari bath",
+    "Holige",
+    "Idli",
+    "Filter coffee"
+   ],
+   "extraPlaces": [
+    "Mysore Palace",
+    "Chamundi Hills",
+    "Brindavan Gardens",
+    "St. Philomena's Church, Mysore",
+    "Jaganmohan Palace",
+    "Mysore Zoo",
+    "Karanji Lake",
+    "Srirangapatna",
+    "Ranganathittu Bird Sanctuary",
+    "Lalitha Mahal",
+    "Rail Museum, Mysore",
+    "Devaraja Market"
    ]
   },
   {
@@ -506,6 +748,32 @@
     "Himachal",
     "Shimla",
     "Pahari"
+   ],
+   "dishes": [
+    "Siddu",
+    "Madra",
+    "Chha gosht",
+    "Babru",
+    "Aktori",
+    "Dham (food)",
+    "Momo (food)",
+    "Thukpa",
+    "Kachori",
+    "Gulab jamun"
+   ],
+   "extraPlaces": [
+    "The Ridge, Shimla",
+    "Mall Road, Shimla",
+    "Jakhoo Temple",
+    "Christ Church, Shimla",
+    "Rashtrapati Niwas",
+    "Kufri",
+    "Chadwick Falls",
+    "Gaiety Theatre (Shimla)",
+    "Annandale, Shimla",
+    "Tara Devi Temple",
+    "Naldehra",
+    "Mashobra"
    ]
   },
   {
@@ -530,6 +798,28 @@
     "Nepali",
     "Tibetan",
     "Himalaya"
+   ],
+   "dishes": [
+    "Momo (food)",
+    "Thukpa",
+    "Sel roti",
+    "Shaphaley",
+    "Darjeeling tea",
+    "Chhurpi",
+    "Gundruk",
+    "Thenthuk",
+    "Alu dum",
+    "Laphing"
+   ],
+   "extraPlaces": [
+    "Tiger Hill, Darjeeling",
+    "Batasia Loop",
+    "Darjeeling Himalayan Railway",
+    "Ghum Monastery",
+    "Padmaja Naidu Himalayan Zoological Park",
+    "Himalayan Mountaineering Institute",
+    "Peace Pagoda, Darjeeling",
+    "Happy Valley Tea Estate"
    ]
   },
   {
@@ -552,6 +842,30 @@
     "Madurai",
     "Tamil",
     "Chettinad"
+   ],
+   "dishes": [
+    "Jigarthanda",
+    "Kothu parotta",
+    "Parotta",
+    "Idli",
+    "Paniyaram",
+    "Paruthi paal",
+    "Kari dosa",
+    "Sambar",
+    "Pongal (dish)",
+    "Halwa"
+   ],
+   "extraPlaces": [
+    "Meenakshi Temple",
+    "Thirumalai Nayak Palace",
+    "Gandhi Memorial Museum, Madurai",
+    "Vandiyur Mariamman Teppakulam",
+    "Alagar Koyil",
+    "Thiruparankundram Murugan Temple",
+    "Koodal Azhagar Temple",
+    "Samanar Hills",
+    "Pazhamudircholai",
+    "Kazimar Big Mosque"
    ]
   },
   {
@@ -575,6 +889,32 @@
     "Pondicherry",
     "Puducherry",
     "French"
+   ],
+   "dishes": [
+    "Crêpe",
+    "Croissant",
+    "Ratatouille",
+    "Bouillabaisse",
+    "Masala dosa",
+    "Idli",
+    "Meen kuzhambu",
+    "Kozhukattai",
+    "Filter coffee",
+    "Payasam"
+   ],
+   "extraPlaces": [
+    "Promenade Beach",
+    "Sri Aurobindo Ashram",
+    "Auroville",
+    "Paradise Beach",
+    "Basilica of the Sacred Heart of Jesus, Puducherry",
+    "Immaculate Conception Cathedral, Puducherry",
+    "Manakula Vinayagar Temple",
+    "Pondicherry Museum",
+    "Bharathi Park",
+    "Serenity Beach",
+    "Ousteri Lake",
+    "Aayi Mandapam"
    ]
   },
   {
@@ -597,6 +937,18 @@
     "Odisha",
     "Odia",
     "Kalinga"
+   ],
+   "dishes": [
+    "Dalma (food)",
+    "Pakhala",
+    "Chhena poda",
+    "Rasgulla",
+    "Chhena gaja",
+    "Chhena jhili",
+    "Santula",
+    "Khaja (food)",
+    "Panipuri",
+    "Dahi vada"
    ]
   },
   {
@@ -619,6 +971,29 @@
     "Chandigarh",
     "Punjab",
     "Punjabi"
+   ],
+   "dishes": [
+    "Chole bhature",
+    "Butter chicken",
+    "Sarson da saag",
+    "Makki di roti",
+    "Amritsari kulcha",
+    "Lassi",
+    "Tandoori chicken",
+    "Rajma",
+    "Paratha",
+    "Gajar ka halwa"
+   ],
+   "extraPlaces": [
+    "Rock Garden of Chandigarh",
+    "Sukhna Lake",
+    "Capitol Complex",
+    "Zakir Hussain Rose Garden",
+    "Government Museum and Art Gallery, Chandigarh",
+    "Pinjore Gardens",
+    "Sector 17, Chandigarh",
+    "Open Hand Monument",
+    "Le Corbusier Centre"
    ]
   },
   {
@@ -641,7 +1016,34 @@
     "Bhopal",
     "Madhya Pradesh",
     "Bhopali"
+   ],
+   "dishes": [
+    "Poha",
+    "Jalebi",
+    "Korma",
+    "Seekh kebab",
+    "Nihari",
+    "Paya (food)",
+    "Biryani",
+    "Sheer khurma",
+    "Paan",
+    "Kulfi"
+   ],
+   "extraPlaces": [
+    "Upper Lake (Bhopal)",
+    "Taj-ul-Masajid",
+    "Bharat Bhavan",
+    "Van Vihar National Park",
+    "Sanchi",
+    "Bhimbetka rock shelters",
+    "Gohar Mahal",
+    "Sadar Manzil",
+    "Moti Masjid, Bhopal",
+    "Shaukat Mahal",
+    "Lakshmi Narayan Temple, Bhopal",
+    "Tribal Museum Bhopal"
    ]
   }
- ]
+ ],
+ "_help_dishes": "Optional per city: \"dishes\" = exact Wikipedia titles of its 10 dishes, in order (the robot uses them instead of guessing); \"extraPlaces\" = Wikipedia titles of sights to add (placed by the article coordinates)."
 }

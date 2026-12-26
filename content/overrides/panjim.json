@@ -1,0 +1,154 @@
+{
+ "add_food": [
+  {
+   "id": "vivapanjim",
+   "name": "Viva Panjim",
+   "area": "Fontainhas",
+   "lat": 15.4968,
+   "lng": 73.8345,
+   "hours": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Homely Goan food in the old Latin quarter.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Xacuti"
+  },
+  {
+   "id": "ritzclassic",
+   "name": "Ritz Classic",
+   "area": "18th June Road",
+   "lat": 15.4975,
+   "lng": 73.827,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Packed at lunch for its Goan fish thali.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "mumskitchen",
+   "name": "Mum's Kitchen",
+   "area": "Miramar",
+   "lat": 15.487,
+   "lng": 73.81,
+   "hours": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old family recipes of Goan Catholic cooking.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Sorpotel"
+  },
+  {
+   "id": "cafebhonsle",
+   "name": "Cafe Bhonsle",
+   "area": "Panaji Market",
+   "lat": 15.4985,
+   "lng": 73.829,
+   "hours": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old cafe for bhaji pav and Goan breakfasts."
+  },
+  {
+   "id": "venite",
+   "name": "Hotel Venite",
+   "area": "Fontainhas",
+   "lat": 15.4972,
+   "lng": 73.8338,
+   "hours": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Tiny balcony restaurant in a Portuguese-era house.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "koknikanteen",
+   "name": "Kokni Kanteen",
+   "area": "Panaji",
+   "lat": 15.499,
+   "lng": 73.826,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Coastal Goan dishes and cafreal.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Cafreal"
+  }
+ ]
+}

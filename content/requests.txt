@@ -1,3 +1,18 @@
-# City ids to fetch on the next robot run, one per line
-# short run: rebuild everything and download newly chosen photos
+agra
+bhopal
+bhubaneswar
+chandigarh
+darjeeling
+indore
 jaisalmer
+jodhpur
+lucknow
+madurai
+mysuru
+panjim
+puducherry
+rishikesh
+shimla
+udaipur
+varanasi
+amritsar

@@ -1,0 +1,146 @@
+{
+ "add_food": [
+  {
+   "id": "penang",
+   "name": "Penang Restaurant",
+   "area": "Laden La Road",
+   "lat": 27.0445,
+   "lng": 88.2645,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Small family place loved for pork and chicken momos.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Momo"
+  },
+  {
+   "id": "hastytasty",
+   "name": "Hasty Tasty",
+   "area": "Nehru Road",
+   "lat": 27.0428,
+   "lng": 88.264,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Vegetarian thalis, dosas and chaat near Chowrasta."
+  },
+  {
+   "id": "nathmulls",
+   "name": "Nathmull's Tea Room",
+   "area": "Laden La Road",
+   "lat": 27.044,
+   "lng": 88.2648,
+   "hours": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Darjeeling's famous tea merchant: taste first flush and buy loose leaf.",
+   "photoDish": "Darjeeling tea"
+  },
+  {
+   "id": "goldentips",
+   "name": "Golden Tips Tea",
+   "area": "Nehru Road",
+   "lat": 27.042,
+   "lng": 88.2643,
+   "hours": [
+    [
+     "09:00",
+     "20:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Tea lounge with valley views and a long tea menu.",
+   "photoDish": "Darjeeling tea"
+  },
+  {
+   "id": "kalimpongcafe",
+   "name": "Kalimpong Cafe",
+   "area": "Chowrasta",
+   "lat": 27.0412,
+   "lng": 88.2652,
+   "hours": [
+    [
+     "09:00",
+     "20:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Tiny spot for momos and steaming thukpa.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Thukpa"
+  },
+  {
+   "id": "frankross",
+   "name": "Frank Ross Cafe",
+   "area": "Nehru Road",
+   "lat": 27.0425,
+   "lng": 88.2641,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Busy cafe for pizzas, noodles and Indian snacks.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ]
+}

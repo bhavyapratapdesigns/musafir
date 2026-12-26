@@ -1,0 +1,151 @@
+{
+ "add_food": [
+  {
+   "id": "desertboys",
+   "name": "Desert Boys Dhani",
+   "area": "Dhibba",
+   "lat": 26.908,
+   "lng": 70.915,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Open-air courtyard with folk music and a Rajasthani thali.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron, Nachana Haveli",
+   "area": "Gandhi Chowk",
+   "lat": 26.915,
+   "lng": 70.909,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop of an old haveli with fort views.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "natrajjsm",
+   "name": "Natraj Restaurant",
+   "area": "Salim Singh ki Haveli",
+   "lat": 26.914,
+   "lng": 70.914,
+   "hours": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop restaurant facing Salim Singh ki Haveli.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
+  },
+  {
+   "id": "chandanshree",
+   "name": "Chandan Shree Restaurant",
+   "area": "Hanuman Chauraha",
+   "lat": 26.916,
+   "lng": 70.906,
+   "hours": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Budget vegetarian thalis, popular with locals.",
+   "photoDish": "Dal baati"
+  },
+  {
+   "id": "dhanraj",
+   "name": "Dhanraj Bhatia Sweets",
+   "area": "Sadar Bazaar",
+   "lat": 26.913,
+   "lng": 70.911,
+   "hours": [
+    [
+     "08:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old sweet shop famous for ghotua laddoo.",
+   "photoDish": "Ghevar"
+  },
+  {
+   "id": "jaisalitaly",
+   "name": "Jaisal Italy",
+   "area": "Fort Gate",
+   "lat": 26.9118,
+   "lng": 70.9128,
+   "hours": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Italian food on a terrace right under the fort walls.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ]
+}

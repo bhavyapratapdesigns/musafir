@@ -225,7 +225,8 @@ def wp_summaries(titles):
             r = get('https://en.wikipedia.org/api/rest_v1/page/summary/' + quote(t.replace(' ', '_'), safe=''), tries=2)
             j = r.json()
             out[t] = {'title': j.get('title'), 'extract': j.get('extract', ''), 'description': j.get('description', ''),
-                      'image': (j.get('originalimage') or {}).get('source', ''), 'type': j.get('type', '')}
+                      'image': (j.get('originalimage') or {}).get('source', ''), 'type': j.get('type', ''),
+                      'coord': j.get('coordinates') or None}
         except Exception as e:
             log('summary failed', t, e)
         time.sleep(0.05)
@@ -505,6 +506,8 @@ def fetch_city(cfg):
         for n in raw['own_names']:
             base = re.sub(r'\s*\(.*?\)|,.*$', '', n).strip()
             titles += [base, f'{base}, {cfg["name"]}', f'{base} ({cfg["name"]})']
+    # hand-picked dishes and extra sights from cities.json (exact Wikipedia titles)
+    titles += cfg.get('dishes', []) + cfg.get('extraPlaces', [])
     titles = list(dict.fromkeys(titles))
     raw['summaries'] = wp_summaries(titles)
     raw['pageviews'] = {} if light else wp_pageviews(titles)

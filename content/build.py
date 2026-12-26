@@ -229,6 +229,19 @@ def build_city(cfg, raw):
         title = title_of(a)
         cands.append({'qid': q, 'name': a['name'], 'lat': a['lat'], 'lng': a['lng'], 'cat': cat, 'title': title, 'image': a.get('image', ''),
                       'sl': a['sitelinks'], 'wdesc': a.get('wdesc', ''), 'insts': insts, 'score': views.get(title, 0) + a['sitelinks'] * 800})
+    # hand-picked sights (cities.json "extraPlaces": exact Wikipedia titles); placed by the article's coordinates
+    for t in cfg.get('extraPlaces', []):
+        sm = summaries.get(t) or {}
+        co = sm.get('coord') or {}
+        lat, lng = co.get('lat'), co.get('lon')
+        if not sm.get('extract') or lat is None or _dist({'lat': lat, 'lng': lng}, cfg) > cfg.get('radius', 15) * 1.6:
+            continue
+        nm = re.sub(r'\s*\(.*?\)$', '', sm.get('title') or t)
+        nm = re.sub(r',\s*' + re.escape(cfg['name']) + r'$', '', nm)
+        c = {'qid': '', 'name': nm, 'lat': lat, 'lng': lng, 'cat': categorise(sm.get('description', '') + ' ' + sm['extract'][:300]) or 'heritage',
+             'title': t, 'image': sm.get('image', ''), 'sl': 0, 'wdesc': sm.get('description', ''), 'insts': '', 'score': views.get(t, 0) + 20000}
+        if not any(_same_place(c, o) for o in cands):
+            cands.append(c)
     for c in cands:
         if re.search(r'stadium|cricket|arena|mall\b', c['name'] + ' ' + c['insts'], re.I):
             c['score'] *= 0.25
@@ -337,7 +350,15 @@ def build_city(cfg, raw):
         if nm in GENERIC_DISHES and not region.search(s['extract']):
             boost -= 4000   # pan-Indian staples only if nothing more local is found
         dish_rows.append((math.sqrt(views.get(title, 0)) + boost, title, s, ph))
-    dish_rows.sort(reverse=True)
+    if cfg.get('dishes'):
+        # hand-picked dishes (cities.json "dishes": exact Wikipedia titles), in the order given
+        # auto picks only fill gaps, and only ones the city's own pages mention
+        dish_rows = [r for r in dish_rows if r[0] >= 6000]
+        for i, title in enumerate(cfg['dishes']):
+            s = summaries.get(title) or {}
+            if s.get('extract') and s.get('type') != 'disambiguation':
+                dish_rows.append((1e9 - i, title, s, photo_for(raw, s.get('image'))))
+    dish_rows.sort(key=lambda r: r[0], reverse=True)
     seen_d = set()
     dish_rows = [r for r in dish_rows if not (r[1].split(' (')[0].lower() in seen_d or seen_d.add(r[1].split(' (')[0].lower()))]
     dishes, dish_photos = [], []
@@ -392,14 +413,15 @@ def build_city(cfg, raw):
                      'dish': dish[:60], 'nv': nv})
         # restaurant photo: the dish it is known for (free sources rarely have restaurant photos)
         for d, ph in zip(dishes, dish_photos):
-            if d['name'] in known:
+            if d['name'] in known and ph:
                 photos[f'f-{cid}-{fid}'] = ph; break
     for d in dishes:
         key = d['name'].lower().split()[0]
         d['at'] = [f['id'] for f in food if key in (f['dish'] + ' ' + f['name']).lower()][:4]
         d['where'] = ', '.join(f['name'] for f in food if f['id'] in d['at'])
     for i, ph in enumerate(dish_photos):
-        photos[f'd-{cid}-{i}'] = ph
+        if ph:
+            photos[f'd-{cid}-{i}'] = ph
 
     # --- city texts ---
     secs = {}
@@ -571,6 +593,19 @@ def apply_overrides(out, cid):
         rows += ov.get('add_' + list_key, [])
         out['city'][list_key] = rows
     out['photos'].update(ov.get('photos', {}))
+    # added restaurants: "photoDish" borrows that dish's photo; dishes list where to try them
+    C = out['city']
+    names = [d['name'].lower() for d in C['dishes']]
+    for f in ov.get('add_food', []):
+        pd = (f.get('photoDish') or '').lower()
+        if pd in names and f'd-{cid}-{names.index(pd)}' in out['photos'] and f'f-{cid}-{f["id"]}' not in ov.get('photos', {}):
+            out['photos'][f'f-{cid}-{f["id"]}'] = out['photos'][f'd-{cid}-{names.index(pd)}']
+    for d in C['dishes']:
+        key = d['name'].lower()
+        extra = [f['id'] for f in ov.get('add_food', []) if key == (f.get('photoDish') or '').lower() or key in (f.get('dish', '') + ' ' + f['name']).lower()]
+        if extra:
+            d['at'] = list(dict.fromkeys((d.get('at') or []) + extra))[:4]
+            d['where'] = ', '.join(f['name'] for f in C['food'] if f['id'] in d['at'])
     out['unesco'].update(ov.get('unesco', {}))
     return out
 
