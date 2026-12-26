@@ -16,7 +16,7 @@ indore: 20 places (7 gems), 15 food, 10 dishes, 11 photos
 panjim: 20 places (8 gems), 16 food, 10 dishes, 22 photos
 agra: 30 places (10 gems), 15 food, 10 dishes, 42 photos
 lucknow: 21 places (9 gems), 16 food, 10 dishes, 29 photos
-rishikesh: 19 places (9 gems), 15 food, 10 dishes, 16 photos
+rishikesh: 20 places (10 gems), 15 food, 10 dishes, 16 photos
 mysuru: 20 places (8 gems), 19 food, 10 dishes, 27 photos
 kochi: 30 places (10 gems), 20 food, 10 dishes, 35 photos
 shimla: 20 places (7 gems), 15 food, 10 dishes, 13 photos
