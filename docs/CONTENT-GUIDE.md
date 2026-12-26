@@ -16,6 +16,10 @@ Musafir builds cities automatically from free, open sources (Wikivoyage, Wikiped
 ```
 `null` hides an entry. Anything else replaces just those fields. The robot applies overrides every time it rebuilds.
 
+**Pick a city's dishes and sights yourself:** in `content/cities.json`, give the city `"dishes": [...]` (exact Wikipedia titles, in order; the robot fills any gap with dishes the city's own pages mention) and `"extraPlaces": [...]` (Wikipedia titles of sights; placed by the article's coordinates). New titles need a robot run on GitHub to fetch their text and photos.
+
+**Add a restaurant with a photo:** in an override's `add_food` entry, set `"photoDish": "<dish name>"` to reuse that dish's photo. The restaurant is also listed under that dish's "where to try it".
+
 **Fill missing photos in the hand-written cities:** put their ids in `content/requests.txt` and commit. The robot only adds photos and never changes your text.
 
 ## By hand (the first 8 cities)

@@ -68,7 +68,8 @@ How it works:
 - `content/cities.json` is the list of cities. `auto:false` = hand-written city (Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara): never rewrite its text; the robot only adds missing photos.
 - `content/fetch.py` (needs internet, runs on GitHub) pulls Wikivoyage listings, Wikidata, Wikipedia summaries and page views, Commons photo credits, OpenStreetMap hours/locations, Open-Meteo climate and an OSM map image into `content/raw/<id>.json` (kept on the `raw-data` branch).
 - `content/build.py` (offline) turns raw into the app format: 30 places (6 must-see, up to 10 gems), 20 food spots, 10 dishes, phrases from `content/phrasebooks.json`, tips, facts, history, climate, map. Restaurant photos use the dish they are known for.
-- `content/overrides/<id>.json` corrects any automatic city (fix a field, hide an entry with null, add entries). Prefer overrides over editing the built JSON, which the robot regenerates.
+- `content/overrides/<id>.json` corrects any automatic city (fix a field, hide an entry with null, add entries). Prefer overrides over editing the built JSON, which the robot regenerates. `add_food` entries can borrow a dish photo with `photoDish`.
+- `cities.json` can hand-pick a city's `dishes` and `extraPlaces` (exact Wikipedia titles); see docs/CONTENT-GUIDE.md.
 - To add cities: add them to `cities.json` (status draft), list their ids in `content/requests.txt`, push. The robot runs, commits the city files; check with `?preview`, then set status live. It also refreshes every Monday.
 - Home features (Top 10, food guide, gems, 2-day plan) and Explore articles (Things to do, dishes) are generated for every city in `app.js`; hand-written ones win.
 
