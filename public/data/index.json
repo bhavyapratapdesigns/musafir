@@ -133,7 +133,7 @@
    "id": "kolkata",
    "name": "Kolkata",
    "state": "West Bengal",
-   "status": "draft",
+   "status": "live",
    "pin": [
     422,
     352
@@ -149,7 +149,7 @@
    "id": "hyderabad",
    "name": "Hyderabad",
    "state": "Telangana",
-   "status": "draft",
+   "status": "live",
    "pin": [
     216,
     467
@@ -165,7 +165,7 @@
    "id": "pune",
    "name": "Pune",
    "state": "Maharashtra",
-   "status": "draft",
+   "status": "live",
    "pin": [
     119,
     442
@@ -357,7 +357,7 @@
    "id": "kochi",
    "name": "Kochi",
    "state": "Kerala",
-   "status": "draft",
+   "status": "live",
    "pin": [
     169,
     635
