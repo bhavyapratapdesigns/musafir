@@ -12,25 +12,28 @@ summary failed MP Tribal Museum, Bhopal gave up on https://en.wikipedia.org/api/
 summary failed Gohar Mahal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gohar_Mahal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gohar_Mahal
 summary failed Sadar Manzil gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sadar_Manzil: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sadar_Manzil
 summary failed Shaukat Mahal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shaukat_Mahal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shaukat_Mahal
+summary failed Bhojpur Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bhojpur_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bhojpur_Temple
 extra place Upper Lake (Bhopal) -> Bhojtal {'lat': 23.25, 'lon': 77.34}
 extra place Taj-ul-Masajid -> Taj-ul-Masajid {'lat': 23.263, 'lon': 77.393}
 extra place Bharat Bhavan -> Bharat Bhavan {'lat': 23.247, 'lon': 77.3923}
 extra place Van Vihar National Park -> Van Vihar National Park {'lat': 23.23, 'lon': 77.36638889}
 extra place Sanchi -> Sanchi Stupa {'lat': 23.479223, 'lon': 77.739683}
 extra place Bhimbetka rock shelters -> Bhimbetka rock shelters {'lat': 22.938415, 'lon': 77.613085}
-extra place Gohar Mahal -> List of palaces in India None
-extra place Sadar Manzil -> Bhopal State {'lat': 23.25, 'lon': 77.4}
+extra place Gohar Mahal -> Gohar None
+extra place not found Sadar Manzil
 extra place Moti Masjid, Bhopal -> Moti Masjid, Bhopal {'lat': 23.25568, 'lon': 77.39891}
-extra place Shaukat Mahal -> Sikandar Begum None
+extra place Shaukat Mahal -> Shaukat Thanvi None
 extra place Lakshmi Narayan Temple, Bhopal -> Lakshmi Narayan Temple, Bhopal {'lat': 23.2383, 'lon': 77.408612}
 extra place Tribal Museum Bhopal -> Tribal Museum Bhopal {'lat': 23.2344, 'lon': 77.3848}
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-located on OSM 0
-located by address search 3
-photos found at the spot 14
-photos 420
+extra place Indira Gandhi Rashtriya Manav Sangrahalaya -> Indira Gandhi Rashtriya Manav Sangrahalaya {'lat': 23.232279, 'lon': 77.37761}
+extra place Bhojpur Temple -> Bhojpur, Madhya Pradesh {'lat': 23.115, 'lon': 77.59527778}
+extra place Shaurya Smarak -> Shaurya Smarak None
+extra place Islamnagar, Bhopal -> Islamnagar, Bhopal {'lat': 23.3547403, 'lon': 77.4171237}
+extra place Kerwa Dam -> Kerwa Dam {'lat': 23.174235, 'lon': 77.365169}
+extra place Lower Lake (Bhopal) -> Lower Lake (Bhopal) {'lat': 23.26666667, 'lon': 77.41666667}
+extra place State Museum, Bhopal -> State Museum, Bhopal {'lat': 23.247, 'lon': 77.3923}
+located on OSM 3
+located by address search 1
+photos found at the spot 11
+photos 418
 saved bhopal

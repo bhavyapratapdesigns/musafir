@@ -41,6 +41,10 @@ summary failed Sound and Light Gallery Museum, Goa gave up on https://en.wikiped
 summary failed Sanna (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29
 summary failed Our Lady of the Immaculate Conception Church, Panaji gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji
 summary failed Church of St. Cajetan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan
+summary failed Church of St. Francis of Assisi, Old Goa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Francis_of_Assisi%2C_Old_Goa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Francis_of_Assisi%2C_Old_Goa
+summary failed Mahalasa Narayani Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahalasa_Narayani_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahalasa_Narayani_Temple
+summary failed Shri Shantadurga Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shri_Shantadurga_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shri_Shantadurga_Temple
+summary failed Panaji Church gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Panaji_Church: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Panaji_Church
 extra place Basilica of Bom Jesus -> Basilica of Bom Jesus {'lat': 15.50087222, 'lon': 73.91151111}
 extra place Se Cathedral -> Se Cathedral {'lat': 15.50377222, 'lon': 73.91233056}
 extra place Fontainhas -> Fontainhas {'lat': 17.188, 'lon': -25.104}
@@ -53,8 +57,15 @@ extra place Calangute -> Calangute {'lat': 15.54166667, 'lon': 73.76194444}
 extra place Church of St. Cajetan -> St. Cajetan Church {'lat': 15.50569444, 'lon': 73.91533333}
 extra place Goa State Museum -> Goa State Museum None
 extra place Mangueshi Temple -> Mangueshi Temple None
+extra place Chapora Fort -> Chapora Fort {'lat': 15.60611111, 'lon': 73.73638889}
+extra place Old Goa -> Old Goa {'lat': 15.503, 'lon': 73.912}
+extra place Church of St. Francis of Assisi, Old Goa -> Church and Convent of St. Francis of Assisi {'lat': 15.50322222, 'lon': 73.91127778}
+extra place Divar -> Divar {'lat': 15.52544444, 'lon': 73.89997222}
+extra place Mahalasa Narayani Temple -> Mahalasa Narayani Temple, Mardol {'lat': 15.441, 'lon': 73.973}
+extra place Shri Shantadurga Temple -> Shantadurga None
+extra place Panaji Church -> Panaji {'lat': 15.49888889, 'lon': 73.82777778}
 located on OSM 2
 located by address search 1
-photos found at the spot 24
-photos 414
+photos found at the spot 14
+photos 406
 saved panjim

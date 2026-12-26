@@ -51,6 +51,10 @@ summary failed Gatte ki sabzi gave up on https://en.wikipedia.org/api/rest_v1/pa
 summary failed Pyaaz kachori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori
 summary failed Sajjangarh Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sajjangarh_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sajjangarh_Palace
 summary failed Ahar, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ahar%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ahar%2C_Udaipur
+summary failed Fateh Prakash Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Fateh_Prakash_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Fateh_Prakash_Palace
+summary failed Badi Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Badi_Lake
+summary failed Vintage Car Museum, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vintage_Car_Museum%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vintage_Car_Museum%2C_Udaipur
+summary failed Doodh Talai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Doodh_Talai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Doodh_Talai
 extra place City Palace, Udaipur -> City Palace, Udaipur None
 extra place Lake Pichola -> Lake Pichola {'lat': 24.572, 'lon': 73.679}
 extra place Jag Mandir -> Jag Mandir Palace {'lat': 24.5672, 'lon': 73.6781}
@@ -58,13 +62,25 @@ extra place Fateh Sagar Lake -> Fateh Sagar Lake {'lat': 24.6, 'lon': 73.67}
 extra place Saheliyon-ki-Bari -> Saheliyon-ki-Bari {'lat': 24.60277778, 'lon': 73.68527778}
 extra place Jagdish Temple -> Jagdish Temple, Udaipur {'lat': 24.579834, 'lon': 73.68386083}
 extra place Bagore Ki Haveli -> Bagore Ki Haveli {'lat': 24.5796687, 'lon': 73.6800357}
-extra place Sajjangarh Palace -> City Palace, Udaipur None
+extra place Sajjangarh Palace -> Sajjangarh Biological Park {'lat': 24.5931841, 'lon': 73.6497259}
 extra place Shilpgram -> Shilpgram, Sawai Madhopur {'lat': 26.01733056, 'lon': 76.50256944}
 extra place Eklingji -> Eklingji {'lat': 24.7459558, 'lon': 73.7222375}
-extra place Ahar, Udaipur -> Udaipur {'lat': 24.58, 'lon': 73.68}
+extra place Ahar, Udaipur -> Ahar Cenotaphs {'lat': 24.58777778, 'lon': 73.71944444}
 extra place Gulab Bagh and Zoo -> Gulab Bagh and Zoo {'lat': 24.57138889, 'lon': 73.69277778}
-located on OSM 13
-located by address search 3
+extra place Monsoon Palace -> Monsoon Palace None
+extra place Fateh Prakash Palace -> Fateh Singh of Mewar None
+extra place Badi Lake -> Lake Badi {'lat': 24.616105, 'lon': 73.622127}
+extra place Gangaur Ghat -> Gangaur Ghat {'lat': 24.579947, 'lon': 73.6817402}
+extra place Vintage Car Museum, Udaipur -> Vintage and Classic Car Museum {'lat': 24.575699, 'lon': 73.6945131}
+extra place Doodh Talai -> Doodh Talai Lake {'lat': 24.5684295, 'lon': 73.6847684}
+extra place Neemach Mata Temple -> Neemach Mata Temple {'lat': 24.61, 'lon': 73.67805556}
+extra place Nagda, Rajasthan -> Nagda, Rajasthan {'lat': 23.4564, 'lon': 75.4131}
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+located on OSM 5
+located by address search 4
 photos found at the spot 10
-photos 367
+photos 369
 saved udaipur

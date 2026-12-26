@@ -27,6 +27,10 @@ summary failed Meen kuzhambu gave up on https://en.wikipedia.org/api/rest_v1/pag
 summary failed Kozhukattai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai
 summary failed Bharathi Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park
 summary failed Serenity Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach
+summary failed Chunnambar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chunnambar
+summary failed Auroville Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Auroville_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Auroville_Beach
+summary failed French War Memorial, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/French_War_Memorial%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/French_War_Memorial%2C_Puducherry
+summary failed Botanical Garden, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Botanical_Garden%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Botanical_Garden%2C_Puducherry
 extra place Promenade Beach -> Promenade Beach {'lat': 11.9325, 'lon': 79.83583333}
 extra place Sri Aurobindo Ashram -> Sri Aurobindo Ashram {'lat': 11.936708, 'lon': 79.834039}
 extra place Auroville -> Auroville {'lat': 12.00694444, 'lon': 79.81055556}
@@ -35,10 +39,17 @@ extra place Basilica of the Sacred Heart of Jesus, Puducherry -> Basilica of the
 extra place Immaculate Conception Cathedral, Puducherry -> Immaculate Conception Cathedral, Pondicherry {'lat': 11.93299, 'lon': 79.83055}
 extra place Manakula Vinayagar Temple -> Manakula Vinayagar Temple {'lat': 11.93583333, 'lon': 79.83361111}
 extra place Pondicherry Museum -> Pondicherry Museum {'lat': 11.93482429, 'lon': 79.8340346}
-extra place Bharathi Park -> Pondicherry {'lat': 11.93401361, 'lon': 79.82902833}
-extra place Serenity Beach -> List of beaches in India None
+extra place Bharathi Park -> Bharathi (2000 film) None
+extra place not found Serenity Beach
 extra place Ousteri Lake -> Ousteri Lake {'lat': 11.955, 'lon': 79.745}
 extra place Aayi Mandapam -> Aayi Mandapam {'lat': 11.9331, 'lon': 79.8342}
+extra place not found Chunnambar
+extra place Matrimandir -> Matrimandir {'lat': 12.007208, 'lon': 79.810658}
+extra place Auroville Beach -> Auroville {'lat': 12.00694444, 'lon': 79.81055556}
+extra place French War Memorial, Puducherry -> French War Memorial (Puducherry) {'lat': 11.93192, 'lon': 79.83539}
+extra place not found Botanical Garden, Puducherry
+extra place Arikamedu -> Arikamedu {'lat': 11.90083333, 'lon': 79.82027778}
+extra place Villianur -> Villianur {'lat': 11.9106, 'lon': 79.7586}
 located on OSM 5
 located by address search 1
 photos found at the spot 19

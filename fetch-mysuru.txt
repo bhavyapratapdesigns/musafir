@@ -44,15 +44,10 @@ extra place Karanji Lake -> Karanji Lake None
 extra place Srirangapatna -> Srirangapatna {'lat': 12.414, 'lon': 76.704}
 extra place Ranganathittu Bird Sanctuary -> Ranganathittu Bird Sanctuary {'lat': 12.4, 'lon': 76.65}
 extra place Lalitha Mahal -> Lalitha Mahal None
-extra place Rail Museum, Mysore -> Mysore Junction railway station {'lat': 12.3163, 'lon': 76.6454}
+extra place Rail Museum, Mysore -> Railway Museum, Mysore {'lat': 12.31631667, 'lon': 76.64334167}
 extra place Devaraja Market -> Devaraja Market {'lat': 12.3111, 'lon': 76.652}
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-located on OSM 1
+located on OSM 4
 located by address search 4
-photos found at the spot 20
-photos 438
+photos found at the spot 8
+photos 426
 saved mysuru
