@@ -40,6 +40,7 @@ public/
   i18n/<code>.json           built UI translations (do not edit; see content/i18n)
   photos/                    local photos for the first 8 cities and the city maps; newer photos are Wikimedia URLs
   sw.js, manifest.webmanifest, icons/
+  web/                       the WEBSITE (desktop + phone browsers), a separate app from the phone app; see "Website" below
 content/                     the content robot (see below)
 .github/workflows/content.yml runs the robot on GitHub
 docs/CONTENT-GUIDE.md        how to add cities, places, food, dishes, articles and photos
@@ -48,6 +49,12 @@ How it works:
 - `render()` rebuilds `#app` from the view map (`home, explore, list (Plans), trips, trip, city, plan, saved, me, alerts, collection, onboard`). Clicks are delegated through `data-act` / `data-arg` to `A[act]`.
 - The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `06-…` and give them the next number.
 - Photos: `PH[key]` is a file name in /photos or a full URL; always go through `photoURL()`. Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
+
+## Website (public/web/)
+- Bhavya's web version of Musafir (from the artifact "Musafir, titles on photos"): left menu rail on desktop, bottom bar on phones, Pinterest-style wall, Plans, trips with PDF/PNG sharing, Top 10s, 10 languages (its own `js/i18n.js`).
+- It has its own code (`index.html`, `css/desktop.css`, `css/phone.css`, `js/*.js`, `img/`) but **shares the app's data**: `js/boot.js` reads `../data/index.json`, `../data/cities/<id>.json` and photos from `../photos/` (or their Wikimedia address). Draft cities show only with `?preview`. So every city the robot adds appears in both.
+- It keeps its own saved data (`musafir.web.v1`, `musafir.web.theme`), so the app and the website never overwrite each other on the same address. The app's offline worker ignores `/web/`.
+- Live address once Netlify is connected: `<site>/web/`. The phone app stays at `<site>/`.
 
 ## App language
 - 10 UI languages: English, Hindi, Marathi, Gujarati, Punjabi, Bengali, Tamil, Telugu, Kannada, Malayalam. Chosen in Profile → App settings; stored as `musafir.lang`.
