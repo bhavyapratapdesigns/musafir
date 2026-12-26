@@ -372,7 +372,15 @@
     "Shilpgram",
     "Eklingji",
     "Ahar, Udaipur",
-    "Gulab Bagh and Zoo"
+    "Gulab Bagh and Zoo",
+    "Monsoon Palace",
+    "Fateh Prakash Palace",
+    "Badi Lake",
+    "Gangaur Ghat",
+    "Vintage Car Museum, Udaipur",
+    "Doodh Talai",
+    "Neemach Mata Temple",
+    "Nagda, Rajasthan"
    ]
   },
   {
@@ -420,7 +428,15 @@
     "Kaylana Lake",
     "Mahamandir",
     "Ghanta Ghar, Jodhpur",
-    "Sardar Market"
+    "Sardar Market",
+    "Machia Biological Park",
+    "Masuria Hill",
+    "Umaid Heritage Art School",
+    "Chamunda Mata Temple, Jodhpur",
+    "Osian, Rajasthan",
+    "Rai ka Bagh Palace",
+    "Ajit Bhawan",
+    "Mahamandir Temple"
    ]
   },
   {
@@ -471,7 +487,15 @@
     "Khaba Fort",
     "Lodhruva",
     "Amar Sagar Lake",
-    "Desert National Park"
+    "Desert National Park",
+    "Salim Singh Ki Haveli",
+    "Tanot Mata",
+    "Akal Wood Fossil Park",
+    "Longewala",
+    "Lodurva Jain temple",
+    "Amar Sagar",
+    "Jain temples of Jaisalmer Fort",
+    "Desert Culture Centre and Museum"
    ]
   },
   {
@@ -519,7 +543,15 @@
     "Patalpani Falls",
     "Chhatri Baag",
     "Gommatgiri",
-    "Ralamandal Wildlife Sanctuary"
+    "Ralamandal Wildlife Sanctuary",
+    "Bada Ganpati",
+    "Pipliyapala Regional Park",
+    "Chappan Dukan",
+    "Krishnapura Chhatris",
+    "Gandhi Hall",
+    "Tincha Falls",
+    "Janapav",
+    "Indore Museum"
    ]
   },
   {
@@ -571,14 +603,21 @@
     "Calangute",
     "Church of St. Cajetan",
     "Goa State Museum",
-    "Mangueshi Temple"
+    "Mangueshi Temple",
+    "Chapora Fort",
+    "Old Goa",
+    "Church of St. Francis of Assisi, Old Goa",
+    "Divar",
+    "Mahalasa Narayani Temple",
+    "Shri Shantadurga Temple",
+    "Panaji Church"
    ]
   },
   {
    "id": "agra",
    "name": "Agra",
    "state": "Uttar Pradesh",
-   "status": "draft",
+   "status": "live",
    "lat": 27.1767,
    "lng": 78.0081,
    "radius": 40,
@@ -613,7 +652,7 @@
    "id": "lucknow",
    "name": "Lucknow",
    "state": "Uttar Pradesh",
-   "status": "draft",
+   "status": "live",
    "lat": 26.8467,
    "lng": 80.9462,
    "radius": 15,
@@ -715,7 +754,14 @@
     "Kunjapuri Temple",
     "Vashishta Gufa",
     "Swarg Ashram",
-    "Shivpuri, Uttarakhand"
+    "Shivpuri, Uttarakhand",
+    "Neer Garh Waterfall",
+    "Geeta Bhawan",
+    "Bharat Mandir",
+    "Trayambakeshwar Temple, Rishikesh",
+    "Kaudiyala",
+    "Beatles Ashram",
+    "Vashistha Cave"
    ]
   },
   {
@@ -854,14 +900,22 @@
     "Annandale, Shimla",
     "Tara Devi Temple",
     "Naldehra",
-    "Mashobra"
+    "Mashobra",
+    "Chail",
+    "Summer Hill, Shimla",
+    "Scandal Point",
+    "Himalayan Bird Park",
+    "Glen, Shimla",
+    "Kali Bari Temple, Shimla",
+    "Fagu",
+    "Sankat Mochan Temple, Shimla"
    ]
   },
   {
    "id": "darjeeling",
    "name": "Darjeeling",
    "state": "West Bengal",
-   "status": "draft",
+   "status": "live",
    "lat": 27.041,
    "lng": 88.2663,
    "radius": 15,
@@ -946,7 +1000,13 @@
     "Koodal Azhagar Temple",
     "Samanar Hills",
     "Pazhamudircholai",
-    "Kazimar Big Mosque"
+    "Kazimar Big Mosque",
+    "Keeladi",
+    "Alagar Kovil",
+    "Madurai Government Museum",
+    "Thiruparankundram",
+    "Teppakulam",
+    "Pazhamudhircholai Murugan Temple"
    ]
   },
   {
@@ -999,14 +1059,21 @@
     "Bharathi Park",
     "Serenity Beach",
     "Ousteri Lake",
-    "Aayi Mandapam"
+    "Aayi Mandapam",
+    "Chunnambar",
+    "Matrimandir",
+    "Auroville Beach",
+    "French War Memorial, Puducherry",
+    "Botanical Garden, Puducherry",
+    "Arikamedu",
+    "Villianur"
    ]
   },
   {
    "id": "bhubaneswar",
    "name": "Bhubaneswar",
    "state": "Odisha",
-   "status": "draft",
+   "status": "live",
    "lat": 20.2961,
    "lng": 85.8245,
    "radius": 20,
@@ -1078,7 +1145,14 @@
     "Pinjore Gardens",
     "Sector 17, Chandigarh",
     "Open Hand Monument",
-    "Le Corbusier Centre"
+    "Le Corbusier Centre",
+    "Mansa Devi Temple, Panchkula",
+    "Morni Hills",
+    "Leisure Valley, Chandigarh",
+    "Japanese Garden, Chandigarh",
+    "Terraced Garden, Chandigarh",
+    "Chandigarh Bird Park",
+    "International Dolls Museum"
    ]
   },
   {
@@ -1126,7 +1200,14 @@
     "Moti Masjid, Bhopal",
     "Shaukat Mahal",
     "Lakshmi Narayan Temple, Bhopal",
-    "Tribal Museum Bhopal"
+    "Tribal Museum Bhopal",
+    "Indira Gandhi Rashtriya Manav Sangrahalaya",
+    "Bhojpur Temple",
+    "Shaurya Smarak",
+    "Islamnagar, Bhopal",
+    "Kerwa Dam",
+    "Lower Lake (Bhopal)",
+    "State Museum, Bhopal"
    ]
   }
  ],

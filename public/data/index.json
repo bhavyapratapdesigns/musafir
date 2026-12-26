@@ -293,7 +293,7 @@
    "id": "agra",
    "name": "Agra",
    "state": "Uttar Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     206,
     245
@@ -309,7 +309,7 @@
    "id": "lucknow",
    "name": "Lucknow",
    "state": "Uttar Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     267,
     253
@@ -389,7 +389,7 @@
    "id": "darjeeling",
    "name": "Darjeeling",
    "state": "West Bengal",
-   "status": "draft",
+   "status": "live",
    "pin": [
     420,
     248
@@ -437,7 +437,7 @@
    "id": "bhubaneswar",
    "name": "Bhubaneswar",
    "state": "Odisha",
-   "status": "draft",
+   "status": "live",
    "pin": [
     369,
     401

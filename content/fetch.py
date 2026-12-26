@@ -241,11 +241,20 @@ def wp_extra_places(cfg, summaries):
             sm = summaries.get(t) or {}
             title = sm.get('title') if sm.get('extract') else None
             if not title:
-                hits = get(API, {'action': 'query', 'list': 'search', 'srsearch': f'{t} {cfg["name"]}', 'srlimit': 1, 'format': 'json'}).json()
-                hits = hits.get('query', {}).get('search', [])
-                if not hits:
+                GEN = {'haveli', 'lake', 'fort', 'temple', 'palace', 'park', 'garden', 'gardens', 'museum', 'beach', 'church', 'mosque', 'hill', 'hills', 'falls', 'market', 'road', 'national', 'sanctuary', 'mandir', 'bagh', 'mahal', 'ghat', 'the', 'and', 'kund', 'river', 'dam'}
+                def words(x):
+                    return {w for w in re.findall(r'[a-z]+', x.lower()) if len(w) > 3 and w not in GEN and w != cfg['name'].lower()}
+                want = words(t)
+                title = None
+                for q in (t, f'{t} {cfg["name"]}'):
+                    hits = get(API, {'action': 'query', 'list': 'search', 'srsearch': q, 'srlimit': 5, 'format': 'json'}).json()
+                    for h in hits.get('query', {}).get('search', []):
+                        if h['title'].lower() != cfg['name'].lower() and want & words(h['title']):
+                            title = h['title']; break
+                    if title:
+                        break
+                if not title:
                     log('extra place not found', t); continue
-                title = hits[0]['title']
                 found = wp_summaries([title]).get(title)
                 if not found or not found.get('extract'):
                     log('extra place no summary', t, title); continue

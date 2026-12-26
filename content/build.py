@@ -267,6 +267,14 @@ def build_city(cfg, raw):
         if len(picked) >= 30:
             break
 
+    # hand-picked sights stay even without a photo, up to 20 places (the app shows its art tile)
+    extra_t = set(cfg.get('extraPlaces', []))
+    for c in cands:
+        if len(picked) >= 20:
+            break
+        if c.get('title') in extra_t and c not in picked and not any(_same_place(c, o) for o in picked):
+            picked.append(c)
+
     # thin cities: rather than an empty guide, keep well-described sights even without a photo (the app shows its art tile)
     if len(picked) < 15:
         for c in cands:

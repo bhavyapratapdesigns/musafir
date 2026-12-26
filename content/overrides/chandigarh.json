@@ -72,6 +72,81 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "gopal",
+   "name": "Gopal Sweets",
+   "area": "Sector 8",
+   "lat": 30.742,
+   "lng": 76.799,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Sweets, chaat and chole bhature.",
+   "photoDish": "Chole bhature"
+  },
+  {
+   "id": "backpackers",
+   "name": "Backpackers Cafe",
+   "area": "Sector 9",
+   "lat": 30.745,
+   "lng": 76.793,
+   "hours": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Cosy cafe for breakfast and coffee.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "ghazal",
+   "name": "Ghazal",
+   "area": "Sector 17",
+   "lat": 30.7405,
+   "lng": 76.7825,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old Sector 17 restaurant for Punjabi curries.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Butter chicken"
   }
  ]
 }

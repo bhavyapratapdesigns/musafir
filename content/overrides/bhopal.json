@@ -261,6 +261,53 @@
     "mutton"
    ],
    "photoDish": "Nihari"
+  },
+  {
+   "id": "ranjeet",
+   "name": "Ranjeet Hotel",
+   "area": "Hamidia Road",
+   "lat": 23.267,
+   "lng": 77.404,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Long-running hotel restaurant near the station.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "newmarketpoha",
+   "name": "Poha-jalebi stalls",
+   "area": "New Market",
+   "lat": 23.2335,
+   "lng": 77.4005,
+   "hours": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Morning poha with jalebi, Bhopal's breakfast.",
+   "photoDish": "Jalebi"
   }
  ],
  "photos": {

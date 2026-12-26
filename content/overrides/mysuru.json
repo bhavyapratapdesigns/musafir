@@ -202,6 +202,99 @@
    ],
    "price": 2,
    "dish": "Garden cafe in an old bungalow."
+  },
+  {
+   "id": "siddharta",
+   "name": "Hotel Siddharta",
+   "area": "Guest House Road",
+   "lat": 12.302,
+   "lng": 76.658,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Popular vegetarian hotel for Mysuru-style meals.",
+   "photoDish": "Idli"
+  },
+  {
+   "id": "nalpak",
+   "name": "Nalpak",
+   "area": "Kantharaj Urs Road",
+   "lat": 12.315,
+   "lng": 76.64,
+   "hours": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old favourite for dosa, vada and filter coffee.",
+   "photoDish": "Mysore masala dosa"
+  },
+  {
+   "id": "gtr",
+   "name": "Gayatri Tiffin Room",
+   "area": "Chamundipuram",
+   "lat": 12.294,
+   "lng": 76.658,
+   "hours": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Small tiffin room known for benne dosa and idli.",
+   "photoDish": "Mysore masala dosa"
+  },
+  {
+   "id": "parklane",
+   "name": "Parklane Hotel",
+   "area": "Sri Harsha Road",
+   "lat": 12.307,
+   "lng": 76.654,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Courtyard restaurant near the palace with live music.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
   }
  ]
 }
