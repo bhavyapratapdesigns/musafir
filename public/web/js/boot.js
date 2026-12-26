@@ -49,13 +49,13 @@
     const files=(await Promise.all(show.map(c=>json(`${D}cities/${c.id}.json`).catch(()=>null)))).filter(Boolean);
     if(!files.length)throw new Error("no cities");
     const by=Object.fromEntries(files.map(f=>[f.id,f]));
-    window.MUSAFIR={index,files:by,data:Object.fromEntries(files.map(f=>[f.id,f.city])),
+    window.MUSAFIR={index,failed:show.map(c=>c.id).filter(id=>!by[id]),files:by,data:Object.fromEntries(files.map(f=>[f.id,f.city])),
       pick:k=>Object.fromEntries(files.filter(f=>f[k]).map(f=>[f.id,f[k]])),
       unesco:Object.fromEntries(files.flatMap(f=>Object.entries(f.unesco||{}).map(([p,v])=>[f.id+":"+p,v]))),
       native:Object.fromEntries(files.filter(f=>f.native).map(f=>[f.id,f.native])),
       photos:Object.assign({},...files.map(f=>f.photos||{})),soon:index.cities.filter(c=>!by[c.id]).map(c=>c.name)};
     if(packs)photos(packs);else direct();
-    for(const s of["js/data.js","js/engine.js","js/more.js","js/heritage.js","js/ui.js","js/i18n.js","js/share.js","js/pages.js","js/onboard.js","js/motion.js"])await script(s);
+    for(const s of["js/data.js","js/engine.js","js/more.js","js/heritage.js","js/ui.js","js/i18n.js","js/share.js","js/pages.js","js/onboard.js","js/motion.js","js/feedback.js"])await script(s);
     if(FIRST){ST.ob=0;welcome()}ready=true;if(rolled)leave();
   }
   start().catch(e=>{console.error(e);const b=boot;failed=true;b.innerHTML='<b>MUSAFIR</b><span>The city guides didn\'t load. Check your connection and try again.</span><button type="button">Try again</button>';b.querySelector("button").onclick=()=>location.reload()});

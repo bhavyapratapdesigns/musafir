@@ -4,7 +4,7 @@
 (function () {
   const BASE = "/data";
   const APP_SCRIPTS = ["/js/data.js", "/js/app.js", "/js/01-native-names.js", "/js/02-cards-and-splash.js",
-    "/js/03-trip-and-city.js", "/js/04-profile.js", "/js/05-onboarding-and-nav.js", "/js/06-language.js", "/js/07-share.js"];
+    "/js/03-trip-and-city.js", "/js/04-profile.js", "/js/05-onboarding-and-nav.js", "/js/06-language.js", "/js/07-share.js", "/js/08-feedback.js"];
   let preview = false;
   try {
     if (/[?&]preview\b/.test(location.search)) localStorage.setItem("musafir.preview", "1");
@@ -38,10 +38,11 @@
     const show = c => c.status === "live" || (preview && c.status === "draft");
     const ids = index.cities.filter(show).map(c => c.id);
     return Promise.all(ids.map(id => getJSON(`${BASE}/cities/${id}.json`).catch(() => null))).then(files => {
+      const failed = ids.filter((id, i) => !files[i]);
       files = files.filter(Boolean);
       const byId = Object.fromEntries(files.map(f => [f.id, f]));
       const M = {
-        index, preview,
+        index, preview, failed,
         files: byId,
         data: Object.fromEntries(files.map(f => [f.id, f.city])),
         pick: key => Object.fromEntries(files.filter(f => f[key]).map(f => [f.id, f[key]])),

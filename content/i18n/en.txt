@@ -394,3 +394,9 @@ Paste it anywhere
 Making your file…
 PDF saved
 Picture saved
+Something went wrong. Try again.
+This screen didn't load.
+Go to Home
+You're offline. Your saved trips still open.
+Back online
+Some cities didn't load.

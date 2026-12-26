@@ -267,3 +267,21 @@ html{background:var(--bg)}body{background:none}:root{--wash:linear-gradient(155d
 ::view-transition-old(home),::view-transition-old(root){animation:none;opacity:1}::view-transition-new(home){animation:in .4s .22s ease both}
 .word{display:block;height:1em}#ob .word{height:auto}
 .word .rw svg{max-width:100%}
+/* feedback.js: retry bar, failed-page card, click feedback */
+.mz-bar{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);z-index:90;display:flex;align-items:center;gap:8px;width:max-content;max-width:calc(100vw - 24px);padding:8px 8px 8px 18px;border-radius:18px;background:#22183A;color:#fff;border:1px solid rgba(255,255,255,.14);box-shadow:var(--shadow);opacity:0;transition:opacity .2s,transform .25s cubic-bezier(.2,.9,.3,1.2);font-weight:600}
+.mz-bar.on{opacity:1;transform:translate(-50%,0)}
+.mz-bar-t{flex:1;min-width:0}
+.mz-bar-b{min-height:44px;padding:0 18px;border:0;border-radius:14px;background:var(--mango);color:#22183A;font:700 15px var(--sans);white-space:nowrap;cursor:pointer}
+.mz-bar-x{min-width:44px;min-height:44px;border:0;background:none;color:#fff;font-size:22px;opacity:.7;cursor:pointer}
+.mz-fail{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px 20px;text-align:center}
+.mz-fail h2{margin:0}
+.mz-fail-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:#fff;font-size:32px;font-weight:800}
+.mz-fail-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.mz-fail-row button{min-height:48px;padding:0 22px;border-radius:999px;font:700 15px var(--sans);cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink)}
+.mz-fail-row .mz-fail-retry{background:var(--pink);border-color:var(--pink);color:#fff}
+:is(button,a,[data-a],[role="button"],select){-webkit-tap-highlight-color:transparent}
+:is(button,[data-a],[role="button"]):not(.wall *):is(.mz-press,:active):not(:disabled){scale:.95;filter:brightness(.94)}
+:is(a,.wall [data-a]):is(.mz-press,:active){filter:brightness(.9);transition:filter .12s}
+.mz-tapped{animation:mzTap .32s ease-out}
+@keyframes mzTap{0%{box-shadow:0 0 0 0 rgba(255,183,43,.55)}100%{box-shadow:0 0 0 10px rgba(255,183,43,0)}}
+@media (prefers-reduced-motion:reduce){:is(button,[data-a],[role="button"]):is(.mz-press,:active){scale:none}.mz-tapped{animation:none}}

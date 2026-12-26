@@ -74,3 +74,4 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:28px 28px 0 0;pad
 @media(max-width:360px){#rail .it{font-size:.66rem}.pin .ci b{font-size:1.02rem}#top .word{font-size:1.5rem}}
 /* On its side, a phone keeps the bar low and slim */
 @media(max-height:480px) and (max-width:950px){#ob{grid-template:1fr/1fr}.or{display:none}}
+.mz-bar{bottom:calc(100px + var(--sb))}

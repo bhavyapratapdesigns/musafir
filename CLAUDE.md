@@ -38,6 +38,7 @@ public/
   js/05-onboarding-and-nav.js cinematic onboarding, gliding nav pill
   js/06-language.js          app language (10 Indian languages): picker in Profile → App settings, translates UI text on screen
   js/07-share.js             trip sharing: pink Share button beside the day pills → WhatsApp text, PDF (Google Maps links), PNG, copy text
+  js/08-feedback.js          nobody gets stuck: "Try again" bar when a button fails, a "Try again / Go to Home" card when a screen fails, offline and failed-city bars; every tap dips (scale) and buzzes on Android
   i18n/<code>.json           built UI translations (do not edit; see content/i18n)
   photos/                    local photos for the first 8 cities and the city maps; newer photos are Wikimedia URLs
   sw.js, manifest.webmanifest, icons/
@@ -48,11 +49,11 @@ docs/CONTENT-GUIDE.md        how to add cities, places, food, dishes, articles a
 ```
 How it works:
 - `render()` rebuilds `#app` from the view map (`home, explore, list (Plans), trips, trip, city, plan, saved, me, alerts, collection, onboard`). Clicks are delegated through `data-act` / `data-arg` to `A[act]`.
-- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `07-…` and give them the next number.
+- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `08-…` and give them the next number.
 - Photos: `PH[key]` is a file name in /photos or a full URL; always go through `photoURL()`. Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
 
 ## Website (public/web/)
-- Bhavya's web version of Musafir (from the artifact "Musafir, titles on photos"): left menu rail on desktop, bottom bar on phones, Pinterest-style wall, Plans, trips with PDF/PNG sharing, Top 10s, 10 languages (its own `js/i18n.js`).
+- Bhavya's web version of Musafir (from the artifact "Musafir, titles on photos"): left menu rail on desktop, bottom bar on phones, Pinterest-style wall, Plans, trips with PDF/PNG sharing, Top 10s, 10 languages (its own `js/i18n.js`). `js/feedback.js` gives it the same retry bars, failed-page card and click feedback as the app.
 - It has its own code (`index.html`, `css/desktop.css`, `css/phone.css`, `js/*.js`, `img/`) but **shares the app's data**: `js/boot.js` reads `../data/index.json`, `../data/cities/<id>.json` and photos from `../photos/` (or their Wikimedia address). Draft cities show only with `?preview`. So every city the robot adds appears in both.
 - It keeps its own saved data (`musafir.web.v1`, `musafir.web.theme`), so the app and the website never overwrite each other on the same address. The app's offline worker ignores `/web/`.
 - Live on Netlify (project `musafir-india`, deploys from `main`): the **main address opens the website** (`/` redirects to `/web/`), and the **phone app is at `/app`** (`netlify.toml`). The app's manifest starts at `/app/`.

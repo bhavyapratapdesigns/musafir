@@ -1430,3 +1430,24 @@ img{-webkit-user-drag:none}
 .sh-opt b{display:block;font-weight:600}.sh-opt small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
 .sh-opt[disabled]{opacity:.55}
 :root[data-look="rang"] a.sh-opt{color:var(--ink)}
+
+/* ---------- Feedback layer (08-feedback.js): retry bar, failed-screen card, tap feedback ---------- */
+:root[data-look="rang"] .mz-bar{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);z-index:90;
+  display:flex;align-items:center;gap:8px;width:max-content;max-width:calc(100vw - 24px);padding:8px 8px 8px 16px;border-radius:18px;
+  background:#22183A;color:#fff;border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(34,24,58,.28);opacity:0;transition:opacity .2s,transform .25s cubic-bezier(.2,.9,.3,1.2);font:600 15px/1.3 "Instrument Sans",system-ui,sans-serif}
+:root[data-look="rang"] .mz-bar.on{opacity:1;transform:translate(-50%,0)}
+:root[data-look="rang"] .mz-bar-t{flex:1;min-width:0}
+:root[data-look="rang"] .mz-bar-b{min-height:44px;padding:0 16px;border:0;border-radius:14px;background:#FFB72B;color:#22183A;font:700 15px "Baloo 2",system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+:root[data-look="rang"] .mz-bar-x{min-width:44px;min-height:44px;border:0;background:none;color:#fff;font-size:22px;opacity:.7;cursor:pointer}
+:root[data-look="rang"][data-theme="dark"] .mz-bar,:root.dark[data-look="rang"] .mz-bar{background:#2E2240}
+:root[data-look="rang"] .mz-fail{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px 20px;text-align:center}
+:root[data-look="rang"] .mz-fail-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--pink,#D6156C);color:#fff;font:400 32px "Bowlby One",sans-serif}
+:root[data-look="rang"] .mz-fail-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+:root[data-look="rang"] .mz-fail-row .btn{min-height:48px;padding:0 22px}
+/* tap feedback: everything tappable dips a little while pressed, then springs back */
+:root[data-look="rang"] :is(button,a,[data-act],[role="button"],.chip,.lang-card,.sh-opt){-webkit-tap-highlight-color:transparent}
+:root[data-look="rang"] :is(button,a,[data-act],[role="button"],.chip,.lang-card,.sh-opt):is(.mz-press,:active):not(:disabled){scale:.95;filter:brightness(.94)}
+:root[data-look="rang"] :is(.card,.rg-card,[class*="card"])[data-act]:is(.mz-press,:active){scale:.98}
+:root[data-look="rang"] .mz-tapped{animation:mzTap .32s ease-out}
+@keyframes mzTap{0%{box-shadow:0 0 0 0 rgba(255,183,43,.55)}100%{box-shadow:0 0 0 10px rgba(255,183,43,0)}}
+@media (prefers-reduced-motion:reduce){:root[data-look="rang"] :is(button,a,[data-act],[role="button"]):is(.mz-press,:active){scale:none}:root[data-look="rang"] .mz-tapped{animation:none}}
