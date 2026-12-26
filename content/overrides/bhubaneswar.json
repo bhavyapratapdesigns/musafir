@@ -1,0 +1,183 @@
+{
+ "add_food": [
+  {
+   "id": "dalma",
+   "name": "Dalma",
+   "area": "Saheed Nagar",
+   "lat": 20.286,
+   "lng": 85.842,
+   "hours": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "The city's best-known place for Odia food: dalma, chhena tarkari, crab and poda mutton.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "odishahotel",
+   "name": "Odisha Hotel",
+   "area": "Saheed Nagar",
+   "lat": 20.2885,
+   "lng": 85.845,
+   "hours": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Traditional Odia thali on a budget.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "truptee",
+   "name": "Truptee",
+   "area": "Saheed Nagar",
+   "lat": 20.289,
+   "lng": 85.8435,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Local chain for South Indian breakfasts and veg thalis."
+  },
+  {
+   "id": "nakli",
+   "name": "Nakli Dhaba",
+   "area": "Patia",
+   "lat": 20.355,
+   "lng": 85.819,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Highway-dhaba style North Indian food near KIIT.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "raghudahibara",
+   "name": "Raghu Dahibara",
+   "area": "Near BJB College",
+   "lat": 20.256,
+   "lng": 85.841,
+   "hours": [
+    [
+     "16:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Plates of dahibara aloodum, the city's favourite evening snack."
+  },
+  {
+   "id": "ishwardahibara",
+   "name": "Ishwar Dahibara",
+   "area": "Saheed Nagar",
+   "lat": 20.2875,
+   "lng": 85.844,
+   "hours": [
+    [
+     "16:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Another well-loved dahibara aloodum stall."
+  },
+  {
+   "id": "pahala",
+   "name": "Pahala sweet stalls",
+   "area": "Pahala, NH16",
+   "lat": 20.331,
+   "lng": 85.893,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Roadside sweet shops famous for fresh rasagola and chhena poda."
+  }
+ ],
+ "photos": {
+  "f-bhubaneswar-truptee": {
+   "credit": "Thamizhpparithi Maari, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:A_photo_of_Upma.jpg",
+   "file": "d-bhubaneswar-5.jpg"
+  },
+  "f-bhubaneswar-raghudahibara": {
+   "credit": "Saileshpat, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dahibara_Aludam.jpg",
+   "file": "d-bhubaneswar-6.jpg"
+  },
+  "f-bhubaneswar-ishwardahibara": {
+   "credit": "Saileshpat, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dahibara_Aludam.jpg",
+   "file": "d-bhubaneswar-6.jpg"
+  },
+  "f-bhubaneswar-pahala": {
+   "credit": "User:Utcursch, based on images from User:Psubhashish (Subhashish Panigrahi) and , CC BY-SA 3.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rasgullas_from_Odisha_and_Bengal.jpg",
+   "file": "d-bhubaneswar-7.jpg"
+  }
+ }
+}

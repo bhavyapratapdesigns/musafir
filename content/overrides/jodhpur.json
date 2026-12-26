@@ -1,0 +1,257 @@
+{
+ "add_food": [
+  {
+   "id": "jantasweethome",
+   "name": "Janta Sweet Home",
+   "area": "Nai Sarak",
+   "lat": 26.293,
+   "lng": 73.025,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Jodhpur's best-known stop for mirchi bada and pyaaz kachori, fried fresh all day."
+  },
+  {
+   "id": "mishrilal",
+   "name": "Shri Mishrilal Hotel",
+   "area": "Sardar Market",
+   "lat": 26.2952,
+   "lng": 73.0236,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "The clock-tower shop famous for thick makhaniya lassi with saffron and cream."
+  },
+  {
+   "id": "shahisamosa",
+   "name": "Shahi Samosa",
+   "area": "Nai Sarak",
+   "lat": 26.2925,
+   "lng": 73.0258,
+   "hours": [
+    [
+     "08:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Crisp samosas and kachoris, a local breakfast habit for decades."
+  },
+  {
+   "id": "shandar",
+   "name": "Shandar Sweet Home",
+   "area": "Jalori Gate",
+   "lat": 26.2885,
+   "lng": 73.0185,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Known for mawa kachori, a sweet kachori filled with khoya and dipped in syrup."
+  },
+  {
+   "id": "pokar",
+   "name": "Pokar Sweets",
+   "area": "Sardarpura",
+   "lat": 26.2795,
+   "lng": 73.0115,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old sweet shop for mohanthal, ghevar and Rajasthani namkeen."
+  },
+  {
+   "id": "gypsy",
+   "name": "Gypsy Restaurant",
+   "area": "Sardarpura",
+   "lat": 26.28,
+   "lng": 73.0125,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Popular for its unlimited Rajasthani thali with dal bati, gatte and ker sangri."
+  },
+  {
+   "id": "kalinga",
+   "name": "Kalinga Restaurant",
+   "area": "Station Road",
+   "lat": 26.286,
+   "lng": 73.027,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Long-running family restaurant near the station; try laal maas or a veg thali.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "indique",
+   "name": "Indique, Pal Haveli",
+   "area": "Gulab Sagar",
+   "lat": 26.2945,
+   "lng": 73.0222,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Rooftop restaurant with a close view of Mehrangarh lit up at night.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "jhankar",
+   "name": "Jhankar Choti Haveli",
+   "area": "Makrana Mohalla",
+   "lat": 26.2955,
+   "lng": 73.0205,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Courtyard and rooftop cafe in an old haveli below the fort.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "stepwellcafe",
+   "name": "Stepwell Cafe",
+   "area": "Toorji ka Jhalra",
+   "lat": 26.2962,
+   "lng": 73.0222,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Cafe overlooking the restored Toorji ka Jhalra stepwell.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ],
+ "photos": {
+  "f-jodhpur-jantasweethome": {
+   "credit": "Pyaaz Kachori, CC0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Mirchi_Bada_from_Jodhpur_1.jpg",
+   "file": "d-jodhpur-0.jpg"
+  },
+  "f-jodhpur-shahisamosa": {
+   "credit": "Mdsmds0, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rajasthani_Pyaz_ki_Kachori.JPG",
+   "file": "d-jodhpur-4.jpg"
+  },
+  "f-jodhpur-shandar": {
+   "credit": "Dkgohil, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Mohanthal1.jpg",
+   "file": "d-jodhpur-1.jpg"
+  },
+  "f-jodhpur-pokar": {
+   "credit": "Dkgohil, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Mohanthal1.jpg",
+   "file": "d-jodhpur-1.jpg"
+  },
+  "f-jodhpur-gypsy": {
+   "credit": "KartikMistry, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dal_Dhokali.jpg",
+   "file": "d-jodhpur-2.jpg"
+  }
+ }
+}

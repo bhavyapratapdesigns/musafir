@@ -1,0 +1,248 @@
+{
+ "add_food": [
+  {
+   "id": "muruganidli",
+   "name": "Murugan Idli Shop",
+   "area": "West Masi Street",
+   "lat": 9.9175,
+   "lng": 78.1155,
+   "hours": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Famous for soft idlis with four chutneys and gunpowder podi."
+  },
+  {
+   "id": "jigarthanda",
+   "name": "Famous Jigarthanda",
+   "area": "East Marret Street",
+   "lat": 9.915,
+   "lng": 78.125,
+   "hours": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "The original shop for jigarthanda, Madurai's chilled milk, almond gum and ice cream drink."
+  },
+  {
+   "id": "konarkadai",
+   "name": "Konar Mess",
+   "area": "Simmakkal",
+   "lat": 9.9265,
+   "lng": 78.1225,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Known across Tamil Nadu for kari dosai, a dosa topped with spiced minced mutton and egg.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "ammamess",
+   "name": "Amma Mess",
+   "area": "Tallakulam",
+   "lat": 9.9395,
+   "lng": 78.1335,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Madurai-style meat dishes, from mutton chukka to brain fry and crab.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "kumarmess",
+   "name": "Kumar Mess",
+   "area": "Simmakkal",
+   "lat": 9.9258,
+   "lng": 78.1215,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Popular mess for spicy mutton and chicken meals on banana leaf.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "chandranmess",
+   "name": "Chandran Mess",
+   "area": "KK Nagar",
+   "lat": 9.9365,
+   "lng": 78.141,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Local favourite for non-veg meals and biryani.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "sabarees",
+   "name": "Sree Sabarees",
+   "area": "Periyar Bus Stand",
+   "lat": 9.916,
+   "lng": 78.112,
+   "hours": [
+    [
+     "06:30",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Busy vegetarian restaurant for meals, dosa and filter coffee near the old bus stand."
+  },
+  {
+   "id": "modernrest",
+   "name": "Modern Restaurant",
+   "area": "West Perumal Maistry Street",
+   "lat": 9.9178,
+   "lng": 78.1165,
+   "hours": [
+    [
+     "06:30",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old-style vegetarian place close to the temple; good for a quick tiffin."
+  },
+  {
+   "id": "aryabhavan",
+   "name": "Arya Bhavan",
+   "area": "Town Hall Road",
+   "lat": 9.9172,
+   "lng": 78.118,
+   "hours": [
+    [
+     "06:30",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Reliable South Indian vegetarian food, sweets and coffee."
+  }
+ ],
+ "photos": {
+  "f-madurai-konarkadai": {
+   "credit": "Roland, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dosa-chutney-sambhar.jpg",
+   "file": "d-madurai-9.jpg"
+  },
+  "f-madurai-ammamess": {
+   "credit": "Shyamveer.singh1982, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+   "file": "d-madurai-8.jpg"
+  },
+  "f-madurai-kumarmess": {
+   "credit": "Shyamveer.singh1982, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+   "file": "d-madurai-8.jpg"
+  },
+  "f-madurai-chandranmess": {
+   "credit": "Shyamveer.singh1982, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+   "file": "d-madurai-8.jpg"
+  },
+  "f-madurai-sabarees": {
+   "credit": "Roland, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dosa-chutney-sambhar.jpg",
+   "file": "d-madurai-9.jpg"
+  },
+  "f-madurai-modernrest": {
+   "credit": "Charles Haynes, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Vada_2.jpg",
+   "file": "d-madurai-7.jpg"
+  },
+  "f-madurai-aryabhavan": {
+   "credit": "Thamizhpparithi Maari, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:A_photo_of_Upma.jpg",
+   "file": "d-madurai-5.jpg"
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "add_food": [
+  {
+   "id": "manohardairy",
+   "name": "Manohar Dairy & Restaurant",
+   "area": "Hamidia Road",
+   "lat": 23.2665,
+   "lng": 77.406,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "snack",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old Bhopal favourite for poha-jalebi, chaat and sweets."
+  },
+  {
+   "id": "bapukikutia",
+   "name": "Bapu Ki Kutia",
+   "area": "New Market",
+   "lat": 23.2335,
+   "lng": 77.4005,
+   "hours": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Simple, homely vegetarian thalis served since the 1960s."
+  },
+  {
+   "id": "jameel",
+   "name": "Jameel Hotel",
+   "area": "Ibrahimpura",
+   "lat": 23.2622,
+   "lng": 77.4012,
+   "hours": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old-city stop for Bhopali gosht korma, paya and sheermal.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "chatorigali",
+   "name": "Chatori Gali",
+   "area": "Old Bhopal",
+   "lat": 23.263,
+   "lng": 77.402,
+   "hours": [
+    [
+     "18:00",
+     "01:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Lane of night-time stalls for kebabs, nalli nihari and Bhopali paan.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "sagargaire",
+   "name": "Sagar Gaire",
+   "area": "MP Nagar",
+   "lat": 23.2335,
+   "lng": 77.434,
+   "hours": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Bhopal's own chain for loaded sandwiches and fast food."
+  },
+  {
+   "id": "ich",
+   "name": "Indian Coffee House",
+   "area": "New Market",
+   "lat": 23.2338,
+   "lng": 77.4012,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Classic coffee house for dosa, cutlets and filter coffee."
+  },
+  {
+   "id": "windwaves",
+   "name": "Wind and Waves",
+   "area": "Upper Lake",
+   "lat": 23.2475,
+   "lng": 77.3925,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "MP Tourism restaurant by the Upper Lake, best at sunset.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "underthemango",
+   "name": "Under the Mango Tree, Jehan Numa Palace",
+   "area": "Shamla Hills",
+   "lat": 23.247,
+   "lng": 77.3923,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Fine-dining North Indian grills in the gardens of Jehan Numa Palace.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ],
+ "photos": {
+  "f-bhopal-manohardairy": {
+   "credit": "Gpkp, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+   "file": "d-bhopal-3.jpg"
+  },
+  "f-bhopal-bapukikutia": {
+   "credit": "kspoddar, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Choleindia.jpg",
+   "file": "d-bhopal-6.jpg"
+  },
+  "f-bhopal-underthemango": {
+   "credit": "Shyamveer.singh1982, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+   "file": "d-bhopal-2.jpg"
+  }
+ }
+}
