@@ -38,10 +38,11 @@ summary failed Pilar Seminary Museum gave up on https://en.wikipedia.org/api/res
 summary failed Pilar Seminary Museum, Goa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pilar_Seminary_Museum%2C_Goa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pilar_Seminary_Museum%2C_Goa
 summary failed Sound and Light Gallery Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum
 summary failed Sound and Light Gallery Museum, Goa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum%2C_Goa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sound_and_Light_Gallery_Museum%2C_Goa
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
+summary failed Sanna (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29
+summary failed Our Lady of the Immaculate Conception Church, Panaji gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji
+summary failed Church of St. Cajetan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan
 located on OSM 2
 located by address search 1
-photos found at the spot 20
-photos 409
+photos found at the spot 23
+photos 413
 saved panjim

@@ -2,7 +2,6 @@
 listings 77
 wikidata places 49
 dish candidates 299 wikidata dishes 80
-summary failed Kaju katli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kaju_katli: HTTP 429
 summary failed Annapurna Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore
 summary failed Bada Ganpati gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati
 summary failed Bada Ganpati, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore
@@ -35,8 +34,15 @@ summary failed Nakhrali Dhani Water Park, Indore gave up on https://en.wikipedia
 summary failed Regional Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Regional_Park%2C_Indore
 summary failed Shell City Water Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park
 summary failed Shell City Water Park, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shell_City_Water_Park%2C_Indore
+summary failed Bhutte ka kees gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bhutte_ka_kees: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bhutte_ka_kees
+summary failed Garadu gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Garadu: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Garadu
+summary failed Sabudana khichdi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sabudana_khichdi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sabudana_khichdi
+summary failed Lal Bagh Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Bagh_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Lal_Bagh_Palace
+summary failed Patalpani Falls gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Patalpani_Falls: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Patalpani_Falls
+summary failed Chhatri Baag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chhatri_Baag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chhatri_Baag
+summary failed Gommatgiri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gommatgiri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gommatgiri
 located on OSM 8
 located by address search 8
-photos found at the spot 3
-photos 371
+photos found at the spot 4
+photos 375
 saved indore

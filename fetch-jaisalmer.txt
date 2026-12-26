@@ -19,8 +19,20 @@ summary failed Sam Sand Dunes, Jaisalmer gave up on https://en.wikipedia.org/api
 summary failed Suryagarh, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Suryagarh%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Suryagarh%2C_Jaisalmer
 summary failed Sunset point gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point
 summary failed Sunset point, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer
-located on OSM 6
-located by address search 0
-photos found at the spot 4
-photos 332
+summary failed Gatte ki sabzi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi
+summary failed Pyaaz kachori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori
+summary failed Patwon Ki Haveli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Patwon_Ki_Haveli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Patwon_Ki_Haveli
+summary failed Salim Singh ki Haveli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Salim_Singh_ki_Haveli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Salim_Singh_ki_Haveli
+summary failed Nathmal Ki Haveli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Nathmal_Ki_Haveli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Nathmal_Ki_Haveli
+summary failed Vyas Chhatri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri
+summary failed Khaba Fort gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort
+summary failed Amar Sagar Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+located on OSM 2
+located by address search 1
+photos found at the spot 5
+photos 333
 saved jaisalmer

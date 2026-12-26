@@ -63,8 +63,9 @@ summary failed Amritsar Heritage Walk gave up on https://en.wikipedia.org/api/re
 summary failed Amritsar Heritage Walk, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amritsar_Heritage_Walk%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amritsar_Heritage_Walk%2C_Amritsar
 summary failed Old City Shopping gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping
 summary failed Old City Shopping, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar
+summary failed Amritsari fish gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amritsari_fish: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amritsari_fish
 located on OSM 3
 located by address search 3
-photos found at the spot 10
+photos found at the spot 6
 photos 389
 saved amritsar

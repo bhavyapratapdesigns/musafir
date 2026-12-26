@@ -30,8 +30,10 @@ summary failed Amrapali water park, Lucknow gave up on https://en.wikipedia.org/
 summary failed Buddha Park, Lucknow gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Buddha_Park%2C_Lucknow: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Buddha_Park%2C_Lucknow
 summary failed Globe Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park
 summary failed Globe Park, Lucknow gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park%2C_Lucknow: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park%2C_Lucknow
+summary failed Kakori kebab gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kakori_kebab: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kakori_kebab
+summary failed Chowk, Lucknow gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chowk%2C_Lucknow: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chowk%2C_Lucknow
 located on OSM 7
 located by address search 6
-photos found at the spot 9
-photos 214
+photos found at the spot 12
+photos 220
 saved lucknow

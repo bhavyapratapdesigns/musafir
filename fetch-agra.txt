@@ -51,10 +51,10 @@ summary failed Agra Golf Course gave up on https://en.wikipedia.org/api/rest_v1/
 summary failed Agra Golf Course, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Agra_Golf_Course%2C_Agra
 summary failed Taj Nature Walk gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk
 summary failed Taj Nature Walk, Agra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Taj_Nature_Walk%2C_Agra
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
+summary failed Bedmi puri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bedmi_puri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bedmi_puri
+summary failed Dalmoth gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dalmoth: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dalmoth
 located on OSM 0
 located by address search 0
-photos found at the spot 18
-photos 490
+photos found at the spot 11
+photos 483
 saved agra

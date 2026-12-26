@@ -23,8 +23,12 @@ summary failed University Beach, Puducherry gave up on https://en.wikipedia.org/
 summary failed Temple Adventures gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures
 summary failed Temple Adventures, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Temple_Adventures%2C_Puducherry
 summary failed General Hospital, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/General_Hospital%2C_Puducherry
+summary failed Meen kuzhambu gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Meen_kuzhambu: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Meen_kuzhambu
+summary failed Kozhukattai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai
+summary failed Bharathi Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park
+summary failed Serenity Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach
 located on OSM 5
 located by address search 1
-photos found at the spot 12
-photos 355
+photos found at the spot 19
+photos 366
 saved puducherry

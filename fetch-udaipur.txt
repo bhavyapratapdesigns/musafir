@@ -47,10 +47,12 @@ summary failed Bindaas, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/
 summary failed Princess Trails gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails
 summary failed Princess Trails, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Princess_Trails%2C_Udaipur
 summary failed Animal Aid Unlimited, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Animal_Aid_Unlimited%2C_Udaipur
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 5
-located by address search 4
-photos found at the spot 8
-photos 364
+summary failed Gatte ki sabzi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi
+summary failed Pyaaz kachori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori
+summary failed Sajjangarh Palace gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sajjangarh_Palace: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sajjangarh_Palace
+summary failed Ahar, Udaipur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ahar%2C_Udaipur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ahar%2C_Udaipur
+located on OSM 13
+located by address search 3
+photos found at the spot 3
+photos 360
 saved udaipur
