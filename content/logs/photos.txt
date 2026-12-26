@@ -1,1 +1,1 @@
-photos saved: 2, failed: 0
+photos saved: 0, failed: 0

@@ -34,8 +34,12 @@ extra place Madurai Government Museum -> Government Museum, Tiruchirappalli {'la
 extra place Thiruparankundram -> Thiruparankundram {'lat': 9.8823, 'lon': 78.072}
 extra place Teppakulam -> Trichy Teppakulam {'lat': 10.8275, 'lon': 78.69388889}
 extra place not found Pazhamudhircholai Murugan Temple
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 located on OSM 1
 located by address search 0
-photos found at the spot 8
-photos 300
+photos found at the spot 13
+photos 305
 saved madurai

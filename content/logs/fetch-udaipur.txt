@@ -77,6 +77,6 @@ extra place Neemach Mata Temple -> Neemach Mata Temple {'lat': 24.61, 'lon': 73.
 extra place Nagda, Rajasthan -> Nagda, Rajasthan {'lat': 23.4564, 'lon': 75.4131}
 located on OSM 13
 located by address search 3
-photos found at the spot 10
-photos 369
+photos found at the spot 3
+photos 362
 saved udaipur

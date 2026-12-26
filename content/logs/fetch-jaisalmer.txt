@@ -58,6 +58,6 @@ extra place not found Vyas Chhatri, Jaisalmer
 extra place Khaba -> Khaba None
 located on OSM 6
 located by address search 0
-photos found at the spot 3
-photos 336
+photos found at the spot 6
+photos 339
 saved jaisalmer
