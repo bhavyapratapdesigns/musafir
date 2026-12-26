@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musafir-india.netlify.app/sitemap.xml

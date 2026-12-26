@@ -1137,7 +1137,7 @@ function render(scroll){
   app.classList.toggle("bare",v==="onboard");
   if(scroll){app.style.animation="none";void app.offsetWidth;app.style.animation=""}
   navEl.hidden=v==="onboard";
-  const cur={home:"home",collection:UI.prev==="explore"?"explore":"home",alerts:"home",me:"home",city:{list:"list",explore:"explore",saved:"saved"}[UI.prev]||"home",plan:"trips",trips:"trips",trip:"trips",list:"list",explore:"explore",saved:"saved"}[v];
+  const cur={home:"home",collection:UI.prev==="explore"?"explore":"home",alerts:"home",me:"",city:{list:"list",explore:"explore",saved:"saved"}[UI.prev]||"home",plan:"trips",trips:"trips",trip:"trips",list:"list",explore:"explore",saved:"saved"}[v];
   navEl.innerHTML=`<div class="nav-in">${[["home","Home","home"],["explore","Explore","compass"],["list","Plans","list"],["trips","Trips","map"],["saved","Saved","bookmark"]].map(([k,l,i])=>`<button data-act="nav" data-arg="${k}" aria-label="${l}" ${cur===k?'aria-current="page"':""}><span class="ni">${ic(i,22)}</span><span class="lb">${l}</span></button>`).join("")}</div>`;
   renderSheet();
   if(scroll)window.scrollTo(0,0);

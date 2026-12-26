@@ -12,6 +12,7 @@
     preview = localStorage.getItem("musafir.preview") === "1";
   } catch (e) {}
 
+  window.MZ_VERSION = "1.0.0";
   window.photoURL = v => !v ? "" : /^https?:\/\//.test(v) ? v : "/photos/" + v;
 
   const getJSON = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });

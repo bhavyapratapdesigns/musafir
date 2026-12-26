@@ -285,3 +285,8 @@ html{background:var(--bg)}body{background:none}:root{--wash:linear-gradient(155d
 .mz-tapped{animation:mzTap .32s ease-out}
 @keyframes mzTap{0%{box-shadow:0 0 0 0 rgba(255,183,43,.55)}100%{box-shadow:0 0 0 10px rgba(255,183,43,0)}}
 @media (prefers-reduced-motion:reduce){:is(button,[data-a],[role="button"]):is(.mz-press,:active){scale:none}.mz-tapped{animation:none}}
+/* bigger touch areas (44px) without changing the look */
+.sv::after,.gm::after,.lk::after,[data-a="izoom"]::after{content:"";position:absolute;inset:-4px}
+.lk,[data-a="izoom"]{position:relative}
+.lk::after{inset:-10px -6px}
+#top .ava{width:44px!important;height:44px!important;min-width:44px}

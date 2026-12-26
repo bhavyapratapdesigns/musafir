@@ -9,11 +9,11 @@
   const bar=document.createElement("div");bar.className="mz-bar";bar.setAttribute("role","alert");bar.hidden=true;
   document.body.appendChild(bar);
   let barT,again=null;
-  function showBar(msg,retry,stay){
+  function showBar(msg,retry,stay,label){
     again=retry||(()=>location.reload());
     bar.innerHTML=`<span class="mz-bar-t"></span><button type="button" class="mz-bar-b"></button><button type="button" class="mz-bar-x" aria-label="Close">×</button>`;
     bar.querySelector(".mz-bar-t").textContent=tr(msg);
-    bar.querySelector(".mz-bar-b").textContent=tr("Try again");
+    bar.querySelector(".mz-bar-b").textContent=tr(label||"Try again");
     bar.hidden=false;requestAnimationFrame(()=>bar.classList.add("on"));
     clearTimeout(barT);if(!stay)barT=setTimeout(hideBar,9000);
   }
@@ -57,6 +57,11 @@
   const failed=(window.MUSAFIR&&MUSAFIR.failed)||[];
   if(failed.length)setTimeout(()=>showBar("Some cities didn't load.",()=>location.reload(),true),1200);
   else if(!navigator.onLine)setTimeout(()=>showBar("You're offline. Your saved trips still open.",()=>location.reload(),true),1200);
+
+  /* ---------- new version ---------- */
+  /* The offline worker updates itself in the background; when a new version takes over, offer a refresh instead of reloading mid-use. */
+  if("serviceWorker" in navigator){let had=!!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!had){had=true;return}showBar("A new version of Musafir is ready.",()=>location.reload(),true,"Refresh")})}
 
   /* ---------- tap feedback ---------- */
   const TAP='button,a,[data-act],[role="button"],label,summary,.chip,.lang-card,.sh-opt';

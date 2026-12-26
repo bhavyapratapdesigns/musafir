@@ -21,7 +21,9 @@
       ${row("Trip reminders",`<label class="toggle" for="rem-on"><input type="checkbox" id="rem-on" data-field="set.remind" ${st.remind?"checked":""}><span>Remind me before each stop</span></label>${st.remind?`<div class="seg">${[15,30,60].map(m=>`<button aria-pressed="${st.lead===m}" data-act="setLead" data-arg="${m}">${m} min before</button>`).join("")}</div>`:""}`,"Reminders show in Notifications on the home screen")}
     `)}
     ${grp("about","globe","About Musafir","How your plans are made",`<div class="me-row"><span class="small" style="line-height:1.6;color:var(--ink)">Plans come from a set of rules, not AI. Each place in the guide carries its area, opening hours, time needed and who it suits. Your answers rank the places, nearby ones are grouped into the same day, and meals are picked to match your diet. No accounts, feeds or followers.</span><button class="link" style="align-self:flex-start" data-act="replayIntro">See the welcome screens again</button></div>`)}
-    ${grp("data","user","Your data","Stored only on this phone",`<div class="me-row"><span class="sub" style="margin:0">Your profile, photo, saved places and trips are stored only on this phone.</span><button class="btn danger block" data-act="reset">${UI.confirm==="reset"?"Tap again to erase everything":"Erase my data"}</button></div>`)}`;
+    ${grp("data","user","Your data","Stored only on this phone",`<div class="me-row"><span class="sub" style="margin:0">Your profile, photo, saved places and trips are stored only on this phone.</span><button class="btn danger block" data-act="reset">${UI.confirm==="reset"?"Tap again to erase everything":"Erase my data"}</button></div>`)}
+    <a class="btn soft block me-legal" href="/privacy.html" target="_blank" rel="noopener">Privacy and terms</a>
+    <p class="small muted me-ver" style="text-align:center;margin:10px 0 0">Musafir · version ${window.MZ_VERSION||"1.0"}</p>`;
   }
   viewMe=meView;
   A.meOpen=function(k){UI.meOpen=UI.meOpen===k?null:k;render()};

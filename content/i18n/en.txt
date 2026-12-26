@@ -400,3 +400,7 @@ Go to Home
 You're offline. Your saved trips still open.
 Back online
 Some cities didn't load.
+A new version of Musafir is ready.
+Refresh
+Privacy and terms
+Musafir · version {0}
