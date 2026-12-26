@@ -27,6 +27,18 @@ summary failed Meen kuzhambu gave up on https://en.wikipedia.org/api/rest_v1/pag
 summary failed Kozhukattai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kozhukattai
 summary failed Bharathi Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bharathi_Park
 summary failed Serenity Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach
+extra place Promenade Beach -> Promenade Beach {'lat': 11.9325, 'lon': 79.83583333}
+extra place Sri Aurobindo Ashram -> Sri Aurobindo Ashram {'lat': 11.936708, 'lon': 79.834039}
+extra place Auroville -> Auroville {'lat': 12.00694444, 'lon': 79.81055556}
+extra place Paradise Beach -> Paradise Beach None
+extra place Basilica of the Sacred Heart of Jesus, Puducherry -> Basilica of the Sacred Heart of Jesus, Pondicherry {'lat': 11.92626, 'lon': 79.82704}
+extra place Immaculate Conception Cathedral, Puducherry -> Immaculate Conception Cathedral, Pondicherry {'lat': 11.93299, 'lon': 79.83055}
+extra place Manakula Vinayagar Temple -> Manakula Vinayagar Temple {'lat': 11.93583333, 'lon': 79.83361111}
+extra place Pondicherry Museum -> Pondicherry Museum {'lat': 11.93482429, 'lon': 79.8340346}
+extra place Bharathi Park -> Pondicherry {'lat': 11.93401361, 'lon': 79.82902833}
+extra place Serenity Beach -> List of beaches in India None
+extra place Ousteri Lake -> Ousteri Lake {'lat': 11.955, 'lon': 79.745}
+extra place Aayi Mandapam -> Aayi Mandapam {'lat': 11.9331, 'lon': 79.8342}
 located on OSM 5
 located by address search 1
 photos found at the spot 19

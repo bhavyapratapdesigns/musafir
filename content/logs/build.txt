@@ -5,20 +5,20 @@ delhi: hand-written, 0 missing photos added
 bengaluru: hand-written, 0 missing photos added
 chennai: hand-written, 0 missing photos added
 kolkata: 30 places (10 gems), 20 food, 10 dishes, 43 photos
-hyderabad: 30 places (10 gems), 20 food, 9 dishes, 38 photos
-pune: 30 places (10 gems), 20 food, 10 dishes, 42 photos
+hyderabad: 30 places (10 gems), 20 food, 10 dishes, 38 photos
+pune: 30 places (10 gems), 20 food, 10 dishes, 41 photos
 varanasi: 30 places (10 gems), 15 food, 10 dishes, 38 photos
-amritsar: 24 places (10 gems), 16 food, 10 dishes, 35 photos
+amritsar: 25 places (10 gems), 16 food, 10 dishes, 36 photos
 udaipur: 17 places (5 gems), 18 food, 10 dishes, 25 photos
-jodhpur: 14 places (2 gems), 15 food, 10 dishes, 21 photos
-jaisalmer: 9 places (0 gems), 15 food, 10 dishes, 12 photos
-indore: 15 places (3 gems), 15 food, 10 dishes, 12 photos
-panjim: 17 places (5 gems), 16 food, 10 dishes, 22 photos
-agra: 29 places (10 gems), 15 food, 10 dishes, 41 photos
+jodhpur: 15 places (3 gems), 15 food, 10 dishes, 21 photos
+jaisalmer: 9 places (0 gems), 18 food, 10 dishes, 12 photos
+indore: 15 places (3 gems), 15 food, 10 dishes, 13 photos
+panjim: 19 places (7 gems), 16 food, 10 dishes, 23 photos
+agra: 30 places (10 gems), 15 food, 10 dishes, 42 photos
 lucknow: 21 places (9 gems), 16 food, 10 dishes, 29 photos
-rishikesh: 15 places (3 gems), 15 food, 6 dishes, 18 photos
-mysuru: 19 places (7 gems), 15 food, 10 dishes, 27 photos
-kochi: 30 places (10 gems), 20 food, 7 dishes, 37 photos
+rishikesh: 15 places (3 gems), 15 food, 10 dishes, 18 photos
+mysuru: 21 places (9 gems), 12 food, 10 dishes, 29 photos
+kochi: 30 places (10 gems), 20 food, 10 dishes, 35 photos
 shimla: 15 places (3 gems), 15 food, 10 dishes, 13 photos
 darjeeling: 22 places (10 gems), 15 food, 10 dishes, 35 photos
 madurai: 15 places (3 gems), 15 food, 10 dishes, 28 photos

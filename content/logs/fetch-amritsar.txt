@@ -64,8 +64,23 @@ summary failed Amritsar Heritage Walk, Amritsar gave up on https://en.wikipedia.
 summary failed Old City Shopping gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping
 summary failed Old City Shopping, Amritsar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Old_City_Shopping%2C_Amritsar
 summary failed Amritsari fish gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amritsari_fish: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amritsari_fish
+summary failed Ram Tirath gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ram_Tirath: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ram_Tirath
+summary failed Maharaja Ranjit Singh Panorama gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjit_Singh_Panorama: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Ranjit_Singh_Panorama
+extra place Golden Temple -> Golden Temple {'lat': 31.62, 'lon': 74.87638889}
+extra place Jallianwala Bagh -> Jallianwala Bagh {'lat': 31.620521, 'lon': 74.880565}
+extra place Partition Museum -> Partition Museum None
+extra place Gobindgarh Fort -> Gobindgarh Fort None
+extra place Durgiana Temple -> Durgiana Temple {'lat': 31.64, 'lon': 74.86}
+extra place Akal Takht -> Akal Takht {'lat': 31.62055556, 'lon': 74.87527778}
+extra place Ram Tirath -> Bhagwan Valmiki Tirath Sthal None
+extra place Khalsa College, Amritsar -> Khalsa College, Amritsar {'lat': 31.6339, 'lon': 74.8356}
+extra place Attari–Wagah border ceremony -> Attari–Wagah border ceremony {'lat': 31.60464, 'lon': 74.5731}
+extra place Maharaja Ranjit Singh Panorama -> Ram Bagh, Amritsar None
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 located on OSM 3
 located by address search 3
-photos found at the spot 6
-photos 389
+photos found at the spot 10
+photos 392
 saved amritsar

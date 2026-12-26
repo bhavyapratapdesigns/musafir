@@ -32,8 +32,19 @@ summary failed Globe Park gave up on https://en.wikipedia.org/api/rest_v1/page/s
 summary failed Globe Park, Lucknow gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park%2C_Lucknow: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Globe_Park%2C_Lucknow
 summary failed Kakori kebab gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kakori_kebab: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kakori_kebab
 summary failed Chowk, Lucknow gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chowk%2C_Lucknow: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chowk%2C_Lucknow
+extra place Bara Imambara -> Bara Imambara {'lat': 26.86916667, 'lon': 80.91277778}
+extra place Chota Imambara -> Chota Imambara {'lat': 26.873784, 'lon': 80.904409}
+extra place Rumi Darwaza -> Rumi Darwaza {'lat': 26.860556, 'lon': 80.915833}
+extra place The Residency, Lucknow -> The Residency, Lucknow {'lat': 26.8618, 'lon': 80.9257}
+extra place Hazratganj -> Hazratganj {'lat': 26.85197778, 'lon': 80.94427222}
+extra place Ambedkar Memorial Park -> Ambedkar Memorial Park {'lat': 26.848882, 'lon': 80.977893}
+extra place La Martinière Lucknow -> La Martinière College, Lucknow {'lat': 26.83956111, 'lon': 80.96321944}
+extra place Husainabad Clock Tower -> Husainabad Clock Tower {'lat': 26.874581, 'lon': 80.906788}
+extra place Aminabad -> Aminabad None
+extra place Dilkusha Kothi -> Dilkusha Kothi {'lat': 26.831, 'lon': 80.954}
+extra place Chowk, Lucknow -> Lucknow {'lat': 26.85, 'lon': 80.95}
 located on OSM 7
 located by address search 6
 photos found at the spot 12
-photos 220
+photos 221
 saved lucknow

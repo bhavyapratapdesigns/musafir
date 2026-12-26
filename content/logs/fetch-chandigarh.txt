@@ -18,6 +18,15 @@ summary failed Maharaja Yadavindra Singh Stadium gave up on https://en.wikipedia
 summary failed Maharaja Yadavindra Singh Stadium, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh
 summary failed Capitol Complex gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Capitol_Complex: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Capitol_Complex
 summary failed Sector 17, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sector_17%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sector_17%2C_Chandigarh
+extra place Rock Garden of Chandigarh -> Rock Garden of Chandigarh {'lat': 30.752, 'lon': 76.807}
+extra place Sukhna Lake -> Sukhna Lake {'lat': 30.73333333, 'lon': 76.81666667}
+extra place Capitol Complex -> Chandigarh Capitol Complex {'lat': 30.75916667, 'lon': 76.80472222}
+extra place Zakir Hussain Rose Garden -> Zakir Husain Rose Garden {'lat': 30.74611111, 'lon': 76.78194444}
+extra place Government Museum and Art Gallery, Chandigarh -> Government Museum and Art Gallery, Chandigarh {'lat': 30.74888889, 'lon': 76.7875}
+extra place Pinjore Gardens -> Yadavindra Gardens {'lat': 30.79330556, 'lon': 76.91329167}
+extra place Sector 17, Chandigarh -> Chandigarh {'lat': 30.7333, 'lon': 76.7797}
+extra place Open Hand Monument -> Open Hand Monument {'lat': 30.758974, 'lon': 76.807348}
+extra place Le Corbusier Centre -> Chandigarh {'lat': 30.7333, 'lon': 76.7797}
 located on OSM 2
 located by address search 0
 photos found at the spot 14

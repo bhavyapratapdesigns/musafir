@@ -41,8 +41,20 @@ summary failed Sound and Light Gallery Museum, Goa gave up on https://en.wikiped
 summary failed Sanna (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sanna_%28food%29
 summary failed Our Lady of the Immaculate Conception Church, Panaji gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Our_Lady_of_the_Immaculate_Conception_Church%2C_Panaji
 summary failed Church of St. Cajetan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Church_of_St._Cajetan
+extra place Basilica of Bom Jesus -> Basilica of Bom Jesus {'lat': 15.50087222, 'lon': 73.91151111}
+extra place Se Cathedral -> Se Cathedral {'lat': 15.50377222, 'lon': 73.91233056}
+extra place Fontainhas -> Fontainhas {'lat': 17.188, 'lon': -25.104}
+extra place Our Lady of the Immaculate Conception Church, Panaji -> Our Lady of the Immaculate Conception Church, Goa {'lat': 15.49833333, 'lon': 73.82944444}
+extra place Miramar Beach, Goa -> Miramar, Goa {'lat': 15.48305556, 'lon': 73.80722222}
+extra place Dona Paula -> Dona Paula None
+extra place Reis Magos Fort -> Reis Magos {'lat': 15.49694444, 'lon': 73.80888889}
+extra place Fort Aguada -> Fort Aguada {'lat': 15.488, 'lon': 73.763}
+extra place Calangute -> Calangute {'lat': 15.54166667, 'lon': 73.76194444}
+extra place Church of St. Cajetan -> St. Cajetan Church {'lat': 15.50569444, 'lon': 73.91533333}
+extra place Goa State Museum -> Goa State Museum None
+extra place Mangueshi Temple -> Mangueshi Temple None
 located on OSM 2
 located by address search 1
-photos found at the spot 23
-photos 413
+photos found at the spot 24
+photos 414
 saved panjim

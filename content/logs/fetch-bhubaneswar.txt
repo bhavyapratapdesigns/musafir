@@ -65,6 +65,6 @@ summary failed Dalma (food) gave up on https://en.wikipedia.org/api/rest_v1/page
 summary failed Khaja (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khaja_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khaja_%28food%29
 located on OSM 1
 located by address search 1
-photos found at the spot 16
-photos 401
+photos found at the spot 25
+photos 409
 saved bhubaneswar

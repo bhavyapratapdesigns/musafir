@@ -25,8 +25,20 @@ summary failed Dham (food) gave up on https://en.wikipedia.org/api/rest_v1/page/
 summary failed Jakhoo Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jakhoo_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jakhoo_Temple
 summary failed Gaiety Theatre (Shimla) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gaiety_Theatre_%28Shimla%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gaiety_Theatre_%28Shimla%29
 summary failed Naldehra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Naldehra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Naldehra
+extra place The Ridge, Shimla -> The Ridge, Shimla {'lat': 31.1048, 'lon': 77.1751}
+extra place Mall Road, Shimla -> Mall Road, Shimla {'lat': 31.105, 'lon': 77.172}
+extra place Jakhoo Temple -> Jakhu Temple {'lat': 31.1011706, 'lon': 77.1818317}
+extra place Christ Church, Shimla -> Christ Church, Shimla {'lat': 31.104, 'lon': 77.176}
+extra place Rashtrapati Niwas -> Rashtrapati Niwas {'lat': 31.10373, 'lon': 77.141887}
+extra place Kufri -> Kufri None
+extra place Chadwick Falls -> List of waterfalls in India None
+extra place Gaiety Theatre (Shimla) -> Gaiety Theatre, Shimla {'lat': 31.1047, 'lon': 77.1738}
+extra place Annandale, Shimla -> Annadale, Shimla {'lat': 31.112616, 'lon': 77.159479}
+extra place Tara Devi Temple -> Tara Devi Temple {'lat': 31.054, 'lon': 77.142}
+extra place Naldehra -> Shimla {'lat': 31.10333333, 'lon': 77.17222222}
+extra place Mashobra -> Mashobra {'lat': 31.13, 'lon': 77.23}
 located on OSM 1
 located by address search 0
 photos found at the spot 19
-photos 414
+photos 415
 saved shimla

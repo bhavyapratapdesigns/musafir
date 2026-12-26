@@ -18,8 +18,16 @@ summary failed Shrubbery Health Club gave up on https://en.wikipedia.org/api/res
 summary failed Shrubbery Health Club, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling
 summary failed Shaphaley gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shaphaley: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shaphaley
 summary failed Laphing gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Laphing: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Laphing
+extra place Tiger Hill, Darjeeling -> Tiger Hill, Darjeeling {'lat': 26.99484, 'lon': 88.28542}
+extra place Batasia Loop -> Batasia Loop {'lat': 27.0167, 'lon': 88.2471}
+extra place Darjeeling Himalayan Railway -> Darjeeling Himalayan Railway {'lat': 26.68388889, 'lon': 88.44388889}
+extra place Ghum Monastery -> Ghum Monastery {'lat': 27.01166667, 'lon': 88.25027778}
+extra place Padmaja Naidu Himalayan Zoological Park -> Padmaja Naidu Himalayan Zoological Park {'lat': 27.0586099, 'lon': 88.254405}
+extra place Himalayan Mountaineering Institute -> Himalayan Mountaineering Institute None
+extra place Peace Pagoda, Darjeeling -> Peace Pagoda, Darjeeling {'lat': 27.02756, 'lon': 88.259}
+extra place Happy Valley Tea Estate -> Happy Valley Tea Estate {'lat': 27.0521, 'lon': 88.258667}
 located on OSM 4
 located by address search 1
 photos found at the spot 26
-photos 473
+photos 472
 saved darjeeling

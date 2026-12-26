@@ -27,12 +27,22 @@ summary failed Nathmal Ki Haveli gave up on https://en.wikipedia.org/api/rest_v1
 summary failed Vyas Chhatri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri
 summary failed Khaba Fort gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort
 summary failed Amar Sagar Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-located on OSM 2
-located by address search 1
-photos found at the spot 5
-photos 333
+extra place Jaisalmer Fort -> Jaisalmer Fort {'lat': 26.9127, 'lon': 70.9126}
+extra place Patwon Ki Haveli -> Haveli None
+extra place Gadisar Lake -> Gadisar Lake {'lat': 26.908, 'lon': 70.922}
+extra place Salim Singh ki Haveli -> Haveli None
+extra place Nathmal Ki Haveli -> Jaisalmer Fort {'lat': 26.9127, 'lon': 70.9126}
+extra place Bada Bagh -> Bada Bagh {'lat': 26.955, 'lon': 70.887}
+extra place Kuldhara -> Kuldhara {'lat': 26.87, 'lon': 70.785}
+extra place Sam Sand Dunes -> Jaisalmer {'lat': 26.913, 'lon': 70.915}
+extra place Vyas Chhatri -> Mehrangarh {'lat': 26.29805556, 'lon': 73.01888889}
+extra place Jaisalmer War Museum -> Jaisalmer War Museum {'lat': 26.9414306, 'lon': 71.0247137}
+extra place Khaba Fort -> List of forts in India None
+extra place Lodhruva -> Lodhruva None
+extra place Amar Sagar Lake -> Jaisalmer {'lat': 26.913, 'lon': 70.915}
+extra place Desert National Park -> Desert National Park {'lat': 26, 'lon': 70.5}
+located on OSM 6
+located by address search 0
+photos found at the spot 6
+photos 335
 saved jaisalmer
