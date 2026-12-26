@@ -181,7 +181,7 @@
    "id": "varanasi",
    "name": "Varanasi",
    "state": "Uttar Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     310,
     289
@@ -197,7 +197,7 @@
    "id": "amritsar",
    "name": "Amritsar",
    "state": "Punjab",
-   "status": "draft",
+   "status": "live",
    "pin": [
     140,
     138

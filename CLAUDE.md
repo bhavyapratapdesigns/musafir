@@ -81,7 +81,7 @@ How it works:
 ## Roadmap (decided)
 - **Phase 1.5:** start it only when Bhavya says "go ahead with phase 1.5". It adds 5 more places and 5 more restaurants per city, plus a route map in the trip view.
 - Content target per city: 20 famous sites, 10 hidden gems, 20 restaurants, and 10 local dishes (each with 3–4 places to try them).
-- Next cities: Varanasi, Amritsar, Indore, Pune, Hyderabad, Panjim, Kolkata, Udaipur, Jaisalmer, Jodhpur. Live now: Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara, Kolkata, Hyderabad, Pune, Kochi.
+- Next cities: Varanasi, Amritsar, Indore, Pune, Hyderabad, Panjim, Kolkata, Udaipur, Jaisalmer, Jodhpur. Live now: Jaipur, Ahmedabad, Mumbai, Delhi, Bengaluru, Chennai, Surat, Vadodara, Kolkata, Hyderabad, Pune, Kochi, Varanasi, Amritsar.
 - Coverage plan: all tier-1 cities plus the big tourist cities. Wave 1 (drafts): Kolkata, Hyderabad, Pune, Varanasi, Amritsar, Udaipur, Jodhpur, Jaisalmer, Indore, Goa (Panjim). Wave 2: Agra, Rishikesh, Lucknow, Mysuru, Kochi, Shimla, Darjeeling, Madurai, Puducherry, Bhubaneswar and more.
 - Known open issues: some places and dishes still lack photos; the Plans page cards use the older style; the trip-card "Delete" link placement needs fixing; the sepia Surat photo in Featured needs replacing; the menu highlights Home while the profile screen is open.
 - The app icon (a mango M on rani pink) is a placeholder until the logo symbol is final.
