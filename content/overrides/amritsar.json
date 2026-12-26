@@ -1,0 +1,180 @@
+{
+ "add_food": [
+  {
+   "id": "bharawan",
+   "name": "Bharawan Da Dhaba",
+   "area": "Town Hall",
+   "lat": 31.625,
+   "lng": 74.876,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Classic vegetarian dhaba near the Golden Temple for dal, paneer and Amritsari kulcha."
+  },
+  {
+   "id": "kulchaland",
+   "name": "Kulcha Land",
+   "area": "Ranjit Avenue",
+   "lat": 31.6545,
+   "lng": 74.8565,
+   "hours": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Famous for crisp, butter-loaded Amritsari kulcha with chole."
+  },
+  {
+   "id": "giandilassi",
+   "name": "Gian Di Lassi",
+   "area": "Hall Bazaar",
+   "lat": 31.63,
+   "lng": 74.879,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Thick lassi in big steel glasses, topped with malai."
+  },
+  {
+   "id": "ahuja",
+   "name": "Ahuja Milk Bhandar",
+   "area": "Hindu College Road",
+   "lat": 31.632,
+   "lng": 74.87,
+   "hours": [
+    [
+     "06:00",
+     "15:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Morning lassi topped with a slab of butter."
+  },
+  {
+   "id": "makhanfish",
+   "name": "Makhan Fish & Chicken Corner",
+   "area": "Majitha Road",
+   "lat": 31.645,
+   "lng": 74.88,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Best known for Amritsari fish fry and tandoori chicken.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "beera",
+   "name": "Beera Chicken House",
+   "area": "Majitha Road",
+   "lat": 31.644,
+   "lng": 74.881,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Smoky tandoori and butter chicken, a local institution.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "gurdasram",
+   "name": "Gurdas Ram Jalebi Wala",
+   "area": "Katra Ahluwalia",
+   "lat": 31.627,
+   "lng": 74.879,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Fat, crisp jalebis fried in desi ghee."
+  }
+ ],
+ "photos": {
+  "f-amritsar-bharawan": {
+   "credit": "kspoddar, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Choleindia.jpg",
+   "file": "d-amritsar-5.jpg"
+  },
+  "f-amritsar-kulchaland": {
+   "credit": "kspoddar, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Choleindia.jpg",
+   "file": "d-amritsar-5.jpg"
+  },
+  "f-amritsar-giandilassi": {
+   "credit": "Swami Stream, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
+   "file": "d-amritsar-3.jpg"
+  },
+  "f-amritsar-ahuja": {
+   "credit": "Swami Stream, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
+   "file": "d-amritsar-3.jpg"
+  }
+ }
+}

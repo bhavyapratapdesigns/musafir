@@ -1,0 +1,147 @@
+{
+ "add_food": [
+  {
+   "id": "surguru",
+   "name": "Surguru",
+   "area": "Mission Street",
+   "lat": 11.9365,
+   "lng": 79.8312,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Busy vegetarian place for dosa, meals and filter coffee."
+  },
+  {
+   "id": "villashanti",
+   "name": "Villa Shanti",
+   "area": "Suffren Street",
+   "lat": 11.932,
+   "lng": 79.834,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "French-Tamil cooking in a white-walled courtyard in the French Quarter.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "cafedesarts",
+   "name": "Cafe des Arts",
+   "area": "Suffren Street",
+   "lat": 11.9315,
+   "lng": 79.8345,
+   "hours": [
+    [
+     "08:30",
+     "19:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Arty cafe in an old house with crepes and coffee."
+  },
+  {
+   "id": "bakerstreet",
+   "name": "Baker Street",
+   "area": "Bussy Street",
+   "lat": 11.9295,
+   "lng": 79.833,
+   "hours": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "French bakery for croissants, quiche and pastries."
+  },
+  {
+   "id": "lecafe",
+   "name": "Le Cafe",
+   "area": "Beach Road",
+   "lat": 11.9335,
+   "lng": 79.838,
+   "hours": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Seafront cafe open round the clock."
+  },
+  {
+   "id": "satsanga",
+   "name": "Satsanga",
+   "area": "Labourdonnais Street",
+   "lat": 11.93,
+   "lng": 79.835,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Garden restaurant for French and continental food.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ],
+ "photos": {
+  "f-puducherry-surguru": {
+   "credit": "Yakshitha, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
+   "file": "d-puducherry-0.jpg"
+  }
+ }
+}

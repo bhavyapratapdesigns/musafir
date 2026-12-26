@@ -1,0 +1,164 @@
+{
+ "add_food": [
+  {
+   "id": "bluelassi",
+   "name": "Blue Lassi Shop",
+   "area": "Kachori Gali",
+   "lat": 25.3115,
+   "lng": 83.0125,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Tiny shop famous for fruit lassis served in clay cups."
+  },
+  {
+   "id": "kashichat",
+   "name": "Kashi Chat Bhandar",
+   "area": "Godowlia",
+   "lat": 25.3088,
+   "lng": 83.0068,
+   "hours": [
+    [
+     "15:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Tamatar chaat and palak patta chaat, the city's favourite evening snack."
+  },
+  {
+   "id": "deenachat",
+   "name": "Deena Chaat Bhandar",
+   "area": "Luxa Road",
+   "lat": 25.306,
+   "lng": 83.004,
+   "hours": [
+    [
+     "15:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Another much-loved stop for Banarasi chaat."
+  },
+  {
+   "id": "rambhandar",
+   "name": "Ram Bhandar",
+   "area": "Thatheri Bazaar",
+   "lat": 25.315,
+   "lng": 83.008,
+   "hours": [
+    [
+     "07:00",
+     "12:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Breakfast kachori-sabzi and jalebi, a Banarasi morning ritual."
+  },
+  {
+   "id": "pahalwan",
+   "name": "Pahalwan Lassi",
+   "area": "Lanka",
+   "lat": 25.2785,
+   "lng": 82.9995,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Rich malai lassi near BHU, plus seasonal malaiyo in winter."
+  },
+  {
+   "id": "baatichokha",
+   "name": "Baati Chokha",
+   "area": "Teliyabagh",
+   "lat": 25.327,
+   "lng": 82.99,
+   "hours": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Earthy litti chokha served in a village-style courtyard."
+  },
+  {
+   "id": "brownbread",
+   "name": "Brown Bread Bakery",
+   "area": "Bengali Tola",
+   "lat": 25.303,
+   "lng": 83.008,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Bakery-cafe near the ghats with breads, cheese and Indian thalis."
+  }
+ ],
+ "photos": {
+  "f-varanasi-bluelassi": {
+   "credit": "Swami Stream, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
+   "file": "d-varanasi-5.jpg"
+  },
+  "f-varanasi-rambhandar": {
+   "credit": "Vidyascooking, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Fluffy_Poori_(cropped).JPG",
+   "file": "d-varanasi-7.jpg"
+  },
+  "f-varanasi-pahalwan": {
+   "credit": "Swami Stream, CC BY 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
+   "file": "d-varanasi-5.jpg"
+  }
+ }
+}

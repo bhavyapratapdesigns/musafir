@@ -1,0 +1,163 @@
+{
+ "add_food": [
+  {
+   "id": "pinchofspice",
+   "name": "Pinch of Spice",
+   "area": "Fatehabad Road",
+   "lat": 27.16,
+   "lng": 78.048,
+   "hours": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Popular North Indian restaurant for kebabs and curries.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "mamachicken",
+   "name": "Mama Chicken Mama Franky House",
+   "area": "Sadar Bazaar",
+   "lat": 27.1595,
+   "lng": 78.0105,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Rolls and tandoori chicken in Sadar Bazaar.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "deviram",
+   "name": "Deviram Sweets",
+   "area": "Pratappura",
+   "lat": 27.165,
+   "lng": 78.013,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Agra's breakfast of bedai, aloo sabzi and jalebi."
+  },
+  {
+   "id": "panchhi",
+   "name": "Panchhi Petha Store",
+   "area": "Hing ki Mandi",
+   "lat": 27.188,
+   "lng": 78.012,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "The best-known shop for Agra's petha in many flavours."
+  },
+  {
+   "id": "esphahan",
+   "name": "Esphahan, The Oberoi Amarvilas",
+   "area": "Taj East Gate Road",
+   "lat": 27.168,
+   "lng": 78.05,
+   "hours": [
+    [
+     "18:30",
+     "23:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Fine Awadhi dining with a view towards the Taj.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "dasaprakash",
+   "name": "Dasaprakash",
+   "area": "Gwalior Road",
+   "lat": 27.162,
+   "lng": 78.005,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Long-running South Indian vegetarian restaurant."
+  }
+ ],
+ "photos": {
+  "f-agra-pinchofspice": {
+   "credit": "Bharat Mirchandani from Mumbai, India, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Tandoori_chicken_laccha_piyaz1_(36886283595).jpg",
+   "file": "d-agra-6.jpg"
+  },
+  "f-agra-mamachicken": {
+   "credit": "Bharat Mirchandani from Mumbai, India, CC BY-SA 2.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Tandoori_chicken_laccha_piyaz1_(36886283595).jpg",
+   "file": "d-agra-6.jpg"
+  },
+  "f-agra-deviram": {
+   "credit": "Gpkp, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+   "file": "d-agra-7.jpg"
+  },
+  "f-agra-esphahan": {
+   "credit": "Shyamveer.singh1982, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+   "file": "d-agra-0.jpg"
+  }
+ }
+}

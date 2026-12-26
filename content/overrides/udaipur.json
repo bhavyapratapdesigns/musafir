@@ -1,0 +1,108 @@
+{
+ "add_food": [
+  {
+   "id": "ambrai",
+   "name": "Ambrai",
+   "area": "Hanuman Ghat",
+   "lat": 24.579,
+   "lng": 73.68,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Lakeside tables facing City Palace across Lake Pichola; book for sunset.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "upre",
+   "name": "Upre by 1559 AD",
+   "area": "Lal Ghat",
+   "lat": 24.579,
+   "lng": 73.684,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Rooftop restaurant with wide views of the lake and palaces.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "millets",
+   "name": "Millets of Mewar",
+   "area": "Hanuman Ghat",
+   "lat": 24.5795,
+   "lng": 73.6795,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Local millet dishes and healthy Rajasthani food."
+  },
+  {
+   "id": "jheels",
+   "name": "Jheel's Ginger Coffee Bar",
+   "area": "Gangaur Ghat",
+   "lat": 24.58,
+   "lng": 73.683,
+   "hours": [
+    [
+     "08:00",
+     "21:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Cafe right on the ghat, good for coffee and cake by the water.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  }
+ ],
+ "photos": {
+  "f-udaipur-millets": {
+   "credit": "KartikMistry, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dal_Dhokali.jpg",
+   "file": "d-udaipur-2.jpg"
+  }
+ }
+}
