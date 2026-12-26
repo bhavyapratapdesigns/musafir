@@ -55,7 +55,7 @@ How it works:
 - Bhavya's web version of Musafir (from the artifact "Musafir, titles on photos"): left menu rail on desktop, bottom bar on phones, Pinterest-style wall, Plans, trips with PDF/PNG sharing, Top 10s, 10 languages (its own `js/i18n.js`).
 - It has its own code (`index.html`, `css/desktop.css`, `css/phone.css`, `js/*.js`, `img/`) but **shares the app's data**: `js/boot.js` reads `../data/index.json`, `../data/cities/<id>.json` and photos from `../photos/` (or their Wikimedia address). Draft cities show only with `?preview`. So every city the robot adds appears in both.
 - It keeps its own saved data (`musafir.web.v1`, `musafir.web.theme`), so the app and the website never overwrite each other on the same address. The app's offline worker ignores `/web/`.
-- Live address once Netlify is connected: `<site>/web/`. The phone app stays at `<site>/`.
+- Live on Netlify (project `musafir-india`, deploys from `main`): the **main address opens the website** (`/` redirects to `/web/`), and the **phone app is at `/app`** (`netlify.toml`). The app's manifest starts at `/app/`.
 
 ## App language
 - 10 UI languages: English, Hindi, Marathi, Gujarati, Punjabi, Bengali, Tamil, Telugu, Kannada, Malayalam. Chosen in Profile → App settings; stored as `musafir.lang`.

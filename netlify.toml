@@ -1,8 +1,27 @@
 # Netlify: the site is the public/ folder, no build step.
-# Phone app at /, website at /web/.
+# Main address = Bhavya's WEBSITE (public/web, from the "Musafir, titles on photos" artifact).
+# The phone app (PWA, later the Play Store / App Store app) lives at /app.
 [build]
   publish = "public"
   command = ""
+
+# Opening the main address shows the website
+[[redirects]]
+  from = "/"
+  to = "/web/"
+  status = 302
+  force = true
+
+# The phone app: /app serves the app's own index.html (its files keep their absolute paths)
+[[redirects]]
+  from = "/app"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/app/"
+  to = "/index.html"
+  status = 200
 
 [[headers]]
   for = "/sw.js"
