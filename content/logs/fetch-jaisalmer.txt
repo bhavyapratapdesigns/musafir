@@ -21,6 +21,6 @@ summary failed Sunset point gave up on https://en.wikipedia.org/api/rest_v1/page
 summary failed Sunset point, Jaisalmer gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sunset_point%2C_Jaisalmer
 located on OSM 6
 located by address search 0
-photos found at the spot 6
-photos 334
+photos found at the spot 4
+photos 332
 saved jaisalmer
