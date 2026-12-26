@@ -1,8 +1,1 @@
-udaipur
-jodhpur
-jaisalmer
-indore
-rishikesh
-shimla
-madurai
-puducherry
+

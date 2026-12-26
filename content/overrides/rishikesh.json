@@ -375,6 +375,30 @@
    "tip": "A quiet stop in the old town.",
    "fee": 0,
    "gem": 1
+  },
+  {
+   "id": "lakshmantemple",
+   "name": "Lakshman Temple",
+   "cat": "spiritual",
+   "area": "Lakshman Jhula",
+   "lat": 30.1258,
+   "lng": 78.3288,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old riverside temple at the west end of Lakshman Jhula, where Lakshman is said to have meditated.",
+   "tip": "Visit before crossing the bridge in the morning.",
+   "fee": 0,
+   "gem": 1
   }
  ]
 }
