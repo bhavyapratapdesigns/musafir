@@ -41,8 +41,19 @@ summary failed Mawa kachori gave up on https://en.wikipedia.org/api/rest_v1/page
 summary failed Mahamandir gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir
 summary failed Ghanta Ghar, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ghanta_Ghar%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ghanta_Ghar%2C_Jodhpur
 summary failed Sardar Market gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sardar_Market: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sardar_Market
+extra place Mehrangarh -> Mehrangarh {'lat': 26.29805556, 'lon': 73.01888889}
+extra place Jaswant Thada -> Jaswant Thada {'lat': 26.30388889, 'lon': 73.02527778}
+extra place Umaid Bhawan Palace -> Umaid Bhawan Palace {'lat': 26.28083333, 'lon': 73.04694444}
+extra place Mandore -> Mandore {'lat': 26.3535, 'lon': 73.0331}
+extra place Toorji Ka Jhalra -> Toorji Ka Jhalra {'lat': 26.29713, 'lon': 73.02305}
+extra place Rao Jodha Desert Rock Park -> Rao Jodha Desert Rock Park {'lat': 26.304611, 'lon': 73.016853}
+extra place Balsamand Lake -> Balsamand Lake {'lat': 26.331, 'lon': 73.02}
+extra place Kaylana Lake -> Kaylana Lake {'lat': 26.28333333, 'lon': 72.96666667}
+extra place not found Mahamandir
+extra place Ghanta Ghar, Jodhpur -> Ghanta Ghar (Jodhpur) {'lat': 26.295122, 'lon': 73.024044}
+extra place Sardar Market -> Jodhpur {'lat': 26.28, 'lon': 73.02}
 located on OSM 1
 located by address search 0
-photos found at the spot 6
-photos 340
+photos found at the spot 4
+photos 338
 saved jodhpur

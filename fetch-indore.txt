@@ -2,6 +2,7 @@
 listings 77
 wikidata places 49
 dish candidates 299 wikidata dishes 80
+summary failed Chorizo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chorizo: HTTP 429
 summary failed Annapurna Temple, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Annapurna_Temple%2C_Indore
 summary failed Bada Ganpati gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati
 summary failed Bada Ganpati, Indore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bada_Ganpati%2C_Indore
@@ -41,8 +42,19 @@ summary failed Lal Bagh Palace gave up on https://en.wikipedia.org/api/rest_v1/p
 summary failed Patalpani Falls gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Patalpani_Falls: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Patalpani_Falls
 summary failed Chhatri Baag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chhatri_Baag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chhatri_Baag
 summary failed Gommatgiri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gommatgiri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gommatgiri
+extra place Rajwada -> Rajwada {'lat': 22.7184, 'lon': 75.8552}
+extra place Lal Bagh Palace -> Lalbagh Palace {'lat': 22.7001, 'lon': 75.8471}
+extra place Sarafa Bazaar -> Sarafa Bazaar None
+extra place Khajrana Ganesh Temple -> Khajrana Ganesh Temple None
+extra place Kanch Mandir -> Kanch Mandir {'lat': 22.747, 'lon': 75.869}
+extra place Central Museum, Indore -> Indore Museum {'lat': 22.7053461, 'lon': 75.879301}
+extra place Annapurna Temple, Indore -> Indore district {'lat': 22.66666667, 'lon': 75.75}
+extra place Patalpani Falls -> Patalpani Waterfall {'lat': 22.5039, 'lon': 75.7987}
+extra place Chhatri Baag -> Malwa {'lat': 22.7252, 'lon': 75.8655}
+extra place Gommatgiri -> Indore City Bus None
+extra place Ralamandal Wildlife Sanctuary -> Ralamandal Wildlife Sanctuary {'lat': 22.649501, 'lon': 75.918011}
 located on OSM 8
 located by address search 8
 photos found at the spot 4
-photos 375
+photos 377
 saved indore

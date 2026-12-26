@@ -55,6 +55,6 @@ summary failed Bedmi puri gave up on https://en.wikipedia.org/api/rest_v1/page/s
 summary failed Dalmoth gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dalmoth: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dalmoth
 located on OSM 0
 located by address search 0
-photos found at the spot 11
-photos 483
+photos found at the spot 18
+photos 490
 saved agra

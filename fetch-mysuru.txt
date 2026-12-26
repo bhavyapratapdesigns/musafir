@@ -34,8 +34,25 @@ summary failed Toy Train, Mysuru gave up on https://en.wikipedia.org/api/rest_v1
 summary failed University Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru
 summary failed Mysore masala dosa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mysore_masala_dosa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mysore_masala_dosa
 summary failed Rail Museum, Mysore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Museum%2C_Mysore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Museum%2C_Mysore
-located on OSM 4
+extra place Mysore Palace -> Mysore Palace {'lat': 12.30388889, 'lon': 76.65444444}
+extra place Chamundi Hills -> Chamundi Hills {'lat': 12.273, 'lon': 76.67}
+extra place Brindavan Gardens -> Brindavan Gardens {'lat': 12.42611111, 'lon': 76.57611111}
+extra place St. Philomena's Church, Mysore -> St. Philomena's Cathedral, Mysore {'lat': 12.32113889, 'lon': 76.65827778}
+extra place Jaganmohan Palace -> Jaganmohan Palace {'lat': 12.3068366, 'lon': 76.649861}
+extra place Mysore Zoo -> Mysore Zoo {'lat': 12.3008, 'lon': 76.6677}
+extra place Karanji Lake -> Karanji Lake None
+extra place Srirangapatna -> Srirangapatna {'lat': 12.414, 'lon': 76.704}
+extra place Ranganathittu Bird Sanctuary -> Ranganathittu Bird Sanctuary {'lat': 12.4, 'lon': 76.65}
+extra place Lalitha Mahal -> Lalitha Mahal None
+extra place Rail Museum, Mysore -> Mysore Junction railway station {'lat': 12.3163, 'lon': 76.6454}
+extra place Devaraja Market -> Devaraja Market {'lat': 12.3111, 'lon': 76.652}
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+located on OSM 1
 located by address search 4
-photos found at the spot 11
-photos 429
+photos found at the spot 20
+photos 438
 saved mysuru

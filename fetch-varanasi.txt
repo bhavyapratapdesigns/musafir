@@ -76,6 +76,6 @@ summary failed Malaiyo gave up on https://en.wikipedia.org/api/rest_v1/page/summ
 summary failed Banarasi paan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Banarasi_paan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Banarasi_paan
 located on OSM 6
 located by address search 2
-photos found at the spot 40
-photos 413
+photos found at the spot 27
+photos 401
 saved varanasi
