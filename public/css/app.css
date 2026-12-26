@@ -1406,3 +1406,27 @@ img{-webkit-user-drag:none}
   :root[data-look="rang"][data-glass] .nav-in{position:relative}
 }
 :root[data-look="rang"][data-glass] .app.bare .btn:not(.soft):not(.ink){background:#D6156C}
+
+/* ===== Dec 26: trip "Estimated spend" readable in both modes (glass look) ===== */
+:root[data-look="rang"][data-glass] .est{color:var(--ink)}
+:root[data-look="rang"][data-glass] .est .eyebrow{color:var(--pink)!important;opacity:1}
+:root[data-look="rang"][data-glass][data-theme="dark"] .est .eyebrow{color:#FF7DB4!important}
+@media (prefers-color-scheme:dark){:root[data-look="rang"][data-glass]:not([data-theme="light"]) .est .eyebrow{color:#FF7DB4!important}}
+:root[data-look="rang"][data-glass] .est b,:root[data-look="rang"][data-glass] .est .h2{color:var(--ink)!important;font-size:1.9rem;line-height:1.1}
+:root[data-look="rang"][data-glass] .est .small,:root[data-look="rang"][data-glass] .est .muted{color:var(--muted)!important}
+:root[data-look="rang"][data-glass] .est .tag{background:var(--surface-2)!important;color:var(--ink)!important;box-shadow:none}
+
+/* ===== Dec 26: share button beside the day pills, and the share sheet ===== */
+.share-row{display:flex;align-items:center;gap:10px}
+.share-row>.daypills{flex:1;min-width:0}
+.share-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 16px;border:0;border-radius:999px;background:#D6156C;color:#fff;font:600 .95rem/1 var(--sans);cursor:pointer;box-shadow:0 6px 16px rgba(214,21,108,.28)}
+.share-btn:hover{background:#B40F59}.share-btn:active{transform:scale(.95)}
+.share-btn svg{width:18px;height:18px}
+.sh-list{display:flex;flex-direction:column;gap:10px;margin:6px 0 14px}
+.sh-opt{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 16px;border:0;border-radius:18px;background:var(--surface-2);color:var(--ink);text-align:left;font:inherit;cursor:pointer;text-decoration:none}
+.sh-opt:active{transform:scale(.97)}
+.sh-opt .sh-ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--surface);flex:none;color:#D6156C}
+.sh-opt.wa .sh-ic{background:#25D366;color:#fff}
+.sh-opt b{display:block;font-weight:600}.sh-opt small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.sh-opt[disabled]{opacity:.55}
+:root[data-look="rang"] a.sh-opt{color:var(--ink)}

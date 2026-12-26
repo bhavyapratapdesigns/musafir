@@ -37,6 +37,7 @@ public/
   js/04-profile.js           profile screen: photo, name, collapsible sections
   js/05-onboarding-and-nav.js cinematic onboarding, gliding nav pill
   js/06-language.js          app language (10 Indian languages): picker in Profile → App settings, translates UI text on screen
+  js/07-share.js             trip sharing: pink Share button beside the day pills → WhatsApp text, PDF (Google Maps links), PNG, copy text
   i18n/<code>.json           built UI translations (do not edit; see content/i18n)
   photos/                    local photos for the first 8 cities and the city maps; newer photos are Wikimedia URLs
   sw.js, manifest.webmanifest, icons/
@@ -47,7 +48,7 @@ docs/CONTENT-GUIDE.md        how to add cities, places, food, dishes, articles a
 ```
 How it works:
 - `render()` rebuilds `#app` from the view map (`home, explore, list (Plans), trips, trip, city, plan, saved, me, alerts, collection, onboard`). Clicks are delegated through `data-act` / `data-arg` to `A[act]`.
-- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `06-…` and give them the next number.
+- The numbered layer files wrap earlier functions, for example `const _r=render; render=function(){...}`. So script order matters. Load new layers after `07-…` and give them the next number.
 - Photos: `PH[key]` is a file name in /photos or a full URL; always go through `photoURL()`. Photo keys: `city-<city>`, `p-<city>-<placeId>`, `f-<city>-<foodId>`, `d-<city>-<dishIndex>`, `map-<city>`, `old-<city>-<n>`. `phStyle(key)` sets the `--photo` CSS variable. Photo URLs must stay absolute (`/photos/...`), because a relative `url()` inside a CSS variable resolves against `css/`.
 
 ## Website (public/web/)
