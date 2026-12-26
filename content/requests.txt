@@ -16,3 +16,7 @@ shimla
 udaipur
 varanasi
 amritsar
+kolkata
+hyderabad
+pune
+kochi
