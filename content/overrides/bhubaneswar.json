@@ -156,6 +156,152 @@
    ],
    "price": 1,
    "dish": "Roadside sweet shops famous for fresh rasagola and chhena poda."
+  },
+  {
+   "id": "kanika",
+   "name": "Kanika",
+   "area": "Mayfair, Jayadev Vihar",
+   "lat": 20.301,
+   "lng": 85.821,
+   "hours": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Fine-dining Odia cuisine in a hotel setting.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Chhena poda"
+  },
+  {
+   "id": "lingarajdahi",
+   "name": "Dahibara stalls",
+   "area": "Old Town",
+   "lat": 20.2385,
+   "lng": 85.8335,
+   "hours": [
+    [
+     "07:00",
+     "12:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Morning dahibara aloodum, the city's favourite breakfast.",
+   "photoDish": "Dahi vada"
+  },
+  {
+   "id": "chhappanbhog",
+   "name": "Chhappan Bhog",
+   "area": "Saheed Nagar",
+   "lat": 20.2895,
+   "lng": 85.846,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Sweets, chhena desserts and snacks.",
+   "photoDish": "Chhena jhili"
+  },
+  {
+   "id": "wildgrass",
+   "name": "Wildgrass",
+   "area": "Bapuji Nagar",
+   "lat": 20.257,
+   "lng": 85.838,
+   "hours": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Garden restaurant with Odia and Indian dishes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Dalma"
+  },
+  {
+   "id": "chungwah",
+   "name": "Chung Wah",
+   "area": "Janpath",
+   "lat": 20.27,
+   "lng": 85.842,
+   "hours": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "One of the city's oldest Chinese restaurants.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "ekamra",
+   "name": "Ekamra Haat food stalls",
+   "area": "Unit 3",
+   "lat": 20.283,
+   "lng": 85.834,
+   "hours": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Open-air haat with local snacks and sweets.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Chhena gaja"
   }
  ],
  "photos": {

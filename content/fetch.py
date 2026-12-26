@@ -233,6 +233,34 @@ def wp_summaries(titles):
     return out
 
 
+def wp_extra_places(cfg, summaries):
+    """Hand-picked sights: make sure each has coordinates and a summary, searching Wikipedia when the exact title is wrong."""
+    API = 'https://en.wikipedia.org/w/api.php'
+    for t in cfg.get('extraPlaces', []):
+        try:
+            sm = summaries.get(t) or {}
+            title = sm.get('title') if sm.get('extract') else None
+            if not title:
+                hits = get(API, {'action': 'query', 'list': 'search', 'srsearch': f'{t} {cfg["name"]}', 'srlimit': 1, 'format': 'json'}).json()
+                hits = hits.get('query', {}).get('search', [])
+                if not hits:
+                    log('extra place not found', t); continue
+                title = hits[0]['title']
+                found = wp_summaries([title]).get(title)
+                if not found or not found.get('extract'):
+                    log('extra place no summary', t, title); continue
+                sm = summaries[t] = found
+            if not sm.get('coord'):
+                q = get(API, {'action': 'query', 'prop': 'coordinates', 'titles': title, 'redirects': 1, 'format': 'json'}).json()
+                for pg in q.get('query', {}).get('pages', {}).values():
+                    for c in pg.get('coordinates', [])[:1]:
+                        sm['coord'] = {'lat': c['lat'], 'lon': c['lon']}
+            log('extra place', t, '->', title, sm.get('coord'))
+        except Exception as e:
+            log('extra place failed', t, e)
+        time.sleep(0.05)
+
+
 def wp_pageviews(titles):
     out = {}
     end = time.strftime('%Y%m01')
@@ -510,6 +538,8 @@ def fetch_city(cfg):
     titles += cfg.get('dishes', []) + cfg.get('extraPlaces', [])
     titles = list(dict.fromkeys(titles))
     raw['summaries'] = wp_summaries(titles)
+    if cfg.get('extraPlaces'):
+        safe('extra places', lambda: wp_extra_places(cfg, raw['summaries']), None)
     raw['pageviews'] = {} if light else wp_pageviews(titles)
 
     if light:

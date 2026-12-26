@@ -134,6 +134,102 @@
    ],
    "price": 1,
    "dish": "Old bakery for patties, pastries and hot tea."
+  },
+  {
+   "id": "sitaram",
+   "name": "Sita Ram & Sons",
+   "area": "Lakkar Bazaar",
+   "lat": 31.106,
+   "lng": 77.177,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Famous for chole bhature since 1950s.",
+   "photoDish": "Chole bhature"
+  },
+  {
+   "id": "cecil",
+   "name": "Eighteen71 Cookhouse",
+   "area": "Mall Road",
+   "lat": 31.104,
+   "lng": 77.1735,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Wood-fired kitchen with grills and bakes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "guptajee",
+   "name": "Guptajee's Vaishno Bhojnalaya",
+   "area": "Lower Bazaar",
+   "lat": 31.103,
+   "lng": 77.173,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Budget vegetarian thalis in the old bazaar."
+  },
+  {
+   "id": "embassy",
+   "name": "Embassy Restaurant",
+   "area": "Mall Road",
+   "lat": 31.1044,
+   "lng": 77.173,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old Mall Road restaurant for momos and North Indian food.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Momo"
   }
  ]
 }

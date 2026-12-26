@@ -135,6 +135,125 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "maisonperumal",
+   "name": "Maison Perumal",
+   "area": "Perumal Koil Street",
+   "lat": 11.93,
+   "lng": 79.829,
+   "hours": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Creole and Tamil home cooking in a heritage house.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "cafextasi",
+   "name": "Cafe Xtasi",
+   "area": "Mission Street",
+   "lat": 11.9345,
+   "lng": 79.831,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Wood-fired pizzas, a local favourite.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "kasha",
+   "name": "Kasha Ki Aasha",
+   "area": "Rue Surcouf",
+   "lat": 11.9335,
+   "lng": 79.8345,
+   "hours": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 2,
+   "dish": "Rooftop cafe above a craft shop, run by women artisans."
+  },
+  {
+   "id": "breadchoc",
+   "name": "Bread & Chocolate",
+   "area": "Rue Romain Rolland",
+   "lat": 11.9345,
+   "lng": 79.835,
+   "hours": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Sourdough, pancakes and coffee in the French Quarter.",
+   "photoDish": "Croissant"
+  },
+  {
+   "id": "rendezvous",
+   "name": "Le Rendezvous",
+   "area": "Rue Suffren",
+   "lat": 11.9328,
+   "lng": 79.8358,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "French-style seafood and Creole dishes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Bouillabaisse"
   }
  ],
  "photos": {

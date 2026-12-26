@@ -136,6 +136,50 @@
    ],
    "price": 2,
    "dish": "Long-running South Indian vegetarian restaurant."
+  },
+  {
+   "id": "bhagat",
+   "name": "Bhagat Halwai",
+   "area": "Sadar Bazaar",
+   "lat": 27.16,
+   "lng": 78.014,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Sweets, chaat and bedmi puri since 1795.",
+   "photoDish": "Jalebi"
+  },
+  {
+   "id": "sheroes",
+   "name": "Sheroes Hangout",
+   "area": "Fatehabad Road",
+   "lat": 27.161,
+   "lng": 78.041,
+   "hours": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Cafe run by acid-attack survivors; pay what you wish."
   }
  ],
  "photos": {

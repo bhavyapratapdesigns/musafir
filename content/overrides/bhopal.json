@@ -183,6 +183,84 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "hakeems",
+   "name": "Hakeem's",
+   "area": "Hamidia Road",
+   "lat": 23.268,
+   "lng": 77.405,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old Bhopal name for biryani and kebabs.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Biryani"
+  },
+  {
+   "id": "zamzam",
+   "name": "Zam Zam Fast Food",
+   "area": "Ibrahimpura",
+   "lat": 23.2635,
+   "lng": 77.4015,
+   "hours": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Late-night chicken tikka and rolls.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Seekh kebab"
+  },
+  {
+   "id": "shahidastar",
+   "name": "Shahi Dastarkhwan",
+   "area": "Peer Gate",
+   "lat": 23.261,
+   "lng": 77.4005,
+   "hours": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old city spot for nihari and paya.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Nihari"
   }
  ],
  "photos": {
@@ -201,5 +279,8 @@
    "src": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
    "file": "d-bhopal-2.jpg"
   }
+ },
+ "food": {
+  "manohardairyan": null
  }
 }

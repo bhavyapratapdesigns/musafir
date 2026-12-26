@@ -206,6 +206,123 @@
    ],
    "price": 1,
    "dish": "Reliable South Indian vegetarian food, sweets and coffee."
+  },
+  {
+   "id": "anandhabhavan",
+   "name": "Sree Mohan Bhoga",
+   "area": "Town Hall Road",
+   "lat": 9.9175,
+   "lng": 78.119,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Sweets and halwa near the temple.",
+   "photoDish": "Halwa"
+  },
+  {
+   "id": "templecity",
+   "name": "Temple City Restaurant",
+   "area": "West Perumal Maistry Street",
+   "lat": 9.9185,
+   "lng": 78.1145,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Vegetarian meals and tiffin near the temple.",
+   "photoDish": "Idli"
+  },
+  {
+   "id": "anjappar",
+   "name": "Anjappar Chettinad",
+   "area": "Anna Nagar",
+   "lat": 9.929,
+   "lng": 78.146,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Spicy Chettinad chicken and mutton.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "gowri",
+   "name": "Gowri Krishna",
+   "area": "Town Hall Road",
+   "lat": 9.9172,
+   "lng": 78.1195,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Popular vegetarian hotel for dosa and meals.",
+   "photoDish": "Paniyaram"
+  },
+  {
+   "id": "bunparotta",
+   "name": "Bun parotta stalls",
+   "area": "Vilakkuthoon",
+   "lat": 9.916,
+   "lng": 78.121,
+   "hours": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Night stalls for fluffy bun parotta with salna.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Parotta"
   }
  ],
  "photos": {

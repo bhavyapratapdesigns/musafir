@@ -146,6 +146,182 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "trio",
+   "name": "Trio Restaurant",
+   "area": "Gandhi Chowk",
+   "lat": 26.9148,
+   "lng": 70.9095,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop tent restaurant near the fort, known for laal maas and folk music.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
+  },
+  {
+   "id": "mandir",
+   "name": "Mandir Palace dining",
+   "area": "Gandhi Chowk",
+   "lat": 26.9152,
+   "lng": 70.9088,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Royal-style Rajasthani dining inside a palace hotel.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
+  },
+  {
+   "id": "baba",
+   "name": "Baba Restaurant",
+   "area": "Fort",
+   "lat": 26.9123,
+   "lng": 70.9124,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Small family place inside the fort for thali and snacks.",
+   "photoDish": "Dal baati"
+  },
+  {
+   "id": "kanchan",
+   "name": "Kanchan Shree",
+   "area": "Gopa Chowk",
+   "lat": 26.9134,
+   "lng": 70.9112,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Popular for makhaniya lassi and kachoris.",
+   "photoDish": "Ghevar"
+  },
+  {
+   "id": "kbcafe",
+   "name": "KB Cafe",
+   "area": "Fort Road",
+   "lat": 26.9128,
+   "lng": 70.9118,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop cafe with views of the fort lit up at night.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "gaji",
+   "name": "Gaji's Restaurant",
+   "area": "Fort",
+   "lat": 26.9119,
+   "lng": 70.913,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Cosy rooftop with Rajasthani and simple North Indian food.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "shahi",
+   "name": "Shahi Palace rooftop",
+   "area": "Shiv Road",
+   "lat": 26.911,
+   "lng": 70.9065,
+   "hours": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Sandstone rooftop with a clear view of the whole fort.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
   }
  ]
 }

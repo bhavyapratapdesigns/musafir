@@ -158,6 +158,19 @@
     "Bengal",
     "Bengali",
     "Calcutta"
+   ],
+   "dishes": [
+    "Kati roll",
+    "Rasgulla",
+    "Sandesh (confectionery)",
+    "Mishti doi",
+    "Kosha mangsho",
+    "Shorshe ilish",
+    "Chingri malai curry",
+    "Jhalmuri",
+    "Luchi",
+    "Kolkata biryani",
+    "Panipuri"
    ]
   },
   {
@@ -181,6 +194,18 @@
     "Telangana",
     "Deccan",
     "Nizam"
+   ],
+   "dishes": [
+    "Haleem",
+    "Qubani ka meetha",
+    "Double ka meetha",
+    "Osmania biscuit",
+    "Irani chai",
+    "Lukhmi",
+    "Pathar ka gosht",
+    "Mirchi ka salan",
+    "Hyderabadi biryani",
+    "Dalcha"
    ]
   },
   {
@@ -203,6 +228,18 @@
     "Maharashtra",
     "Marathi",
     "Puneri"
+   ],
+   "dishes": [
+    "Misal pav",
+    "Vada pav",
+    "Puran poli",
+    "Bhakarwadi",
+    "Sabudana khichdi",
+    "Pithla",
+    "Shrikhand",
+    "Modak",
+    "Thalipeeth",
+    "Basundi"
    ]
   },
   {
@@ -275,6 +312,18 @@
     "Tandoori chicken",
     "Jalebi",
     "Phirni"
+   ],
+   "extraPlaces": [
+    "Golden Temple",
+    "Jallianwala Bagh",
+    "Partition Museum",
+    "Gobindgarh Fort",
+    "Durgiana Temple",
+    "Akal Takht",
+    "Ram Tirath",
+    "Khalsa College, Amritsar",
+    "Attari–Wagah border ceremony",
+    "Maharaja Ranjit Singh Panorama"
    ]
   },
   {
@@ -456,7 +505,8 @@
     "Kachori",
     "Shikanji",
     "Malpua",
-    "Rabri"
+    "Rabri",
+    "Poha (rice)"
    ],
    "extraPlaces": [
     "Rajwada",
@@ -504,7 +554,10 @@
     "Sanna (food)",
     "Feni",
     "Patoleo",
-    "Solkadhi"
+    "Solkadhi",
+    "Chouriço",
+    "Feni (liquor)",
+    "Kokum"
    ],
    "extraPlaces": [
     "Basilica of Bom Jesus",
@@ -588,7 +641,10 @@
     "Kulcha",
     "Makhan malai",
     "Kulfi",
-    "Shahi tukda"
+    "Shahi tukda",
+    "Chaat",
+    "Paan",
+    "Kakori Kebab"
    ],
    "extraPlaces": [
     "Bara Imambara",
@@ -639,7 +695,14 @@
     "Arsa",
     "Chole bhature",
     "Kachori",
-    "Lassi"
+    "Lassi",
+    "Jalebi",
+    "Samosa",
+    "Aloo tikki",
+    "Rabri",
+    "Kheer",
+    "Masala chai",
+    "Puri (food)"
    ],
    "extraPlaces": [
     "Lakshman Jhula",
@@ -724,6 +787,18 @@
     "Kochi",
     "Cochin",
     "Malabar"
+   ],
+   "dishes": [
+    "Appam",
+    "Puttu",
+    "Idiyappam",
+    "Kerala beef fry",
+    "Avial",
+    "Sadya",
+    "Pazham pori",
+    "Unniyappam",
+    "Erissery",
+    "Payasam"
    ]
   },
   {
@@ -759,7 +834,13 @@
     "Momo (food)",
     "Thukpa",
     "Kachori",
-    "Gulab jamun"
+    "Gulab jamun",
+    "Rajma",
+    "Kadhi",
+    "Chana masala",
+    "Masala chai",
+    "Jalebi",
+    "Chole bhature"
    ],
    "extraPlaces": [
     "The Ridge, Shimla",
@@ -900,7 +981,11 @@
     "Meen kuzhambu",
     "Kozhukattai",
     "Filter coffee",
-    "Payasam"
+    "Payasam",
+    "Pongal (dish)",
+    "Vada (food)",
+    "Sambar (dish)",
+    "Rasam"
    ],
    "extraPlaces": [
     "Promenade Beach",

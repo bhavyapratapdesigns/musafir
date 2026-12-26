@@ -153,6 +153,124 @@
    ],
    "price": 1,
    "dish": "Fat, crisp jalebis fried in desi ghee."
+  },
+  {
+   "id": "brothers",
+   "name": "Brothers' Dhaba",
+   "area": "Town Hall",
+   "lat": 31.624,
+   "lng": 74.8765,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Dhaba near the Golden Temple known for stuffed parathas."
+  },
+  {
+   "id": "kulwant",
+   "name": "Bhai Kulwant Singh Kulchian Wale",
+   "area": "Kot Atma Singh",
+   "lat": 31.628,
+   "lng": 74.868,
+   "hours": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Old kulcha shop with crisp tandoor kulchas.",
+   "photoDish": "Amritsari kulcha"
+  },
+  {
+   "id": "paldadhaba",
+   "name": "Pal Da Dhaba",
+   "area": "Hathi Gate",
+   "lat": 31.621,
+   "lng": 74.88,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old dhaba for mutton curry and keema.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "kanha",
+   "name": "Kanha Sweets",
+   "area": "Lawrence Road",
+   "lat": 31.636,
+   "lng": 74.87,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Famous for puri-chole breakfast and lassi.",
+   "photoDish": "Chole bhature"
+  },
+  {
+   "id": "surjit",
+   "name": "Surjit Food Plaza",
+   "area": "Lawrence Road",
+   "lat": 31.6365,
+   "lng": 74.871,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Busy spot for Amritsari fish and chicken.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Amritsari fish"
   }
  ],
  "photos": {

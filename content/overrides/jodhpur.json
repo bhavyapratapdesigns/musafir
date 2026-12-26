@@ -225,6 +225,105 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "omelette",
+   "name": "Omelette Shop",
+   "area": "Clock Tower",
+   "lat": 26.296,
+   "lng": 73.024,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "The well-known egg stall at the Clock Tower gate.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "rawat",
+   "name": "Rawat Mishthan Bhandar",
+   "area": "Station Road",
+   "lat": 26.286,
+   "lng": 73.025,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Home of the famous mawa kachori and pyaaz kachori.",
+   "photoDish": "Mawa kachori"
+  },
+  {
+   "id": "chokelao",
+   "name": "Chokelao Mahal Terrace",
+   "area": "Mehrangarh Fort",
+   "lat": 26.298,
+   "lng": 73.0185,
+   "hours": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Dinner on a terrace inside Mehrangarh, under the fort walls.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
+  },
+  {
+   "id": "hanwant",
+   "name": "Hanwant Mahal",
+   "area": "Mandore Road",
+   "lat": 26.31,
+   "lng": 73.02,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Heritage hotel restaurant with Marwari dishes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
   }
  ],
  "photos": {

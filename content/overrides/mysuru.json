@@ -135,6 +135,73 @@
    "price": 2,
    "dish": "Garden cafe in a heritage palace hotel.",
    "photoDish": "Filter coffee"
+  },
+  {
+   "id": "mahesh",
+   "name": "Mahesh Prasad",
+   "area": "Ashoka Road",
+   "lat": 12.31,
+   "lng": 76.656,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Mysuru-style tiffin and meals.",
+   "photoDish": "Bisi bele bath"
+  },
+  {
+   "id": "bombay",
+   "name": "Bombay Indra Bhavan",
+   "area": "Sayyaji Rao Road",
+   "lat": 12.308,
+   "lng": 76.655,
+   "hours": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Since 1940s, known for chats and dosas."
+  },
+  {
+   "id": "oldhouse",
+   "name": "The Old House",
+   "area": "Jhansi Lakshmi Bai Road",
+   "lat": 12.301,
+   "lng": 76.653,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Garden cafe in an old bungalow."
   }
  ]
 }
