@@ -74,12 +74,8 @@ extra place not found Kaudiyala
 extra place Beatles Ashram -> Beatles Ashram {'lat': 30.109745, 'lon': 78.312774}
 extra place not found Vashistha Cave
 extra place not found Kunjapuri
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 located on OSM 7
 located by address search 0
-photos found at the spot 15
-photos 207
+photos found at the spot 8
+photos 200
 saved rishikesh

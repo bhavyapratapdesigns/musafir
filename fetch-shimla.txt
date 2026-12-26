@@ -51,6 +51,6 @@ extra place Sankat Mochan Temple, Shimla -> Sankat Mochan Temple, Shimla {'lat':
 extra place Jakhu -> Jakhu Temple {'lat': 31.1011706, 'lon': 77.1818317}
 located on OSM 1
 located by address search 0
-photos found at the spot 11
-photos 409
+photos found at the spot 10
+photos 408
 saved shimla
