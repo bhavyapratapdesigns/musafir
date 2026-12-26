@@ -18,17 +18,25 @@ summary failed Maharaja Yadavindra Singh Stadium gave up on https://en.wikipedia
 summary failed Maharaja Yadavindra Singh Stadium, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Maharaja_Yadavindra_Singh_Stadium%2C_Chandigarh
 summary failed Capitol Complex gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Capitol_Complex: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Capitol_Complex
 summary failed Sector 17, Chandigarh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sector_17%2C_Chandigarh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sector_17%2C_Chandigarh
+summary failed Mansa Devi Temple, Panchkula gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mansa_Devi_Temple%2C_Panchkula: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mansa_Devi_Temple%2C_Panchkula
 extra place Rock Garden of Chandigarh -> Rock Garden of Chandigarh {'lat': 30.752, 'lon': 76.807}
 extra place Sukhna Lake -> Sukhna Lake {'lat': 30.73333333, 'lon': 76.81666667}
 extra place Capitol Complex -> Chandigarh Capitol Complex {'lat': 30.75916667, 'lon': 76.80472222}
 extra place Zakir Hussain Rose Garden -> Zakir Husain Rose Garden {'lat': 30.74611111, 'lon': 76.78194444}
 extra place Government Museum and Art Gallery, Chandigarh -> Government Museum and Art Gallery, Chandigarh {'lat': 30.74888889, 'lon': 76.7875}
 extra place Pinjore Gardens -> Yadavindra Gardens {'lat': 30.79330556, 'lon': 76.91329167}
-extra place Sector 17, Chandigarh -> Chandigarh {'lat': 30.7333, 'lon': 76.7797}
+extra place Sector 17, Chandigarh -> Sector-17, Chandigarh {'lat': 30.73, 'lon': 76.78}
 extra place Open Hand Monument -> Open Hand Monument {'lat': 30.758974, 'lon': 76.807348}
-extra place Le Corbusier Centre -> Chandigarh {'lat': 30.7333, 'lon': 76.7797}
+extra place Le Corbusier Centre -> Pavillon Le Corbusier {'lat': 47.35635, 'lon': 8.55111944}
+extra place Mansa Devi Temple, Panchkula -> Mansa Devi Temple, Haridwar {'lat': 29.95805556, 'lon': 78.16472222}
+extra place Morni Hills -> Morni {'lat': 30.7, 'lon': 77.08333333}
+extra place Leisure Valley, Chandigarh -> Leisure Valley, Chandigarh {'lat': 30.75305556, 'lon': 76.79194444}
+extra place Japanese Garden, Chandigarh -> Japanese Garden, Chandigarh {'lat': 30.7045301, 'lon': 76.7820573}
+extra place Terraced Garden, Chandigarh -> Terraced Garden, Chandigarh {'lat': 30.71444444, 'lon': 76.77166667}
+extra place Chandigarh Bird Park -> Chandigarh Bird Park {'lat': 30.74861111, 'lon': 76.81027778}
+extra place International Dolls Museum -> Shankar's International Dolls Museum {'lat': 28.63027778, 'lon': 77.24166667}
 located on OSM 2
 located by address search 0
-photos found at the spot 14
-photos 401
+photos found at the spot 7
+photos 399
 saved chandigarh

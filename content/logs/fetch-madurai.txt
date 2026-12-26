@@ -16,18 +16,26 @@ summary failed Mandi Kovil, Madurai gave up on https://en.wikipedia.org/api/rest
 summary failed Paruthi paal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paruthi_paal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paruthi_paal
 summary failed Kari dosa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kari_dosa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kari_dosa
 summary failed Thiruparankundram Murugan Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thiruparankundram_Murugan_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thiruparankundram_Murugan_Temple
+summary failed Madurai Government Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Madurai_Government_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Madurai_Government_Museum
+summary failed Pazhamudhircholai Murugan Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pazhamudhircholai_Murugan_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pazhamudhircholai_Murugan_Temple
 extra place Meenakshi Temple -> Meenakshi Temple {'lat': 9.9197, 'lon': 78.1194}
 extra place Thirumalai Nayak Palace -> Thirumalai Nayakkar Mahal {'lat': 9.9148, 'lon': 78.1243}
 extra place Gandhi Memorial Museum, Madurai -> Gandhi Memorial Museum, Madurai {'lat': 9.929923, 'lon': 78.138593}
 extra place Vandiyur Mariamman Teppakulam -> Vandiyur Mariamman Temple {'lat': 9.9104, 'lon': 78.148}
 extra place Alagar Koyil -> Alagar Kovil {'lat': 10.07484722, 'lon': 78.21309722}
-extra place Thiruparankundram Murugan Temple -> Thiruparankundram {'lat': 9.8823, 'lon': 78.072}
+extra place Thiruparankundram Murugan Temple -> Subramaniya Swamy Temple, Thiruparankundram {'lat': 9.8798, 'lon': 78.0711}
 extra place Koodal Azhagar Temple -> Koodal Azhagar Temple {'lat': 9.91439722, 'lon': 78.11410833}
 extra place Samanar Hills -> Samanar Hills None
 extra place Pazhamudircholai -> Murugan Temple, Pazhamudircholai {'lat': 10.094069, 'lon': 78.223445}
 extra place Kazimar Big Mosque -> Kazimar Big Mosque {'lat': 9.91275, 'lon': 78.1142}
+extra place Keeladi -> Keezhadi {'lat': 9.8630727, 'lon': 78.1820931}
+extra place Alagar Kovil -> Alagar Kovil {'lat': 10.07484722, 'lon': 78.21309722}
+extra place Madurai Government Museum -> Government Museum, Tiruchirappalli {'lat': 10.825, 'lon': 78.6958}
+extra place Thiruparankundram -> Thiruparankundram {'lat': 9.8823, 'lon': 78.072}
+extra place Teppakulam -> Trichy Teppakulam {'lat': 10.8275, 'lon': 78.69388889}
+extra place not found Pazhamudhircholai Murugan Temple
 located on OSM 1
 located by address search 0
 photos found at the spot 13
-photos 304
+photos 305
 saved madurai

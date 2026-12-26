@@ -27,22 +27,34 @@ summary failed Nathmal Ki Haveli gave up on https://en.wikipedia.org/api/rest_v1
 summary failed Vyas Chhatri gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vyas_Chhatri
 summary failed Khaba Fort gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Khaba_Fort
 summary failed Amar Sagar Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar_Lake
+summary failed Salim Singh Ki Haveli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Salim_Singh_Ki_Haveli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Salim_Singh_Ki_Haveli
+summary failed Amar Sagar gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Amar_Sagar
+summary failed Jain temples of Jaisalmer Fort gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jain_temples_of_Jaisalmer_Fort: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jain_temples_of_Jaisalmer_Fort
+summary failed Desert Culture Centre and Museum gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Desert_Culture_Centre_and_Museum: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Desert_Culture_Centre_and_Museum
 extra place Jaisalmer Fort -> Jaisalmer Fort {'lat': 26.9127, 'lon': 70.9126}
-extra place Patwon Ki Haveli -> Haveli None
+extra place not found Patwon Ki Haveli
 extra place Gadisar Lake -> Gadisar Lake {'lat': 26.908, 'lon': 70.922}
-extra place Salim Singh ki Haveli -> Haveli None
-extra place Nathmal Ki Haveli -> Jaisalmer Fort {'lat': 26.9127, 'lon': 70.9126}
+extra place not found Salim Singh ki Haveli
+extra place not found Nathmal Ki Haveli
 extra place Bada Bagh -> Bada Bagh {'lat': 26.955, 'lon': 70.887}
 extra place Kuldhara -> Kuldhara {'lat': 26.87, 'lon': 70.785}
-extra place Sam Sand Dunes -> Jaisalmer {'lat': 26.913, 'lon': 70.915}
-extra place Vyas Chhatri -> Mehrangarh {'lat': 26.29805556, 'lon': 73.01888889}
+extra place not found Sam Sand Dunes
+extra place not found Vyas Chhatri
 extra place Jaisalmer War Museum -> Jaisalmer War Museum {'lat': 26.9414306, 'lon': 71.0247137}
-extra place Khaba Fort -> List of forts in India None
+extra place not found Khaba Fort
 extra place Lodhruva -> Lodhruva None
-extra place Amar Sagar Lake -> Jaisalmer {'lat': 26.913, 'lon': 70.915}
+extra place not found Amar Sagar Lake
 extra place Desert National Park -> Desert National Park {'lat': 26, 'lon': 70.5}
+extra place not found Salim Singh Ki Haveli
+extra place Tanot Mata -> Tanot Mata Temple {'lat': 27.798388, 'lon': 70.354458}
+extra place Akal Wood Fossil Park -> Akal Wood Fossil Park {'lat': 26.825, 'lon': 71.04}
+extra place Longewala -> Longewala {'lat': 27.52305556, 'lon': 70.15444444}
+extra place Lodurva Jain temple -> Lodhurva Jain temple {'lat': 26.98536111, 'lon': 70.80263889}
+extra place Amar Sagar -> Amar Sagar Jain temple {'lat': 26.92956, 'lon': 70.8714}
+extra place Jain temples of Jaisalmer Fort -> Jaisalmer Fort Jain temples {'lat': 26.91222222, 'lon': 70.91222222}
+extra place Desert Culture Centre and Museum -> Nk'Mip Desert Cultural Centre None
 located on OSM 6
 located by address search 0
 photos found at the spot 6
-photos 335
+photos 338
 saved jaisalmer
