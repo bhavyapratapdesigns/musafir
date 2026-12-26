@@ -1,0 +1,198 @@
+{
+ "places": {
+  "abhayprashalin": null,
+  "regionalpark": null,
+  "sapnasangeetar": null
+ },
+ "add_places": [
+  {
+   "id": "badaganpati",
+   "name": "Bada Ganpati Temple",
+   "cat": "spiritual",
+   "area": "Malharganj",
+   "lat": 22.723,
+   "lng": 75.841,
+   "open": "05:00",
+   "close": "22:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Home to one of the largest Ganesh idols in the world, about 25 feet tall.",
+   "tip": "Short visit; combine with Rajwada.",
+   "fee": 0
+  },
+  {
+   "id": "chappan",
+   "name": "Chappan Dukan",
+   "cat": "markets",
+   "area": "New Palasia",
+   "lat": 22.724,
+   "lng": 75.884,
+   "open": "07:00",
+   "close": "23:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A street of 56 food shops, Indore's favourite place to snack.",
+   "tip": "Come hungry: poha, garadu and shikanji.",
+   "fee": 0
+  },
+  {
+   "id": "krishnapura",
+   "name": "Krishnapura Chhatris",
+   "cat": "heritage",
+   "area": "Krishnapura",
+   "lat": 22.718,
+   "lng": 75.851,
+   "open": "08:00",
+   "close": "19:00",
+   "dur": 30,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Holkar royal cenotaphs on the Khan river bank, with Maratha-style spires.",
+   "tip": "Lit up nicely in the evening.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "gandhihall",
+   "name": "Gandhi Hall",
+   "cat": "heritage",
+   "area": "MG Road",
+   "lat": 22.721,
+   "lng": 75.865,
+   "open": "10:00",
+   "close": "18:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Indo-Gothic town hall built in 1904, with a clock tower.",
+   "tip": "See it from outside on a city walk.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "pipliyapala",
+   "name": "Pipliyapala Regional Park",
+   "cat": "nature",
+   "area": "Pipliyapala",
+   "lat": 22.693,
+   "lng": 75.885,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Large lakeside park with gardens, boating and a musical fountain.",
+   "tip": "Good with children in the evening.",
+   "fee": 30
+  },
+  {
+   "id": "janapav",
+   "name": "Janapav Hill",
+   "cat": "nature",
+   "area": "Mhow",
+   "lat": 22.45,
+   "lng": 75.77,
+   "open": "06:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop believed to be the birthplace of Parshuram, source of several rivers.",
+   "tip": "A half-day drive; best after the monsoon.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "annapurnaind",
+   "name": "Annapurna Temple",
+   "cat": "spiritual",
+   "area": "Annapurna Road",
+   "lat": 22.699,
+   "lng": 75.842,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Temple with a tall gateway modelled on the Meenakshi Temple, with painted epic scenes inside.",
+   "tip": "Look for the four life-size elephants at the entrance.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "indorezoo",
+   "name": "Kamla Nehru Zoo",
+   "cat": "nature",
+   "area": "Navlakha",
+   "lat": 22.701,
+   "lng": 75.879,
+   "open": "10:00",
+   "close": "17:30",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Indore's city zoo, one of the oldest in Madhya Pradesh, with white tigers and a reptile house.",
+   "tip": "Closed on Mondays; good with children.",
+   "fee": 30,
+   "gem": 1
+  }
+ ]
+}

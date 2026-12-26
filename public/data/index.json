@@ -213,7 +213,7 @@
    "id": "udaipur",
    "name": "Udaipur",
    "state": "Rajasthan",
-   "status": "draft",
+   "status": "live",
    "pin": [
     116,
     306
@@ -229,7 +229,7 @@
    "id": "jodhpur",
    "name": "Jodhpur",
    "state": "Rajasthan",
-   "status": "draft",
+   "status": "live",
    "pin": [
     101,
     267
@@ -245,7 +245,7 @@
    "id": "jaisalmer",
    "name": "Jaisalmer",
    "state": "Rajasthan",
-   "status": "draft",
+   "status": "live",
    "pin": [
     57,
     251
@@ -261,7 +261,7 @@
    "id": "indore",
    "name": "Indore",
    "state": "Madhya Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     161,
     348
@@ -325,7 +325,7 @@
    "id": "rishikesh",
    "name": "Rishikesh",
    "state": "Uttarakhand",
-   "status": "draft",
+   "status": "live",
    "pin": [
     211,
     180
@@ -373,7 +373,7 @@
    "id": "shimla",
    "name": "Shimla",
    "state": "Himachal Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     188,
     157
@@ -405,7 +405,7 @@
    "id": "madurai",
    "name": "Madurai",
    "state": "Tamil Nadu",
-   "status": "draft",
+   "status": "live",
    "pin": [
     208,
     635
@@ -421,7 +421,7 @@
    "id": "puducherry",
    "name": "Puducherry",
    "state": "Puducherry",
-   "status": "draft",
+   "status": "live",
    "pin": [
     243,
     589

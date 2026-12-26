@@ -352,5 +352,152 @@
    "src": "https://commons.wikimedia.org/wiki/File:Dal_Dhokali.jpg",
    "file": "d-jodhpur-2.jpg"
   }
- }
+ },
+ "places": {
+  "barkatullahkha": null
+ },
+ "add_places": [
+  {
+   "id": "clocktowermkt",
+   "name": "Sardar Market",
+   "cat": "markets",
+   "area": "Old City",
+   "lat": 26.2958,
+   "lng": 73.0242,
+   "open": "09:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Busy old bazaar around the Clock Tower, selling spices, bandhani, silver and Jodhpuri shoes.",
+   "tip": "Bargain politely and try a lassi at the market gate.",
+   "fee": 0
+  },
+  {
+   "id": "bluecity",
+   "name": "Blue City walk (Navchokiya)",
+   "cat": "experiences",
+   "area": "Navchokiya",
+   "lat": 26.299,
+   "lng": 73.019,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The indigo-washed lanes below Mehrangarh that give Jodhpur its name as the Blue City.",
+   "tip": "Go early for soft light and quiet lanes; wear good shoes for the steps.",
+   "fee": 0
+  },
+  {
+   "id": "mahamandirjdh",
+   "name": "Mahamandir Temple",
+   "cat": "spiritual",
+   "area": "Mahamandir",
+   "lat": 26.311,
+   "lng": 73.04,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A walled temple of 84 carved pillars built in 1812, with fine wall paintings of yoga postures.",
+   "tip": "Remove footwear at the gate; photography is limited inside.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chamundajdh",
+   "name": "Chamunda Mata Temple",
+   "cat": "spiritual",
+   "area": "Mehrangarh Fort",
+   "lat": 26.299,
+   "lng": 73.017,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 30,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Rao Jodha's family goddess temple at the southern end of Mehrangarh, with sweeping city views.",
+   "tip": "Visit at the end of your fort tour for the sunset view.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "masuria",
+   "name": "Masuria Hill Garden",
+   "cat": "nature",
+   "area": "Masuria",
+   "lat": 26.274,
+   "lng": 73.027,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop garden with a temple of Baba Ramdev and wide views over the city and the fort.",
+   "tip": "Climb up just before sunset.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "raikabagh",
+   "name": "Rai ka Bagh Palace",
+   "cat": "heritage",
+   "area": "Raika Bagh",
+   "lat": 26.285,
+   "lng": 73.035,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A 17th-century palace built by Rani Hadiji, later used by Maharaja Jaswant Singh II.",
+   "tip": "A short stop near the railway station.",
+   "fee": 0,
+   "gem": 1
+  }
+ ]
 }

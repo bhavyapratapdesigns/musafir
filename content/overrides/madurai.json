@@ -361,5 +361,124 @@
    "src": "https://commons.wikimedia.org/wiki/File:A_photo_of_Upma.jpg",
    "file": "d-madurai-5.jpg"
   }
- }
+ },
+ "add_places": [
+  {
+   "id": "alagarkovil",
+   "name": "Alagar Kovil",
+   "cat": "spiritual",
+   "area": "Alagar Hills",
+   "lat": 10.073,
+   "lng": 78.215,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Ancient Vishnu temple in the Alagar hills, linked to Madurai's Chithirai festival.",
+   "tip": "Combine with Pazhamudircholai up the hill.",
+   "fee": 0
+  },
+  {
+   "id": "pazham",
+   "name": "Pazhamudircholai Murugan Temple",
+   "cat": "spiritual",
+   "area": "Alagar Hills",
+   "lat": 10.087,
+   "lng": 78.221,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of the six abodes of Lord Murugan, in forest above Alagar Kovil.",
+   "tip": "Watch out for monkeys.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "pudhumandapam",
+   "name": "Pudhu Mandapam",
+   "cat": "markets",
+   "area": "East Chithirai Street",
+   "lat": 9.9195,
+   "lng": 78.121,
+   "open": "09:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A 17th-century pillared hall opposite the temple, now full of tailors and bangle sellers.",
+   "tip": "Get a cotton shirt stitched in a day.",
+   "fee": 0
+  },
+  {
+   "id": "nightmeenakshi",
+   "name": "Night ceremony at Meenakshi Temple",
+   "cat": "experiences",
+   "area": "Meenakshi Temple",
+   "lat": 9.9195,
+   "lng": 78.1193,
+   "open": "21:00",
+   "close": "22:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The nightly palliyarai ritual, when Sundareswarar is carried to Meenakshi's shrine.",
+   "tip": "Be inside by 9 pm.",
+   "fee": 0
+  },
+  {
+   "id": "athisayam",
+   "name": "Madurai Government Museum",
+   "cat": "art",
+   "area": "Tamukkam",
+   "lat": 9.932,
+   "lng": 78.135,
+   "open": "09:30",
+   "close": "17:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Sculptures, bronzes and coins of the Pandya region, near the Gandhi Museum.",
+   "tip": "Closed on Fridays.",
+   "fee": 10,
+   "gem": 1
+  }
+ ]
 }

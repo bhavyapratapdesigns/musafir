@@ -323,5 +323,172 @@
    ],
    "photoDish": "Laal maas"
   }
+ ],
+ "add_places": [
+  {
+   "id": "patwon",
+   "name": "Patwon Ki Haveli",
+   "cat": "heritage",
+   "area": "Patwon ki Gali",
+   "lat": 26.9175,
+   "lng": 70.91,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A cluster of five havelis built by a rich trader family in the 1800s, covered in fine sandstone carving.",
+   "tip": "The first haveli is a museum; climb to the roof for fort views.",
+   "fee": 100
+  },
+  {
+   "id": "salimsingh",
+   "name": "Salim Singh ki Haveli",
+   "cat": "heritage",
+   "area": "Old City",
+   "lat": 26.914,
+   "lng": 70.9145,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A 300-year-old haveli with a peacock-shaped roof and 38 carved balconies.",
+   "tip": "Look up at the curved roofline from the lane below.",
+   "fee": 50
+  },
+  {
+   "id": "nathmal",
+   "name": "Nathmal ki Haveli",
+   "cat": "heritage",
+   "area": "Old City",
+   "lat": 26.916,
+   "lng": 70.9125,
+   "open": "08:00",
+   "close": "19:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A 19th-century prime minister's haveli whose two halves were carved by two brothers, so they don't quite match.",
+   "tip": "Spot the small differences between left and right.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "vyas",
+   "name": "Vyas Chhatri",
+   "cat": "heritage",
+   "area": "Bada Bagh Road",
+   "lat": 26.919,
+   "lng": 70.906,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 45,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Sandstone cenotaphs on a hill, the classic sunset point for views of the golden fort.",
+   "tip": "Arrive 30 minutes before sunset.",
+   "fee": 50
+  },
+  {
+   "id": "tanot",
+   "name": "Tanot Mata Temple",
+   "cat": "spiritual",
+   "area": "Tanot, border road",
+   "lat": 27.759,
+   "lng": 70.354,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Desert temple near the border, cared for by the BSF, famous for the 1965 war story.",
+   "tip": "A long day trip; carry ID and water.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "khaba",
+   "name": "Khaba Fort",
+   "cat": "heritage",
+   "area": "Khaba village",
+   "lat": 26.806,
+   "lng": 70.672,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Ruined fort above an abandoned Paliwal village, near Kuldhara.",
+   "tip": "Pair it with Kuldhara on the way to the dunes.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "gadisarghat",
+   "name": "Desert Culture Centre & Museum",
+   "cat": "art",
+   "area": "Gadisar Road",
+   "lat": 26.91,
+   "lng": 70.92,
+   "open": "10:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Small museum of desert life, with an evening puppet show.",
+   "tip": "Catch the puppet show around 6:30 pm.",
+   "fee": 50,
+   "gem": 1
+  }
  ]
 }

@@ -231,5 +231,152 @@
    ],
    "photoDish": "Momo"
   }
+ ],
+ "places": {
+  "himalayansubtr": null
+ },
+ "add_places": [
+  {
+   "id": "kufri",
+   "name": "Kufri",
+   "cat": "nature",
+   "area": "Kufri",
+   "lat": 31.098,
+   "lng": 77.268,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hill resort 16 km away with pony rides, snow in winter and a Himalayan nature park.",
+   "tip": "Go on a weekday to avoid crowds.",
+   "fee": 0
+  },
+  {
+   "id": "scandalpoint",
+   "name": "Scandal Point",
+   "cat": "heritage",
+   "area": "The Ridge",
+   "lat": 31.1047,
+   "lng": 77.1745,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 30,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The meeting point of the Ridge and Mall Road, Shimla's town square.",
+   "tip": "The evening stroll here is a local ritual.",
+   "fee": 0
+  },
+  {
+   "id": "chadwick",
+   "name": "Chadwick Falls",
+   "cat": "nature",
+   "area": "Summer Hill",
+   "lat": 31.106,
+   "lng": 77.135,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "A forest waterfall below Summer Hill, best during and after the monsoon.",
+   "tip": "Steep path down; wear trainers.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "naldehra",
+   "name": "Naldehra",
+   "cat": "nature",
+   "area": "Naldehra",
+   "lat": 31.189,
+   "lng": 77.233,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Deodar-ringed meadow and old golf course, 22 km from town.",
+   "tip": "Pack a picnic.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chail",
+   "name": "Chail",
+   "cat": "heritage",
+   "area": "Chail",
+   "lat": 30.964,
+   "lng": 77.196,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Former Patiala summer capital with a palace and one of the world's highest cricket grounds.",
+   "tip": "A day trip; stay for lunch at the palace.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "kalibari",
+   "name": "Kali Bari Temple",
+   "cat": "spiritual",
+   "area": "Bantony Hill",
+   "lat": 31.1035,
+   "lng": 77.1725,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Kali temple built in 1845 by Bengali settlers, above Scandal Point.",
+   "tip": "Lovely morning view of the valley.",
+   "fee": 0,
+   "gem": 1
+  }
  ]
 }

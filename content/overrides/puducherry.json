@@ -262,5 +262,54 @@
    "src": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
    "file": "d-puducherry-0.jpg"
   }
- }
+ },
+ "add_places": [
+  {
+   "id": "whitetown",
+   "name": "French Quarter walk",
+   "cat": "experiences",
+   "area": "White Town",
+   "lat": 11.933,
+   "lng": 79.835,
+   "open": "07:00",
+   "close": "19:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Mustard-yellow colonial villas, bougainvillea and quiet tree-lined streets by the sea.",
+   "tip": "Rent a bicycle and go early.",
+   "fee": 0
+  },
+  {
+   "id": "serenity",
+   "name": "Serenity Beach",
+   "cat": "nature",
+   "area": "Kottakuppam",
+   "lat": 11.975,
+   "lng": 79.84,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Sandy beach north of town, popular for surfing lessons.",
+   "tip": "Surf schools open at sunrise.",
+   "fee": 0,
+   "gem": 1
+  }
+ ]
 }
