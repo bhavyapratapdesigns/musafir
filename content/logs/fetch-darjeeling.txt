@@ -16,14 +16,10 @@ summary failed Dali Monastery gave up on https://en.wikipedia.org/api/rest_v1/pa
 summary failed Dali Monastery, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dali_Monastery%2C_Darjeeling
 summary failed Shrubbery Health Club gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club
 summary failed Shrubbery Health Club, Darjeeling gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shrubbery_Health_Club%2C_Darjeeling
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 0
-located by address search 3
+summary failed Shaphaley gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shaphaley: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shaphaley
+summary failed Laphing gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Laphing: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Laphing
+located on OSM 4
+located by address search 1
 photos found at the spot 26
-photos 471
+photos 473
 saved darjeeling

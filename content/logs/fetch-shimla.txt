@@ -19,8 +19,14 @@ summary failed Photo Art Gallery gave up on https://en.wikipedia.org/api/rest_v1
 summary failed Photo Art Gallery, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_Art_Gallery%2C_Shimla
 summary failed Himachal State Museum, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Himachal_State_Museum%2C_Shimla
 summary failed Paragliding, Shimla gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paragliding%2C_Shimla
+summary failed Chha gosht gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chha_gosht: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chha_gosht
+summary failed Aktori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aktori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aktori
+summary failed Dham (food) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Dham_%28food%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Dham_%28food%29
+summary failed Jakhoo Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jakhoo_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jakhoo_Temple
+summary failed Gaiety Theatre (Shimla) gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gaiety_Theatre_%28Shimla%29: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gaiety_Theatre_%28Shimla%29
+summary failed Naldehra gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Naldehra: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Naldehra
 located on OSM 1
 located by address search 0
 photos found at the spot 19
-photos 410
+photos 414
 saved shimla

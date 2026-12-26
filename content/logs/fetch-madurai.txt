@@ -12,9 +12,12 @@ summary failed Thovaiyal gave up on https://en.wikipedia.org/api/rest_v1/page/su
 summary failed Melamadai Vandiyur Lake gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake
 summary failed Melamadai Vandiyur Lake, Madurai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake%2C_Madurai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Melamadai_Vandiyur_Lake%2C_Madurai
 summary failed Mandi Kovil gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil
-summary failed Mandi Kovil, Madurai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil%2C_Madurai: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil%2C_Madurai
+summary failed Mandi Kovil, Madurai gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mandi_Kovil%2C_Madurai: HTTP 429
+summary failed Paruthi paal gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Paruthi_paal: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Paruthi_paal
+summary failed Kari dosa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kari_dosa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kari_dosa
+summary failed Thiruparankundram Murugan Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Thiruparankundram_Murugan_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Thiruparankundram_Murugan_Temple
 located on OSM 1
 located by address search 0
-photos found at the spot 12
-photos 301
+photos found at the spot 5
+photos 296
 saved madurai

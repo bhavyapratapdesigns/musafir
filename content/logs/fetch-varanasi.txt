@@ -2,7 +2,6 @@
 listings 124
 wikidata places 127
 dish candidates 267 wikidata dishes 41
-summary failed Gajar ka halwa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gajar_ka_halwa: HTTP 429
 summary failed Sogara gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sogara: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sogara
 summary failed Batasha gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Batasha: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Batasha
 summary failed Bathua ke saag gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Bathua_ke_saag
@@ -73,8 +72,10 @@ summary failed Sri Digamber Jain Temple gave up on https://en.wikipedia.org/api/
 summary failed Sri Digamber Jain Temple, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sri_Digamber_Jain_Temple%2C_Varanasi
 summary failed Jain Paying Guest House gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House
 summary failed Jain Paying Guest House, Varanasi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House%2C_Varanasi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Jain_Paying_Guest_House%2C_Varanasi
+summary failed Malaiyo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Malaiyo: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Malaiyo
+summary failed Banarasi paan gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Banarasi_paan: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Banarasi_paan
 located on OSM 6
 located by address search 2
-photos found at the spot 24
-photos 396
+photos found at the spot 40
+photos 413
 saved varanasi

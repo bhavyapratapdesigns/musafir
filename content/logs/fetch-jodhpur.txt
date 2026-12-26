@@ -35,8 +35,14 @@ summary failed Pal Balaji Temple, Jodhpur gave up on https://en.wikipedia.org/ap
 summary failed Santoshi Mata Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple
 summary failed Santoshi Mata Temple, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Santoshi_Mata_Temple%2C_Jodhpur
 summary failed Rajasthan International Folk Festival, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rajasthan_International_Folk_Festival%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rajasthan_International_Folk_Festival%2C_Jodhpur
+summary failed Pyaaz kachori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pyaaz_kachori
+summary failed Gatte ki sabzi gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gatte_ki_sabzi
+summary failed Mawa kachori gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mawa_kachori: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mawa_kachori
+summary failed Mahamandir gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mahamandir
+summary failed Ghanta Ghar, Jodhpur gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Ghanta_Ghar%2C_Jodhpur: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Ghanta_Ghar%2C_Jodhpur
+summary failed Sardar Market gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sardar_Market: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sardar_Market
 located on OSM 1
 located by address search 0
-photos found at the spot 5
-photos 338
+photos found at the spot 6
+photos 340
 saved jodhpur

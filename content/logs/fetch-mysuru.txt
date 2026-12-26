@@ -32,10 +32,10 @@ summary failed Photo session at Court Park gave up on https://en.wikipedia.org/a
 summary failed Photo session at Court Park, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Photo_session_at_Court_Park%2C_Mysuru
 summary failed Toy Train, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Toy_Train%2C_Mysuru
 summary failed University Lake, Mysuru gave up on https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/University_Lake%2C_Mysuru
-overpass retry Expecting value: line 1 column 1 (char 0)
-overpass retry Expecting value: line 1 column 1 (char 0)
-located on OSM 3
+summary failed Mysore masala dosa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Mysore_masala_dosa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Mysore_masala_dosa
+summary failed Rail Museum, Mysore gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Museum%2C_Mysore: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Rail_Museum%2C_Mysore
+located on OSM 4
 located by address search 4
-photos found at the spot 15
-photos 430
+photos found at the spot 11
+photos 429
 saved mysuru

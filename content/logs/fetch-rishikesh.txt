@@ -44,8 +44,15 @@ summary failed Bharat Mata Mandir, Rishikesh gave up on https://en.wikipedia.org
 summary failed Sureshwari Devi Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple
 summary failed Sureshwari Devi Temple, Rishikesh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple%2C_Rishikesh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Sureshwari_Devi_Temple%2C_Rishikesh
 summary failed Patanjali Yogpeeth, Rishikesh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Patanjali_Yogpeeth%2C_Rishikesh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Patanjali_Yogpeeth%2C_Rishikesh
+summary failed Aloo ke gutke gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Aloo_ke_gutke: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Aloo_ke_gutke
+summary failed Kafuli gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kafuli: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kafuli
+summary failed Chainsoo gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chainsoo: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chainsoo
+summary failed Phaanu gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Phaanu: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Phaanu
+summary failed Kunjapuri Temple gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Kunjapuri_Temple: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Kunjapuri_Temple
+summary failed Vashishta Gufa gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Vashishta_Gufa: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Vashishta_Gufa
+summary failed Shivpuri, Uttarakhand gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Shivpuri%2C_Uttarakhand: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Shivpuri%2C_Uttarakhand
 located on OSM 7
 located by address search 0
-photos found at the spot 8
-photos 188
+photos found at the spot 15
+photos 199
 saved rishikesh
