@@ -19,6 +19,7 @@ Bhavya chose T4 as the final design. Keep every new screen consistent with it.
 - Splash: the MUSAFIR wordmark rolls through 12 Indian scripts over the Amber Fort photo. Tapping the home logo rolls it again and refreshes.
 - Onboarding: three cinematic full-screen photo slides with story bars, back and Next, then a name screen, then three preference steps.
 - The old trials (Classic, T2, T3, T5, Old) were removed on purpose. Don't bring them back.
+- **Glass look (Dec 26, on trial):** `<html … data-glass>` turns on Bhavya's frosted-glass spec (glass menu bar, yellow gradient for selected, pink main buttons, softer page gradient, always-dark onboarding, left menu rail on wide screens). Its styles are the last block in `app.css`, all under `[data-glass]`. To go back to the plain T4 look, remove `data-glass` from `index.html` (git tag `look-before-glass` marks the code before it).
 
 ## Files
 ```

@@ -29,8 +29,8 @@
   let gx=null;
   const _r=render;render=function(){_r.apply(this,arguments);const ni=navEl.querySelector(".nav-in");if(!ni||!isRg())return;
     const cur=ni.querySelector('[aria-current="page"]');const g=document.createElement("span");g.className="nav-glide";g.setAttribute("aria-hidden","true");ni.prepend(g);
-    if(!cur){g.style.opacity="0";return}const x=cur.offsetLeft;
-    if(gx===null||gx===x){g.style.transform=`translateX(${x}px)`}else{g.style.transition="none";g.style.transform=`translateX(${gx}px)`;void g.offsetWidth;g.style.transition="";g.style.transform=`translateX(${x}px)`}
+    if(!cur){g.style.opacity="0";return}const vert=ni.offsetHeight>ni.offsetWidth,x=vert?`0px,${cur.offsetTop}px`:`${cur.offsetLeft}px,0px`;
+    if(gx===null||gx===x){g.style.transform=`translate(${x})`}else{g.style.transition="none";g.style.transform=`translate(${gx})`;void g.offsetWidth;g.style.transition="";g.style.transform=`translate(${x})`}
     gx=x};
   render();
 })();
