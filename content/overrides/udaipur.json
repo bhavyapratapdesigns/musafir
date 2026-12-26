@@ -170,6 +170,119 @@
     "mutton"
    ],
    "photoDish": "Laal maas"
+  },
+  {
+   "id": "jainsweets",
+   "name": "Jain Sweets",
+   "area": "Bapu Bazaar",
+   "lat": 24.5765,
+   "lng": 73.6965,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Kachori, samosa and sweets, busy all day.",
+   "photoDish": "Mirchi bada"
+  },
+  {
+   "id": "krishna",
+   "name": "Krishna Dal Bati Restro",
+   "area": "Fatehpura",
+   "lat": 24.6,
+   "lng": 73.695,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Famous for unlimited dal baati churma.",
+   "photoDish": "Dal baati"
+  },
+  {
+   "id": "lakeview",
+   "name": "Raaj Bagh Restaurant",
+   "area": "Lal Ghat",
+   "lat": 24.5785,
+   "lng": 73.685,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop with lake views and Rajasthani food.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
+  },
+  {
+   "id": "cafeedelight",
+   "name": "Cafe Edelweiss",
+   "area": "Gangaur Ghat",
+   "lat": 24.58,
+   "lng": 73.6838,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Tiny bakery-cafe for cakes and coffee near the ghat."
+  },
+  {
+   "id": "fatehsagarstalls",
+   "name": "Fateh Sagar snack stalls",
+   "area": "Fateh Sagar Lake",
+   "lat": 24.6,
+   "lng": 73.677,
+   "hours": [
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Evening stalls for corn, chaat and kulhad tea by the lake."
   }
  ],
  "photos": {

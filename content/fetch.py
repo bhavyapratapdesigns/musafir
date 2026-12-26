@@ -222,7 +222,7 @@ def wp_summaries(titles):
         if not t:
             continue
         try:
-            r = get('https://en.wikipedia.org/api/rest_v1/page/summary/' + quote(t.replace(' ', '_'), safe=''), tries=2)
+            r = get('https://en.wikipedia.org/api/rest_v1/page/summary/' + quote(t.replace(' ', '_'), safe=''), tries=4)
             j = r.json()
             out[t] = {'title': j.get('title'), 'extract': j.get('extract', ''), 'description': j.get('description', ''),
                       'image': (j.get('originalimage') or {}).get('source', ''), 'type': j.get('type', ''),
@@ -244,7 +244,7 @@ def wp_extra_places(cfg, summaries):
                 GEN = {'haveli', 'lake', 'fort', 'temple', 'palace', 'park', 'garden', 'gardens', 'museum', 'beach', 'church', 'mosque', 'hill', 'hills', 'falls', 'market', 'road', 'national', 'sanctuary', 'mandir', 'bagh', 'mahal', 'ghat', 'the', 'and', 'kund', 'river', 'dam'}
                 def words(x):
                     return {w for w in re.findall(r'[a-z]+', x.lower()) if len(w) > 3 and w not in GEN and w != cfg['name'].lower()}
-                want = words(t)
+                want = words(t) or {w for w in re.findall(r'[a-z]+', t.lower()) if len(w) > 2}
                 title = None
                 for q in (t, f'{t} {cfg["name"]}'):
                     hits = get(API, {'action': 'query', 'list': 'search', 'srsearch': q, 'srlimit': 5, 'format': 'json'}).json()

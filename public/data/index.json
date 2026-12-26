@@ -277,7 +277,7 @@
    "id": "panjim",
    "name": "Goa",
    "state": "Goa",
-   "status": "draft",
+   "status": "live",
    "pin": [
     118,
     508
@@ -341,7 +341,7 @@
    "id": "mysuru",
    "name": "Mysuru",
    "state": "Karnataka",
-   "status": "draft",
+   "status": "live",
    "pin": [
     177,
     581
@@ -453,7 +453,7 @@
    "id": "chandigarh",
    "name": "Chandigarh",
    "state": "Chandigarh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     180,
     165
@@ -469,7 +469,7 @@
    "id": "bhopal",
    "name": "Bhopal",
    "state": "Madhya Pradesh",
-   "status": "draft",
+   "status": "live",
    "pin": [
     193,
     334

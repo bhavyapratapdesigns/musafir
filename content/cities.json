@@ -495,7 +495,9 @@
     "Lodurva Jain temple",
     "Amar Sagar",
     "Jain temples of Jaisalmer Fort",
-    "Desert Culture Centre and Museum"
+    "Desert Culture Centre and Museum",
+    "Vyas Chhatri, Jaisalmer",
+    "Khaba"
    ]
   },
   {
@@ -551,14 +553,16 @@
     "Gandhi Hall",
     "Tincha Falls",
     "Janapav",
-    "Indore Museum"
+    "Indore Museum",
+    "Lalbagh Palace",
+    "Chhatribagh"
    ]
   },
   {
    "id": "panjim",
    "name": "Goa",
    "state": "Goa",
-   "status": "draft",
+   "status": "live",
    "lat": 15.4909,
    "lng": 73.8278,
    "radius": 22,
@@ -761,14 +765,15 @@
     "Trayambakeshwar Temple, Rishikesh",
     "Kaudiyala",
     "Beatles Ashram",
-    "Vashistha Cave"
+    "Vashistha Cave",
+    "Kunjapuri"
    ]
   },
   {
    "id": "mysuru",
    "name": "Mysuru",
    "state": "Karnataka",
-   "status": "draft",
+   "status": "live",
    "lat": 12.2958,
    "lng": 76.6394,
    "radius": 18,
@@ -908,7 +913,8 @@
     "Glen, Shimla",
     "Kali Bari Temple, Shimla",
     "Fagu",
-    "Sankat Mochan Temple, Shimla"
+    "Sankat Mochan Temple, Shimla",
+    "Jakhu"
    ]
   },
   {
@@ -1066,7 +1072,9 @@
     "French War Memorial, Puducherry",
     "Botanical Garden, Puducherry",
     "Arikamedu",
-    "Villianur"
+    "Villianur",
+    "Serenity Beach, Puducherry",
+    "Chunnambar Boat House"
    ]
   },
   {
@@ -1107,7 +1115,7 @@
    "id": "chandigarh",
    "name": "Chandigarh",
    "state": "Chandigarh",
-   "status": "draft",
+   "status": "live",
    "lat": 30.7333,
    "lng": 76.7794,
    "radius": 15,
@@ -1159,7 +1167,7 @@
    "id": "bhopal",
    "name": "Bhopal",
    "state": "Madhya Pradesh",
-   "status": "draft",
+   "status": "live",
    "lat": 23.2599,
    "lng": 77.4126,
    "radius": 20,
