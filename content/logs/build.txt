@@ -11,7 +11,7 @@ varanasi: 28 places (10 gems), 8 food, 10 dishes, 41 photos
 amritsar: 24 places (10 gems), 4 food, 10 dishes, 37 photos
 udaipur: 17 places (5 gems), 4 food, 10 dishes, 30 photos
 jodhpur: 14 places (2 gems), 1 food, 10 dishes, 22 photos
-jaisalmer: 7 places (0 gems), 5 food, 10 dishes, 15 photos
+jaisalmer: 7 places (0 gems), 5 food, 10 dishes, 16 photos
 indore: 15 places (3 gems), 15 food, 10 dishes, 17 photos
 panjim: 15 places (3 gems), 10 food, 10 dishes, 28 photos
 agra: 30 places (10 gems), 7 food, 10 dishes, 42 photos
