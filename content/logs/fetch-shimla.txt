@@ -48,8 +48,9 @@ extra place Glen, Shimla -> Glen, Shimla None
 extra place Kali Bari Temple, Shimla -> Kali Bari, Shimla {'lat': 31.105975, 'lon': 77.166813}
 extra place Fagu -> Fagu None
 extra place Sankat Mochan Temple, Shimla -> Sankat Mochan Temple, Shimla {'lat': 31.085336, 'lon': 77.142533}
+extra place Jakhu -> Jakhu Temple {'lat': 31.1011706, 'lon': 77.1818317}
 located on OSM 1
 located by address search 0
-photos found at the spot 19
-photos 417
+photos found at the spot 11
+photos 409
 saved shimla

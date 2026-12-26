@@ -36,6 +36,6 @@ extra place Teppakulam -> Trichy Teppakulam {'lat': 10.8275, 'lon': 78.69388889}
 extra place not found Pazhamudhircholai Murugan Temple
 located on OSM 1
 located by address search 0
-photos found at the spot 13
-photos 305
+photos found at the spot 8
+photos 300
 saved madurai

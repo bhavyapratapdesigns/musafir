@@ -31,6 +31,7 @@ summary failed Chunnambar gave up on https://en.wikipedia.org/api/rest_v1/page/s
 summary failed Auroville Beach gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Auroville_Beach: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Auroville_Beach
 summary failed French War Memorial, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/French_War_Memorial%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/French_War_Memorial%2C_Puducherry
 summary failed Botanical Garden, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Botanical_Garden%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Botanical_Garden%2C_Puducherry
+summary failed Serenity Beach, Puducherry gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach%2C_Puducherry: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Serenity_Beach%2C_Puducherry
 extra place Promenade Beach -> Promenade Beach {'lat': 11.9325, 'lon': 79.83583333}
 extra place Sri Aurobindo Ashram -> Sri Aurobindo Ashram {'lat': 11.936708, 'lon': 79.834039}
 extra place Auroville -> Auroville {'lat': 12.00694444, 'lon': 79.81055556}
@@ -50,6 +51,8 @@ extra place French War Memorial, Puducherry -> French War Memorial (Puducherry) 
 extra place not found Botanical Garden, Puducherry
 extra place Arikamedu -> Arikamedu {'lat': 11.90083333, 'lon': 79.82027778}
 extra place Villianur -> Villianur {'lat': 11.9106, 'lon': 79.7586}
+extra place not found Serenity Beach, Puducherry
+extra place not found Chunnambar Boat House
 located on OSM 5
 located by address search 1
 photos found at the spot 19

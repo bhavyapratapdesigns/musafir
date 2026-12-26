@@ -44,6 +44,7 @@ summary failed Gommatgiri gave up on https://en.wikipedia.org/api/rest_v1/page/s
 summary failed Pipliyapala Regional Park gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Pipliyapala_Regional_Park: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Pipliyapala_Regional_Park
 summary failed Krishnapura Chhatris gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Krishnapura_Chhatris: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Krishnapura_Chhatris
 summary failed Gandhi Hall gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Hall: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Gandhi_Hall
+summary failed Chhatribagh gave up on https://en.wikipedia.org/api/rest_v1/page/summary/Chhatribagh: 404 Client Error: Not Found for url: https://en.wikipedia.org/api/rest_v1/page/summary/Chhatribagh
 extra place Rajwada -> Rajwada {'lat': 22.7184, 'lon': 75.8552}
 extra place not found Lal Bagh Palace
 extra place Sarafa Bazaar -> Sarafa Bazaar None
@@ -63,6 +64,8 @@ extra place Gandhi Hall -> Gandhi Hall, Yangon {'lat': 16.7719, 'lon': 96.164}
 extra place Tincha Falls -> Tincha Waterfall {'lat': 22.5758, 'lon': 75.9771}
 extra place Janapav -> Janapav None
 extra place Indore Museum -> Indore Museum {'lat': 22.7053461, 'lon': 75.879301}
+extra place Lalbagh Palace -> Lalbagh Palace {'lat': 22.7001, 'lon': 75.8471}
+extra place not found Chhatribagh
 located on OSM 8
 located by address search 8
 photos found at the spot 4

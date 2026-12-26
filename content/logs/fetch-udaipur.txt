@@ -75,12 +75,8 @@ extra place Vintage Car Museum, Udaipur -> Vintage and Classic Car Museum {'lat'
 extra place Doodh Talai -> Doodh Talai Lake {'lat': 24.5684295, 'lon': 73.6847684}
 extra place Neemach Mata Temple -> Neemach Mata Temple {'lat': 24.61, 'lon': 73.67805556}
 extra place Nagda, Rajasthan -> Nagda, Rajasthan {'lat': 23.4564, 'lon': 75.4131}
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-overpass retry HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-located on OSM 5
-located by address search 4
+located on OSM 13
+located by address search 3
 photos found at the spot 10
 photos 369
 saved udaipur
