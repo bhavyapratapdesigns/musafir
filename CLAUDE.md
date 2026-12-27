@@ -71,7 +71,7 @@ How it works:
 - `content/build.py` (offline) turns raw into the app format: 30 places (6 must-see, up to 10 gems), 20 food spots, 10 dishes, phrases from `content/phrasebooks.json`, tips, facts, history, climate, map. Restaurant photos use the dish they are known for.
 - `content/overrides/<id>.json` corrects any automatic city (fix a field, hide an entry with null, add entries). Prefer overrides over editing the built JSON, which the robot regenerates. `add_food` entries can borrow a dish photo with `photoDish`.
 - `cities.json` can hand-pick a city's `dishes` and `extraPlaces` (exact Wikipedia titles); see docs/CONTENT-GUIDE.md.
-- To add cities: add them to `cities.json` (status draft), list their ids in `content/requests.txt`, push. The robot runs, commits the city files; check with `?preview`, then set status live. It also refreshes every Monday.
+- **The robot runs only when Bhavya says so.** No schedule and no automatic runs on push. Start it by hand: `gh workflow run content.yml -R bhavyapratapdesigns/musafir -f cities="<ids>"` (empty = every auto city). To add cities: add them to `cities.json` (status draft), push, then run the robot for those ids once Bhavya agrees; check with `?preview`, then set status live.
 - Home features (Top 10, food guide, gems, 2-day plan) and Explore articles (Things to do, dishes) are generated for every city in `app.js`; hand-written ones win.
 
 ## Rules
