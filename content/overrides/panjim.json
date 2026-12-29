@@ -149,6 +149,477 @@
     "mutton"
    ],
    "photoDish": "Cafreal"
+  },
+  {
+   "id": "josephbar",
+   "name": "Joseph Bar",
+   "area": "Fontainhas",
+   "lat": 15.4968,
+   "lng": 73.8338,
+   "hours": [
+    [
+     "17:00",
+     "00:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "snack",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Tiny, much-loved Fontainhas bar for feni cocktails and snacks.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Feni"
+  },
+  {
+   "id": "confeitaria31dej",
+   "name": "Confeitaria 31 de Janeiro",
+   "area": "Fontainhas",
+   "lat": 15.497,
+   "lng": 73.8345,
+   "hours": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old Goan bakery for bebinca, dodol and pastries.",
+   "photoDish": "Bebinca"
+  },
+  {
+   "id": "anandashram",
+   "name": "Anandashram",
+   "area": "Panjim",
+   "lat": 15.4985,
+   "lng": 73.827,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Thali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Busy lunch spot for Goan fish thali.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Xacuti"
+  },
+  {
+   "id": "fishermanswharf",
+   "name": "Fisherman's Wharf",
+   "area": "Panjim",
+   "lat": 15.499,
+   "lng": 73.82,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Riverside Goan seafood with live music.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Balchão"
+  },
+  {
+   "id": "brittos",
+   "name": "Britto's",
+   "area": "Baga (17 km)",
+   "lat": 15.556,
+   "lng": 73.751,
+   "hours": [
+    [
+     "08:30",
+     "00:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Famous beach restaurant for seafood and desserts.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Cafreal"
+  },
+  {
+   "id": "souzalobo",
+   "name": "Souza Lobo",
+   "area": "Calangute (15 km)",
+   "lat": 15.543,
+   "lng": 73.755,
+   "hours": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Beachfront restaurant serving Goan food since 1932.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Vindaloo"
+  }
+ ],
+ "places": {
+  "inoxoldgmc": null,
+  "miramar": null,
+  "churchesandcon": null
+ },
+ "food": {
+  "vivapanaji": null,
+  "george": null
+ },
+ "add_places": [
+  {
+   "id": "fontainhas",
+   "name": "Fontainhas",
+   "cat": "heritage",
+   "area": "Fontainhas",
+   "lat": 15.4965,
+   "lng": 73.834,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Panjim's Latin Quarter of colourful Portuguese houses, tiled names and narrow lanes.",
+   "tip": "Walk it early morning for the light and quiet.",
+   "fee": 0
+  },
+  {
+   "id": "donapaula",
+   "name": "Dona Paula",
+   "cat": "nature",
+   "area": "Dona Paula",
+   "lat": 15.456,
+   "lng": 73.804,
+   "open": "07:00",
+   "close": "19:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Rocky viewpoint where the Mandovi and Zuari rivers meet the sea.",
+   "tip": "Go at sunset; it gets crowded on weekends.",
+   "fee": 0
+  },
+  {
+   "id": "reismagosfort",
+   "name": "Reis Magos Fort",
+   "cat": "heritage",
+   "area": "Reis Magos",
+   "lat": 15.497,
+   "lng": 73.81,
+   "open": "09:30",
+   "close": "17:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Restored 16th-century fort across the river from Panjim, with a small gallery.",
+   "tip": "Closed on Mondays.",
+   "fee": 50,
+   "gem": 1,
+   "steps": 1
+  },
+  {
+   "id": "bagabeach",
+   "name": "Baga Beach",
+   "cat": "nature",
+   "area": "Baga (17 km)",
+   "lat": 15.555,
+   "lng": 73.752,
+   "open": "06:00",
+   "close": "23:00",
+   "dur": 180,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Lively North Goa beach of shacks, water sports and nightlife.",
+   "tip": "Come in the evening for the shacks.",
+   "fee": 0
+  },
+  {
+   "id": "anjunafleamarket",
+   "name": "Anjuna Flea Market",
+   "cat": "markets",
+   "area": "Anjuna (20 km)",
+   "lat": 15.573,
+   "lng": 73.74,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Wednesday market of clothes, jewellery and crafts by the sea.",
+   "tip": "Only on Wednesdays, November to April.",
+   "fee": 0
+  },
+  {
+   "id": "palolembeach",
+   "name": "Palolem Beach",
+   "cat": "nature",
+   "area": "Palolem (65 km)",
+   "lat": 15.01,
+   "lng": 74.023,
+   "open": "06:00",
+   "close": "22:00",
+   "dur": 360,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Crescent-shaped South Goa beach with calm water and huts.",
+   "tip": "Kayak to Butterfly Beach.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "dudhsagarfalls",
+   "name": "Dudhsagar Falls",
+   "cat": "nature",
+   "area": "Mollem (60 km)",
+   "lat": 15.314,
+   "lng": 74.314,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 360,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Four-tiered milky waterfall in the Western Ghats, reached by jeep.",
+   "tip": "Open October to May; jeeps leave from Kulem.",
+   "fee": 500,
+   "gem": 1
+  },
+  {
+   "id": "divarisland",
+   "name": "Divar Island",
+   "cat": "nature",
+   "area": "Divar (10 km)",
+   "lat": 15.52,
+   "lng": 73.89,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 150,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet island of paddy fields and old Portuguese homes, reached by free ferry.",
+   "tip": "Take the ferry from Old Goa and hire a scooter.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "mandovirivercrui",
+   "name": "Mandovi river cruise",
+   "cat": "experiences",
+   "area": "Panjim Jetty",
+   "lat": 15.502,
+   "lng": 73.832,
+   "open": "18:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Evening cruise with Goan folk music and dance.",
+   "tip": "Book the sunset cruise.",
+   "fee": 500
+  },
+  {
+   "id": "panjimmunicipalm",
+   "name": "Panjim Municipal Market",
+   "cat": "markets",
+   "area": "Panjim",
+   "lat": 15.498,
+   "lng": 73.829,
+   "open": "07:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Covered market of cashews, Goan sausages, spices and bebinca.",
+   "tip": "Buy cashews and kokum here.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "sahakarispicefar",
+   "name": "Sahakari Spice Farm",
+   "cat": "experiences",
+   "area": "Ponda (30 km)",
+   "lat": 15.4,
+   "lng": 74.03,
+   "open": "09:00",
+   "close": "16:00",
+   "dur": 150,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Guided spice plantation tour ending with a Goan buffet lunch.",
+   "tip": "Tour price includes lunch.",
+   "fee": 500,
+   "gem": 1
+  },
+  {
+   "id": "shrishantadurgat",
+   "name": "Shri Shantadurga Temple",
+   "cat": "spiritual",
+   "area": "Kavlem, Ponda (30 km)",
+   "lat": 15.396,
+   "lng": 73.994,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Large Goan temple with a distinct lamp tower and Indo-Portuguese style.",
+   "tip": "Combine with the spice farm.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "saturdaynightmar",
+   "name": "Saturday Night Market, Arpora",
+   "cat": "markets",
+   "area": "Arpora (18 km)",
+   "lat": 15.556,
+   "lng": 73.767,
+   "open": "18:00",
+   "close": "00:00",
+   "dur": 150,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Weekly night market of food, music and stalls.",
+   "tip": "Saturdays only, November to April.",
+   "fee": 0,
+   "gem": 1
   }
  ]
 }

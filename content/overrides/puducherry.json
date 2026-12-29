@@ -254,6 +254,119 @@
     "mutton"
    ],
    "photoDish": "Bouillabaisse"
+  },
+  {
+   "id": "hotelaristorooft",
+   "name": "Hotel Aristo rooftop",
+   "area": "Nehru Street",
+   "lat": 11.936,
+   "lng": 79.829,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Long-running rooftop for seafood and North and South Indian food.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Bouillabaisse"
+  },
+  {
+   "id": "zukachocola",
+   "name": "Zuka Choco-la",
+   "area": "Mission Street",
+   "lat": 11.9345,
+   "lng": 79.8312,
+   "hours": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "snack"
+   ],
+   "price": 2,
+   "dish": "Dessert cafe for handmade chocolates and hot chocolate."
+  },
+  {
+   "id": "gmtgelato",
+   "name": "GMT Gelato",
+   "area": "Goubert Avenue",
+   "lat": 11.933,
+   "lng": 79.836,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Gelato kiosk on the promenade, a favourite evening stop."
+  },
+  {
+   "id": "palaisdemaherest",
+   "name": "Palais de Mahe restaurant",
+   "area": "Rue de Bussy",
+   "lat": 11.932,
+   "lng": 79.834,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "French-Creole dining in a heritage hotel courtyard.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ratatouille"
+  },
+  {
+   "id": "goubertmarkettif",
+   "name": "Goubert Market tiffin stalls",
+   "area": "Goubert Market",
+   "lat": 11.9352,
+   "lng": 79.8272,
+   "hours": [
+    [
+     "06:30",
+     "11:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Idli, vada and pongal from busy morning stalls.",
+   "photoDish": "Idli"
   }
  ],
  "photos": {
@@ -308,6 +421,222 @@
    ],
    "desc": "Sandy beach north of town, popular for surfing lessons.",
    "tip": "Surf schools open at sunrise.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "matrimandir",
+   "name": "Matrimandir",
+   "cat": "spiritual",
+   "area": "Auroville (12 km)",
+   "lat": 12.007,
+   "lng": 79.81,
+   "open": "09:00",
+   "close": "16:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Auroville's golden meditation sphere; see it from the viewing point or book a visit inside.",
+   "tip": "Inner chamber visits must be booked two days ahead.",
+   "fee": 0
+  },
+  {
+   "id": "botanicalgarden",
+   "name": "Botanical Garden",
+   "cat": "nature",
+   "area": "Bharathi Street",
+   "lat": 11.933,
+   "lng": 79.824,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "French-era garden from 1826 with rare trees and a toy train.",
+   "tip": "Good shade in the afternoon.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "goubertmarket",
+   "name": "Goubert Market",
+   "cat": "markets",
+   "area": "Gandhi Road",
+   "lat": 11.935,
+   "lng": 79.827,
+   "open": "07:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The old town market of fish, flowers, fruit and spices.",
+   "tip": "Go in the morning for the fish market.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "tamilquarterwalk",
+   "name": "Tamil Quarter walk",
+   "cat": "experiences",
+   "area": "Tamil Quarter",
+   "lat": 11.933,
+   "lng": 79.83,
+   "open": "07:00",
+   "close": "10:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Streets of Tamil houses with thinnai verandahs, temples and old lamp posts.",
+   "tip": "Start at Vysial Street.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "aurovillebeach",
+   "name": "Auroville Beach",
+   "cat": "nature",
+   "area": "Auroville Beach (11 km)",
+   "lat": 11.985,
+   "lng": 79.838,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Locals' beach north of town with cafes and gentle evening crowds.",
+   "tip": "Swim only where locals do; currents can be strong.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "pichavarammangro",
+   "name": "Pichavaram mangroves",
+   "cat": "nature",
+   "area": "Pichavaram (65 km)",
+   "lat": 11.43,
+   "lng": 79.79,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of the world's largest mangrove forests, explored by rowboat.",
+   "tip": "Take the longer boat route through the narrow channels.",
+   "fee": 300,
+   "gem": 1
+  },
+  {
+   "id": "gingeefort",
+   "name": "Gingee Fort",
+   "cat": "heritage",
+   "area": "Gingee (70 km)",
+   "lat": 12.252,
+   "lng": 79.414,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop fortress spread over three hills, called the Troy of the East.",
+   "tip": "Start early; the climb is steep.",
+   "fee": 40,
+   "gem": 1,
+   "steps": 1
+  },
+  {
+   "id": "bharathidasanmem",
+   "name": "Bharathidasan Memorial Museum",
+   "cat": "art",
+   "area": "Perumal Koil Street",
+   "lat": 11.931,
+   "lng": 79.83,
+   "open": "10:00",
+   "close": "17:30",
+   "dur": 30,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Home of the Tamil poet Bharathidasan, now a small museum.",
+   "tip": "Closed on Mondays.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "missionstreet",
+   "name": "Mission Street",
+   "cat": "markets",
+   "area": "Mission Street",
+   "lat": 11.934,
+   "lng": 79.831,
+   "open": "10:00",
+   "close": "21:30",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The main shopping street for clothes, handicrafts and snacks.",
+   "tip": "Busy in the evening.",
    "fee": 0,
    "gem": 1
   }

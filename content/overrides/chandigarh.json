@@ -147,6 +147,496 @@
     "mutton"
    ],
    "photoDish": "Butter chicken"
+  },
+  {
+   "id": "thewillowcafe",
+   "name": "The Willow Cafe",
+   "area": "Sector 10",
+   "lat": 30.75,
+   "lng": 76.789,
+   "hours": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Garden cafe and bookshop popular for brunch.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "virgincourtyard",
+   "name": "Virgin Courtyard",
+   "area": "Sector 7",
+   "lat": 30.738,
+   "lng": 76.803,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Italian food in a leafy courtyard.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "unclejacks",
+   "name": "Uncle Jack's",
+   "area": "Sector 7",
+   "lat": 30.7385,
+   "lng": 76.802,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old favourite for pizzas.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "sector22kulchast",
+   "name": "Sector 22 kulcha stalls",
+   "area": "Sector 22",
+   "lat": 30.733,
+   "lng": 76.775,
+   "hours": [
+    [
+     "08:00",
+     "14:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Amritsari kulcha and chole from market stalls.",
+   "photoDish": "Amritsari kulcha"
+  },
+  {
+   "id": "sukhnalakecornan",
+   "name": "Sukhna Lake corn and chai stalls",
+   "area": "Sukhna Lake",
+   "lat": 30.742,
+   "lng": 76.818,
+   "hours": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Roasted corn, chai and lassi by the lake.",
+   "photoDish": "Lassi"
+  }
+ ],
+ "places": {
+  "mullanpurinter": null,
+  "elantemall": null,
+  "isbindrastadiu": null,
+  "sector16stadiu": null,
+  "rosegarden": null
+ },
+ "food": {
+  "barbequenation": null,
+  "nandos": null
+ },
+ "add_places": [
+  {
+   "id": "leisurevalley",
+   "name": "Leisure Valley",
+   "cat": "nature",
+   "area": "Sector 10",
+   "lat": 30.754,
+   "lng": 76.788,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Eight-km green belt of gardens running through the city.",
+   "tip": "Walk from the Rose Garden north.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "terracedgarden",
+   "name": "Terraced Garden",
+   "cat": "nature",
+   "area": "Sector 33",
+   "lat": 30.718,
+   "lng": 76.772,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 45,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Stepped garden with lit fountains, home of the spring Chrysanthemum Show.",
+   "tip": "Visit in the evening when the fountains run.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "sector17plaza",
+   "name": "Sector 17 Plaza",
+   "cat": "markets",
+   "area": "Sector 17",
+   "lat": 30.741,
+   "lng": 76.783,
+   "open": "10:00",
+   "close": "22:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The city's car-free central square of shops, fountains and cafes.",
+   "tip": "Busy and pleasant in the evening.",
+   "fee": 0
+  },
+  {
+   "id": "openhandmonument",
+   "name": "Open Hand Monument",
+   "cat": "heritage",
+   "area": "Capitol Complex",
+   "lat": 30.76,
+   "lng": 76.803,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Le Corbusier's 26-metre symbol of the city, turning in the wind.",
+   "tip": "Visit on the Capitol Complex guided tour.",
+   "fee": 0
+  },
+  {
+   "id": "lecorbusiercentr",
+   "name": "Le Corbusier Centre",
+   "cat": "art",
+   "area": "Sector 19",
+   "lat": 30.731,
+   "lng": 76.79,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The architect's old office, now a museum of his plans for Chandigarh.",
+   "tip": "Closed on Mondays.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "pierrejeanneretm",
+   "name": "Pierre Jeanneret Museum",
+   "cat": "art",
+   "area": "Sector 5",
+   "lat": 30.745,
+   "lng": 76.8,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Home of Le Corbusier's cousin and partner, with his furniture designs.",
+   "tip": "Closed on Mondays.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "internationaldol",
+   "name": "International Dolls Museum",
+   "cat": "art",
+   "area": "Sector 23",
+   "lat": 30.738,
+   "lng": 76.77,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hundreds of dolls from around the world.",
+   "tip": "Good with children.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "mansadevitemple",
+   "name": "Mansa Devi Temple",
+   "cat": "spiritual",
+   "area": "Panchkula (10 km)",
+   "lat": 30.73,
+   "lng": 76.87,
+   "open": "05:00",
+   "close": "22:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Popular goddess temple in the Shivalik foothills.",
+   "tip": "Very busy during Navratri.",
+   "fee": 0
+  },
+  {
+   "id": "chandimandir",
+   "name": "Chandi Mandir",
+   "cat": "spiritual",
+   "area": "Chandimandir (15 km)",
+   "lat": 30.73,
+   "lng": 76.91,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old temple of goddess Chandi, after whom the city is named.",
+   "tip": "Combine with Mansa Devi.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "mornihills",
+   "name": "Morni Hills",
+   "cat": "nature",
+   "area": "Morni (45 km)",
+   "lat": 30.695,
+   "lng": 77.078,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Haryana's only hill station, with lakes, forts and forest trails.",
+   "tip": "Go for a day picnic.",
+   "fee": 0,
+   "gem": 1,
+   "steps": 1
+  },
+  {
+   "id": "kasauli",
+   "name": "Kasauli",
+   "cat": "nature",
+   "area": "Kasauli (60 km)",
+   "lat": 30.9,
+   "lng": 76.965,
+   "open": "07:00",
+   "close": "19:00",
+   "dur": 360,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet colonial hill town with pine walks and Sunset Point.",
+   "tip": "Try the Christ Church and Monkey Point walk.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "timbertrailparwa",
+   "name": "Timber Trail, Parwanoo",
+   "cat": "experiences",
+   "area": "Parwanoo (35 km)",
+   "lat": 30.83,
+   "lng": 76.96,
+   "open": "09:30",
+   "close": "18:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Cable car ride across a valley to a hilltop resort.",
+   "tip": "Go on a clear day for views.",
+   "fee": 600,
+   "gem": 1
+  },
+  {
+   "id": "chandigarhbirdpa",
+   "name": "Chandigarh Bird Park",
+   "cat": "nature",
+   "area": "Sector 1",
+   "lat": 30.755,
+   "lng": 76.814,
+   "open": "09:00",
+   "close": "17:30",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Walk-through aviary beside Sukhna Lake.",
+   "tip": "Closed on Mondays.",
+   "fee": 50,
+   "gem": 1
+  },
+  {
+   "id": "shantikunj",
+   "name": "Shanti Kunj",
+   "cat": "nature",
+   "area": "Sector 16",
+   "lat": 30.746,
+   "lng": 76.781,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 30,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet garden with a stream and medicinal plants.",
+   "tip": "A calm break near Rose Garden.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "shastrimarketsec",
+   "name": "Shastri Market, Sector 22",
+   "cat": "markets",
+   "area": "Sector 22",
+   "lat": 30.733,
+   "lng": 76.775,
+   "open": "10:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Bustling market for clothes, shoes and street food.",
+   "tip": "Bargain freely.",
+   "fee": 0,
+   "gem": 1
   }
  ]
 }

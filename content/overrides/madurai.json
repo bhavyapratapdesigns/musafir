@@ -323,6 +323,123 @@
     "mutton"
    ],
    "photoDish": "Parotta"
+  },
+  {
+   "id": "premavilas",
+   "name": "Prema Vilas",
+   "area": "South Masi Street",
+   "lat": 9.916,
+   "lng": 78.119,
+   "hours": [
+    [
+     "08:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old sweet shop famous for its rich, glossy wheat halwa.",
+   "photoDish": "Halwa"
+  },
+  {
+   "id": "thalappakattibir",
+   "name": "Thalappakatti Biryani",
+   "area": "Anna Nagar",
+   "lat": 9.93,
+   "lng": 78.145,
+   "hours": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Dindigul-style seeraga samba biryani.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "paruthipaalstall",
+   "name": "Paruthi paal stalls",
+   "area": "Simmakkal",
+   "lat": 9.926,
+   "lng": 78.122,
+   "hours": [
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Sweet cotton-seed milk with jaggery and dry ginger, a Madurai night drink."
+  },
+  {
+   "id": "simmakkalnightpa",
+   "name": "Simmakkal night parotta stalls",
+   "area": "Simmakkal",
+   "lat": 9.9265,
+   "lng": 78.1215,
+   "hours": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Flaky parotta and kothu parotta with salna, late into the night.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Kothu parotta"
+  },
+  {
+   "id": "suryarooftophote",
+   "name": "Surya Rooftop, Hotel Supreme",
+   "area": "West Perumal Maistry Street",
+   "lat": 9.919,
+   "lng": 78.115,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop restaurant facing the Meenakshi Temple towers.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Idli"
   }
  ],
  "photos": {
@@ -479,6 +596,243 @@
    "tip": "Closed on Fridays.",
    "fee": 10,
    "gem": 1
+  },
+  {
+   "id": "thousandpillarha",
+   "name": "Thousand Pillar Hall Museum",
+   "cat": "art",
+   "area": "Meenakshi Temple",
+   "lat": 9.92,
+   "lng": 78.12,
+   "open": "07:00",
+   "close": "19:30",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The temple's carved hall of 985 pillars, now a museum of bronzes and art.",
+   "tip": "Ticket is bought inside the temple.",
+   "fee": 50
+  },
+  {
+   "id": "mattuthavaniflow",
+   "name": "Mattuthavani Flower Market",
+   "cat": "markets",
+   "area": "Mattuthavani",
+   "lat": 9.944,
+   "lng": 78.155,
+   "open": "04:00",
+   "close": "11:00",
+   "dur": 60,
+   "best": "sunrise",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Huge wholesale market where Madurai's famous jasmine is traded at dawn.",
+   "tip": "Go before 7 am for the busiest scene.",
+   "fee": 0
+  },
+  {
+   "id": "kutladampattifal",
+   "name": "Kutladampatti Falls",
+   "cat": "nature",
+   "area": "Kutladampatti (35 km)",
+   "lat": 10.089,
+   "lng": 77.94,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Forest waterfall in the hills west of Madurai.",
+   "tip": "Best after the monsoon.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "athisayamthemepa",
+   "name": "Athisayam Theme Park",
+   "cat": "experiences",
+   "area": "Paravai (12 km)",
+   "lat": 9.985,
+   "lng": 78.045,
+   "open": "10:00",
+   "close": "18:00",
+   "dur": 300,
+   "best": "afternoon",
+   "price": 3,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Water and amusement park on the Dindigul road.",
+   "tip": "Carry swimwear; good with children.",
+   "fee": 900,
+   "gem": 1
+  },
+  {
+   "id": "vaigaidam",
+   "name": "Vaigai Dam",
+   "cat": "nature",
+   "area": "Andipatti (70 km)",
+   "lat": 10.052,
+   "lng": 77.588,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Dam and gardens on the Vaigai river, lit up on weekend evenings.",
+   "tip": "A half-day trip.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "chettinadmansion",
+   "name": "Chettinad mansions, Karaikudi",
+   "cat": "heritage",
+   "area": "Karaikudi (90 km)",
+   "lat": 10.073,
+   "lng": 78.773,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 360,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Grand merchant mansions with Burma teak, Italian marble and Athangudi tiles.",
+   "tip": "Have a Chettinad lunch while there.",
+   "fee": 100,
+   "gem": 1
+  },
+  {
+   "id": "sungudiweaversst",
+   "name": "Sungudi weavers street",
+   "cat": "markets",
+   "area": "Kamarajar Salai",
+   "lat": 9.915,
+   "lng": 78.125,
+   "open": "10:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Saurashtra weavers' shops selling tie-dyed Sungudi cotton sarees.",
+   "tip": "Ask to see the dots being tied by hand.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "vilakkuthoonmark",
+   "name": "Vilakkuthoon market",
+   "cat": "markets",
+   "area": "East Masi Street",
+   "lat": 9.917,
+   "lng": 78.1225,
+   "open": "09:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Busy bazaar around a 19th-century lamp post, full of steel, brass and textiles.",
+   "tip": "Try jigarthanda nearby.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "nayakkarmahallig",
+   "name": "Nayakkar Mahal light and sound show",
+   "cat": "experiences",
+   "area": "Thirumalai Nayakkar Mahal",
+   "lat": 9.915,
+   "lng": 78.124,
+   "open": "18:45",
+   "close": "20:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Evening show telling the story of the Nayak kings in the palace courtyard.",
+   "tip": "English show starts at 6:45 pm.",
+   "fee": 50,
+   "gem": 1
+  },
+  {
+   "id": "madurainightfood",
+   "name": "Madurai night food walk",
+   "cat": "experiences",
+   "area": "Simmakkal",
+   "lat": 9.926,
+   "lng": 78.121,
+   "open": "19:00",
+   "close": "22:30",
+   "dur": 150,
+   "best": "evening",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Madurai never sleeps: parotta, kari dosa, paruthi paal and jigarthanda after dark.",
+   "tip": "Go hungry and start at Simmakkal.",
+   "fee": 0
   }
  ]
 }

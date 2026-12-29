@@ -302,6 +302,121 @@
     "mutton"
    ],
    "photoDish": "Chhena gaja"
+  },
+  {
+   "id": "gupchupstallssah",
+   "name": "Gupchup stalls, Saheed Nagar",
+   "area": "Saheed Nagar",
+   "lat": 20.289,
+   "lng": 85.845,
+   "hours": [
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Odisha's spicy take on pani puri, with dahi and chana.",
+   "photoDish": "Panipuri"
+  },
+  {
+   "id": "chhenapodastalls",
+   "name": "Chhena poda stalls, Old Town",
+   "area": "Old Town",
+   "lat": 20.24,
+   "lng": 85.835,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Smoky baked cheese cake, Odisha's favourite sweet.",
+   "photoDish": "Chhena poda"
+  },
+  {
+   "id": "chilikarestauran",
+   "name": "Chilika restaurant, Swosti Grand",
+   "area": "Janpath",
+   "lat": 20.275,
+   "lng": 85.84,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Seafood and Odia dishes named after the Chilika lagoon.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Santula"
+  },
+  {
+   "id": "unit2marketeveni",
+   "name": "Unit 2 market evening stalls",
+   "area": "Unit 2",
+   "lat": 20.27,
+   "lng": 85.838,
+   "hours": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "snack",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Bara, ghuguni and egg rolls in the evening market.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Dahi vada"
+  },
+  {
+   "id": "pakhalaspotsoldt",
+   "name": "Pakhala spots, Old Town",
+   "area": "Old Town",
+   "lat": 20.241,
+   "lng": 85.836,
+   "hours": [
+    [
+     "11:00",
+     "15:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Fermented rice with fried sides, a summer lunch tradition.",
+   "photoDish": "Pakhala"
   }
  ],
  "photos": {
@@ -325,5 +440,103 @@
    "src": "https://commons.wikimedia.org/wiki/File:Rasgullas_from_Odisha_and_Bengal.jpg",
    "file": "d-bhubaneswar-7.jpg"
   }
- }
+ },
+ "places": {
+  "kalingastadium": null
+ },
+ "add_places": [
+  {
+   "id": "rajaranitemple",
+   "name": "Rajarani Temple",
+   "cat": "heritage",
+   "area": "Old Town",
+   "lat": 20.243,
+   "lng": 85.843,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "11th-century temple of reddish-gold sandstone, famous for its graceful carved figures.",
+   "tip": "Hosts the Rajarani Music Festival in January.",
+   "fee": 25
+  },
+  {
+   "id": "konarksuntemple",
+   "name": "Konark Sun Temple",
+   "cat": "heritage",
+   "area": "Konark (65 km)",
+   "lat": 19.8876,
+   "lng": 86.0945,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "UNESCO temple built as the chariot of the sun god, with 24 carved stone wheels.",
+   "tip": "Go early, then drive the coast road to Puri.",
+   "fee": 40
+  },
+  {
+   "id": "purijagannathtem",
+   "name": "Puri Jagannath Temple",
+   "cat": "spiritual",
+   "area": "Puri (60 km)",
+   "lat": 19.8048,
+   "lng": 85.8179,
+   "open": "05:00",
+   "close": "23:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of the four great pilgrim seats, famous for the Rath Yatra.",
+   "tip": "Only Hindus may enter; others can view from the Raghunandan Library roof.",
+   "fee": 0
+  },
+  {
+   "id": "raghurajpurartis",
+   "name": "Raghurajpur artist village",
+   "cat": "experiences",
+   "area": "Raghurajpur (55 km)",
+   "lat": 19.882,
+   "lng": 85.863,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 120,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Village where every house paints pattachitra and palm-leaf art.",
+   "tip": "Buy directly from the artists.",
+   "fee": 0,
+   "gem": 1
+  }
+ ]
 }

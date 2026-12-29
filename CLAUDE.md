@@ -5,7 +5,7 @@ Musafir is Bhavya's India-first city guide and trip planner. Read this before ch
 ## Bhavya's working rules (Dec 28) — follow in every chat, app or website
 1. **Preview first, publish only on approval.** Make changes, show them in the Claude preview artifact ("Musafir preview", slug `491dfc66-b884-4c12-86b1-4b1cc759ea1d`, built by `/home/claude/tools/build_preview.py`), and wait for Bhavya's OK. Only then send it to Netlify. Netlify auto-publishing is OFF (build credits ran out), so pushing to GitHub does not change the live site; never publish to Netlify on your own.
 2. **The content robot runs only on Bhavya's command** (it has no schedule and no push trigger). For new cities, Bhavya names them or asks you to suggest names; run the robot only after he says so.
-3. **Content goal for every live city: up to 30 places, 20 restaurants and 10 dishes.**
+3. **Content goal for every live city: up to 30 places, 20 restaurants and 10 dishes.** Done for all 30 cities on Dec 30 (hand-written additions live in `content/overrides/<id>.json`; helper `/home/claude/tools/fill.py`). Data is kept as is: don't refresh it unless Bhavya asks (e.g. for 40 places).
 
 ## What it is
 - A personal, "made for you" city guide and day planner for Indian cities. It is not social, has no login, does no bookings and uses no AI inside the app (no running cost).
