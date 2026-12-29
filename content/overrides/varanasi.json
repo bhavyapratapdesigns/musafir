@@ -142,6 +142,136 @@
    ],
    "price": 2,
    "dish": "Bakery-cafe near the ghats with breads, cheese and Indian thalis."
+  },
+  {
+   "id": "kesharirestauran",
+   "name": "Keshari Restaurant",
+   "area": "Godowlia",
+   "lat": 25.3087,
+   "lng": 83.009,
+   "hours": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Thali",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Popular pure-veg restaurant for thalis and North Indian curries near the main crossing."
+  },
+  {
+   "id": "kachorigalistall",
+   "name": "Kachori Gali stalls",
+   "area": "Kachori Gali",
+   "lat": 25.3115,
+   "lng": 83.012,
+   "hours": [
+    [
+     "06:00",
+     "12:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "The lane named after its breakfast: hot kachori-sabzi and jalebi.",
+   "photoDish": "Kachori"
+  },
+  {
+   "id": "babathandai",
+   "name": "Baba Thandai",
+   "area": "Godowlia",
+   "lat": 25.3085,
+   "lng": 83.0095,
+   "hours": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Chilled saffron and dry-fruit thandai, a Banaras classic.",
+   "photoDish": "Thandai"
+  },
+  {
+   "id": "shreecafe",
+   "name": "Shree Cafe",
+   "area": "Assi",
+   "lat": 25.2885,
+   "lng": 83.006,
+   "hours": [
+    [
+     "07:30",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Small family cafe near Assi Ghat for simple thalis and breakfasts."
+  },
+  {
+   "id": "pizzeriavaatikac",
+   "name": "Pizzeria Vaatika Cafe",
+   "area": "Assi Ghat",
+   "lat": 25.2875,
+   "lng": 83.007,
+   "hours": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Riverside cafe known for wood-fired pizza and apple pie."
+  },
+  {
+   "id": "malaiyostallscho",
+   "name": "Malaiyo stalls, Chowk",
+   "area": "Chowk",
+   "lat": 25.314,
+   "lng": 83.013,
+   "hours": [
+    [
+     "06:00",
+     "11:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Winter-only airy saffron milk foam, sold before the sun melts it (Nov to Feb).",
+   "photoDish": "Rabri"
   }
  ],
  "photos": {
@@ -160,5 +290,60 @@
    "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
    "file": "d-varanasi-5.jpg"
   }
- }
+ },
+ "places": {
+  "shechenstupa": null,
+  "chinesebuddhis": null
+ },
+ "food": {
+  "radissonhotel": null
+ },
+ "add_places": [
+  {
+   "id": "assighat",
+   "name": "Assi Ghat",
+   "cat": "spiritual",
+   "area": "Assi",
+   "lat": 25.2878,
+   "lng": 83.0067,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "sunrise",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The southernmost big ghat, loved for its morning aarti, yoga and chai by the river.",
+   "tip": "Come for Subah-e-Banaras, the dawn aarti and music, around 5:30 am.",
+   "fee": 0
+  },
+  {
+   "id": "kashivishwanatht",
+   "name": "Kashi Vishwanath Temple",
+   "cat": "spiritual",
+   "area": "Vishwanath Gali",
+   "lat": 25.3109,
+   "lng": 83.0107,
+   "open": "03:00",
+   "close": "23:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The golden-spired Shiva temple at the heart of old Varanasi, now reached through the wide Kashi Vishwanath Corridor.",
+   "tip": "Phones and bags are not allowed inside; use the lockers near the gate.",
+   "fee": 0
+  }
+ ]
 }

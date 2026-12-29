@@ -322,6 +322,80 @@
     "mutton"
    ],
    "photoDish": "Laal maas"
+  },
+  {
+   "id": "monicarestaurant",
+   "name": "Monica Restaurant",
+   "area": "Amar Sagar Pol",
+   "lat": 26.9165,
+   "lng": 70.906,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Long-standing rooftop for Rajasthani thali and laal maas.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
+  },
+  {
+   "id": "kukucoffeeshop",
+   "name": "Kuku Coffee Shop",
+   "area": "Jaisalmer Fort",
+   "lat": 26.9122,
+   "lng": 70.9128,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Tiny cafe inside the fort for chai, coffee and toast."
+  },
+  {
+   "id": "suryagarhrestaur",
+   "name": "Suryagarh restaurant",
+   "area": "Kahala Phata (12 km)",
+   "lat": 26.91,
+   "lng": 70.81,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Fine Rajasthani dining in a palace-style hotel near the dunes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
   }
  ],
  "add_places": [
@@ -489,6 +563,247 @@
    "tip": "Catch the puppet show around 6:30 pm.",
    "fee": 50,
    "gem": 1
+  },
+  {
+   "id": "fortpalacemuseum",
+   "name": "Fort Palace Museum",
+   "cat": "heritage",
+   "area": "Jaisalmer Fort",
+   "lat": 26.9124,
+   "lng": 70.9125,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The royal palace inside the fort, seven storeys of carved rooms with views over the town.",
+   "tip": "Take the audio guide.",
+   "fee": 100,
+   "steps": 1
+  },
+  {
+   "id": "laxminathtemple",
+   "name": "Laxminath Temple",
+   "cat": "spiritual",
+   "area": "Jaisalmer Fort",
+   "lat": 26.912,
+   "lng": 70.9132,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old Vishnu-Lakshmi temple inside the fort, with silver doors.",
+   "tip": "Visit with the Jain temples nearby.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "badalvilaspalace",
+   "name": "Badal Vilas Palace",
+   "cat": "heritage",
+   "area": "Amar Sagar Pol",
+   "lat": 26.917,
+   "lng": 70.905,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 30,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "19th-century palace with a five-storey tower shaped like a tazia.",
+   "tip": "View it from outside the gate.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "tharheritagemuse",
+   "name": "Thar Heritage Museum",
+   "cat": "art",
+   "area": "Gandhi Chowk",
+   "lat": 26.915,
+   "lng": 70.9095,
+   "open": "09:00",
+   "close": "20:00",
+   "dur": 45,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Private museum of desert life: fossils, instruments, costumes and puppets.",
+   "tip": "Ask the owner for his stories.",
+   "fee": 50,
+   "gem": 1
+  },
+  {
+   "id": "moolsagar",
+   "name": "Mool Sagar",
+   "cat": "nature",
+   "area": "Mool Sagar (9 km)",
+   "lat": 26.893,
+   "lng": 70.855,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 60,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Royal garden and summer retreat with a small temple and step-well.",
+   "tip": "Quiet stop on the way to Sam.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "khurisanddunes",
+   "name": "Khuri Sand Dunes",
+   "cat": "nature",
+   "area": "Khuri (45 km)",
+   "lat": 26.608,
+   "lng": 70.7,
+   "open": "15:00",
+   "close": "21:00",
+   "dur": 240,
+   "best": "sunset",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quieter dunes than Sam, with mud-hut camps and camel rides at sunset.",
+   "tip": "Stay overnight for the stars.",
+   "fee": 0
+  },
+  {
+   "id": "desertnationalpa",
+   "name": "Desert National Park",
+   "cat": "nature",
+   "area": "Sudasari (45 km)",
+   "lat": 26.683,
+   "lng": 70.6,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Protected desert grasslands, home of the great Indian bustard and desert fox.",
+   "tip": "Go early with a forest-office permit.",
+   "fee": 100,
+   "gem": 1
+  },
+  {
+   "id": "longewalawarmemo",
+   "name": "Longewala War Memorial",
+   "cat": "heritage",
+   "area": "Longewala (120 km)",
+   "lat": 27.525,
+   "lng": 70.159,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Site of the 1971 battle, with captured tanks and a museum.",
+   "tip": "Pair it with Tanot Mata Temple.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "camelsafariatsam",
+   "name": "Camel safari at Sam",
+   "cat": "experiences",
+   "area": "Sam (42 km)",
+   "lat": 26.825,
+   "lng": 70.52,
+   "open": "15:30",
+   "close": "20:00",
+   "dur": 180,
+   "best": "sunset",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Ride out to the dunes at golden hour, then folk music and dinner at a camp.",
+   "tip": "Agree the ride length before you start.",
+   "fee": 600
+  },
+  {
+   "id": "amarsagarlake",
+   "name": "Amar Sagar Lake",
+   "cat": "nature",
+   "area": "Amar Sagar (6 km)",
+   "lat": 26.923,
+   "lng": 70.87,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 45,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "17th-century lake palace and pavilions beside a seasonal lake.",
+   "tip": "Fullest after the monsoon.",
+   "fee": 0,
+   "gem": 1
   }
- ]
+ ],
+ "food": {
+  "trio": null
+ }
 }

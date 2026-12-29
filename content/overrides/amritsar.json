@@ -271,6 +271,100 @@
     "mutton"
    ],
    "photoDish": "Amritsari fish"
+  },
+  {
+   "id": "crystalrestauran",
+   "name": "Crystal Restaurant",
+   "area": "Crystal Chowk",
+   "lat": 31.642,
+   "lng": 74.873,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Old favourite since the 1950s for Punjabi curries and tandoori dishes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Butter chicken"
+  },
+  {
+   "id": "allindiafamousam",
+   "name": "All India Famous Amritsari Kulcha",
+   "area": "Maqbool Road",
+   "lat": 31.632,
+   "lng": 74.878,
+   "hours": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Crisp, buttery kulchas from the tandoor with chole.",
+   "photoDish": "Amritsari kulcha"
+  },
+  {
+   "id": "noveltysweets",
+   "name": "Novelty Sweets",
+   "area": "Lawrence Road",
+   "lat": 31.637,
+   "lng": 74.872,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Sweets, lassi and chole bhature, busy from morning.",
+   "photoDish": "Chole bhature"
+  },
+  {
+   "id": "haveliamritsar",
+   "name": "Haveli Amritsar",
+   "area": "GT Road",
+   "lat": 31.615,
+   "lng": 74.905,
+   "hours": [
+    [
+     "09:00",
+     "23:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Big Punjabi village-style restaurant on the highway.",
+   "photoDish": "Sarson da saag"
   }
  ],
  "photos": {
@@ -294,5 +388,201 @@
    "src": "https://commons.wikimedia.org/wiki/File:Fatfreelassi.jpg",
    "file": "d-amritsar-3.jpg"
   }
- }
+ },
+ "places": {
+  "srigurunanakde": null,
+  "saraishrigurur": null,
+  "langarghar": null
+ },
+ "add_places": [
+  {
+   "id": "jallianwalabagh",
+   "name": "Jallianwala Bagh",
+   "cat": "heritage",
+   "area": "Golden Temple area",
+   "lat": 31.6207,
+   "lng": 74.8801,
+   "open": "06:30",
+   "close": "19:30",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Memorial garden of the 1919 massacre, with the bullet-marked walls, the martyrs' well and a museum.",
+   "tip": "Stay for the evening light and sound show.",
+   "fee": 0
+  },
+  {
+   "id": "attariwagahborde",
+   "name": "Attari-Wagah border ceremony",
+   "cat": "experiences",
+   "area": "Attari (30 km)",
+   "lat": 31.6047,
+   "lng": 74.5734,
+   "open": "15:00",
+   "close": "18:30",
+   "dur": 240,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The daily flag-lowering ceremony at the India-Pakistan border, loud, proud and packed.",
+   "tip": "Leave by 2:30 pm and carry ID; no bags allowed.",
+   "fee": 0
+  },
+  {
+   "id": "heritagestreet",
+   "name": "Heritage Street",
+   "cat": "heritage",
+   "area": "Town Hall to Golden Temple",
+   "lat": 31.6225,
+   "lng": 74.878,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 45,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Pedestrian street of sandstone facades and statues leading to the Golden Temple.",
+   "tip": "Lovely when lit up at night.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "hallbazaar",
+   "name": "Hall Bazaar",
+   "cat": "markets",
+   "area": "Hall Gate",
+   "lat": 31.63,
+   "lng": 74.87,
+   "open": "10:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Busy old market for phulkari, juttis, dry fruits and papad-wadiyan.",
+   "tip": "Bargain for phulkari dupattas.",
+   "fee": 0
+  },
+  {
+   "id": "ramtirath",
+   "name": "Ram Tirath",
+   "cat": "spiritual",
+   "area": "Ram Tirath (11 km)",
+   "lat": 31.668,
+   "lng": 74.76,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Temple and tank linked to sage Valmiki and the birth of Luv and Kush.",
+   "tip": "A short drive west; quiet on weekdays.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "saddapind",
+   "name": "Sadda Pind",
+   "cat": "experiences",
+   "area": "Rajasansi Road",
+   "lat": 31.679,
+   "lng": 74.838,
+   "open": "11:00",
+   "close": "21:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 3,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Living-museum Punjabi village with folk dance, crafts and a big Punjabi meal.",
+   "tip": "Tickets include food; go hungry.",
+   "fee": 1200,
+   "gem": 1
+  },
+  {
+   "id": "maharajaranjitsi",
+   "name": "Maharaja Ranjit Singh Panorama",
+   "cat": "art",
+   "area": "Ram Bagh",
+   "lat": 31.638,
+   "lng": 74.879,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Painted 360-degree panorama of the Sikh ruler's battles inside Ram Bagh.",
+   "tip": "Closed on Mondays.",
+   "fee": 20,
+   "gem": 1
+  },
+  {
+   "id": "katrajaimalsingh",
+   "name": "Katra Jaimal Singh Market",
+   "cat": "markets",
+   "area": "Katra Jaimal Singh",
+   "lat": 31.626,
+   "lng": 74.877,
+   "open": "10:00",
+   "close": "20:30",
+   "dur": 60,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The cloth and phulkari market of old Amritsar.",
+   "tip": "Good for suit pieces and shawls.",
+   "fee": 0,
+   "gem": 1
+  }
+ ]
 }

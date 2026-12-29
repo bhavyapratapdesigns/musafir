@@ -324,6 +324,122 @@
     "mutton"
    ],
    "photoDish": "Ker sangri"
+  },
+  {
+   "id": "agrasweethome",
+   "name": "Agra Sweet Home",
+   "area": "Sojati Gate",
+   "lat": 26.292,
+   "lng": 73.023,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Known for thick makhaniya lassi and mawa kachori.",
+   "photoDish": "Lassi"
+  },
+  {
+   "id": "sankalp",
+   "name": "Sankalp",
+   "area": "Sardarpura",
+   "lat": 26.277,
+   "lng": 73.008,
+   "hours": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "South Indian favourite for giant dosas."
+  },
+  {
+   "id": "ajitbhawanrestau",
+   "name": "Ajit Bhawan restaurant",
+   "area": "Airport Road",
+   "lat": 26.278,
+   "lng": 73.032,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Heritage palace hotel dining with Marwari and North Indian dishes.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Laal maas"
+  },
+  {
+   "id": "pillarsumaidbhaw",
+   "name": "Pillars, Umaid Bhawan Palace",
+   "area": "Umaid Bhawan",
+   "lat": 26.2808,
+   "lng": 73.0469,
+   "hours": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Verandah restaurant of the palace hotel, looking over its lawns.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Ker sangri"
+  },
+  {
+   "id": "mirchibadastalls",
+   "name": "Mirchi bada stalls, Clock Tower",
+   "area": "Ghanta Ghar",
+   "lat": 26.2955,
+   "lng": 73.0242,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Hot chilli fritters stuffed with spiced potato, Jodhpur's signature snack.",
+   "photoDish": "Mirchi bada"
   }
  ],
  "photos": {
@@ -498,6 +614,244 @@
    "tip": "A short stop near the railway station.",
    "fee": 0,
    "gem": 1
+  },
+  {
+   "id": "umaidgarden",
+   "name": "Umaid Garden",
+   "cat": "nature",
+   "area": "Umaid Bhawan Road",
+   "lat": 26.284,
+   "lng": 73.03,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The city's big public garden, with the Sardar Museum and a small zoo inside.",
+   "tip": "A shady break between the fort and the palace.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chokelaobagh",
+   "name": "Chokelao Bagh",
+   "cat": "nature",
+   "area": "Mehrangarh Fort",
+   "lat": 26.2975,
+   "lng": 73.0175,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Restored 18th-century Rajput garden tucked below the walls of Mehrangarh.",
+   "tip": "Entry is with your fort ticket.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "flyingfoxzipline",
+   "name": "Flying Fox zipline, Mehrangarh",
+   "cat": "experiences",
+   "area": "Mehrangarh Fort",
+   "lat": 26.299,
+   "lng": 73.018,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 3,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Six ziplines flying over the fort's lakes and ramparts.",
+   "tip": "Book a morning slot before the heat.",
+   "fee": 2000
+  },
+  {
+   "id": "bishnoivillagesa",
+   "name": "Bishnoi village safari",
+   "cat": "experiences",
+   "area": "Guda Bishnoi (25 km)",
+   "lat": 26.17,
+   "lng": 73.1,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 3,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Jeep trip to Bishnoi villages to see potters, weavers and blackbuck roaming free.",
+   "tip": "Book a half-day tour; mornings are best for wildlife.",
+   "fee": 1500
+  },
+  {
+   "id": "osiantemples",
+   "name": "Osian temples",
+   "cat": "spiritual",
+   "area": "Osian (65 km)",
+   "lat": 26.718,
+   "lng": 72.91,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Desert town of 8th-century carved Hindu and Jain temples, including Sachiya Mata.",
+   "tip": "Combine with a sunset camel ride on the dunes.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "gudabishnoilake",
+   "name": "Guda Bishnoi Lake",
+   "cat": "nature",
+   "area": "Guda Bishnoi (22 km)",
+   "lat": 26.183,
+   "lng": 73.106,
+   "open": "06:00",
+   "close": "18:30",
+   "dur": 90,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet lake where blackbuck and migratory birds come to drink.",
+   "tip": "Best between October and March.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "siddhnathmahadev",
+   "name": "Siddhnath Mahadev Temple",
+   "cat": "spiritual",
+   "area": "Takhat Sagar Hills",
+   "lat": 26.31,
+   "lng": 72.99,
+   "open": "05:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Shiva temple carved into the hills behind Kaylana Lake.",
+   "tip": "The climb takes about 15 minutes.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "naisarak",
+   "name": "Nai Sarak",
+   "cat": "markets",
+   "area": "Old City",
+   "lat": 26.293,
+   "lng": 73.025,
+   "open": "10:00",
+   "close": "21:30",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Busy market street for bandhej fabric, juttis and snacks near Sojati Gate.",
+   "tip": "Try a mirchi bada from the street stalls.",
+   "fee": 0
+  },
+  {
+   "id": "ranisarandpadams",
+   "name": "Ranisar and Padamsar Lakes",
+   "cat": "nature",
+   "area": "Mehrangarh Fort",
+   "lat": 26.2995,
+   "lng": 73.016,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Two old lakes at the foot of Mehrangarh, built in the 15th century.",
+   "tip": "See them on your way up to the fort.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "khejarlafort",
+   "name": "Khejarla Fort",
+   "cat": "heritage",
+   "area": "Khejarla (85 km)",
+   "lat": 26.345,
+   "lng": 73.53,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "400-year-old village fort, now a heritage hotel, on the road to Pushkar.",
+   "tip": "Stop for lunch on the terrace.",
+   "fee": 0,
+   "gem": 1,
+   "steps": 1
   }
  ]
 }

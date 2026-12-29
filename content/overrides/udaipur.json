@@ -98,28 +98,6 @@
    ]
   },
   {
-   "id": "natrajdining",
-   "name": "Natraj Dining Hall",
-   "area": "Bapu Bazaar",
-   "lat": 24.577,
-   "lng": 73.696,
-   "hours": [
-    [
-     "10:30",
-     "22:30"
-    ]
-   ],
-   "diet": "veg",
-   "type": "Thali",
-   "meals": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 1,
-   "dish": "Unlimited Rajasthani thali, a local favourite.",
-   "photoDish": "Dal baati"
-  },
-  {
    "id": "savagegarden",
    "name": "Savage Garden",
    "area": "Gangaur Ghat",
@@ -244,27 +222,6 @@
    "photoDish": "Ker sangri"
   },
   {
-   "id": "cafeedelight",
-   "name": "Cafe Edelweiss",
-   "area": "Gangaur Ghat",
-   "lat": 24.58,
-   "lng": 73.6838,
-   "hours": [
-    [
-     "08:00",
-     "21:00"
-    ]
-   ],
-   "diet": "veg",
-   "type": "Cafe",
-   "meals": [
-    "breakfast",
-    "snack"
-   ],
-   "price": 2,
-   "dish": "Tiny bakery-cafe for cakes and coffee near the ghat."
-  },
-  {
    "id": "fatehsagarstalls",
    "name": "Fateh Sagar snack stalls",
    "area": "Fateh Sagar Lake",
@@ -283,6 +240,33 @@
    ],
    "price": 1,
    "dish": "Evening stalls for corn, chaat and kulhad tea by the lake."
+  },
+  {
+   "id": "thelittleprince",
+   "name": "The Little Prince",
+   "area": "Gangaur Ghat",
+   "lat": 24.5803,
+   "lng": 73.6835,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Relaxed rooftop on the lake for thalis, pastas and lassi.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Dal baati"
   }
  ],
  "photos": {
@@ -291,5 +275,253 @@
    "src": "https://commons.wikimedia.org/wiki/File:Dal_Dhokali.jpg",
    "file": "d-udaipur-2.jpg"
   }
- }
+ },
+ "food": {
+  "natrajlodge": null,
+  "natrajdining": null,
+  "cafeedelight": null,
+  "cafecoffeeday": null
+ },
+ "add_places": [
+  {
+   "id": "sajjangarhbiolog",
+   "name": "Sajjangarh Biological Park",
+   "cat": "nature",
+   "area": "Sajjangarh",
+   "lat": 24.593,
+   "lng": 73.644,
+   "open": "08:00",
+   "close": "17:30",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Wildlife park at the foot of the Monsoon Palace hill, with tigers, leopards and a lake.",
+   "tip": "Combine with the drive up to the Monsoon Palace.",
+   "fee": 50,
+   "gem": 1
+  },
+  {
+   "id": "doodhtalaigarden",
+   "name": "Doodh Talai Garden",
+   "cat": "nature",
+   "area": "Lake Pichola",
+   "lat": 24.576,
+   "lng": 73.682,
+   "open": "08:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Lakeside garden with the Karni Mata ropeway station and sunset views over Pichola.",
+   "tip": "Ride the ropeway up for the best view.",
+   "fee": 0
+  },
+  {
+   "id": "ambraighat",
+   "name": "Ambrai Ghat",
+   "cat": "nature",
+   "area": "Hanuman Ghat",
+   "lat": 24.5795,
+   "lng": 73.68,
+   "open": "06:00",
+   "close": "23:00",
+   "dur": 45,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The classic spot to watch City Palace light up across Lake Pichola.",
+   "tip": "Arrive just before sunset.",
+   "fee": 0
+  },
+  {
+   "id": "hathipolbazaar",
+   "name": "Hathi Pol Bazaar",
+   "cat": "markets",
+   "area": "Old City",
+   "lat": 24.582,
+   "lng": 73.69,
+   "open": "10:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old market for miniature paintings, leather and silver jewellery.",
+   "tip": "Watch painters at work in the small studios.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "neemachmatatempl",
+   "name": "Neemach Mata Temple",
+   "cat": "spiritual",
+   "area": "Dewali",
+   "lat": 24.597,
+   "lng": 73.672,
+   "open": "06:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop temple above Fateh Sagar reached by a steep paved path.",
+   "tip": "Climb early; carry water.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "kumbhalgarhfort",
+   "name": "Kumbhalgarh Fort",
+   "cat": "heritage",
+   "area": "Kumbhalgarh (85 km)",
+   "lat": 25.1528,
+   "lng": 73.587,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "UNESCO hill fort with the second-longest wall in the world, about 36 km around.",
+   "tip": "Stay for the evening light show.",
+   "fee": 40,
+   "gem": 1,
+   "steps": 1
+  },
+  {
+   "id": "ranakpurjaintemp",
+   "name": "Ranakpur Jain Temple",
+   "cat": "spiritual",
+   "area": "Ranakpur (90 km)",
+   "lat": 25.116,
+   "lng": 73.473,
+   "open": "12:00",
+   "close": "17:00",
+   "dur": 180,
+   "best": "afternoon",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Marble temple of 1,444 carved pillars, none of them alike.",
+   "tip": "Non-Jains can enter from noon; shoulders and knees covered.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "nathdwarashrinat",
+   "name": "Nathdwara Shrinathji Temple",
+   "cat": "spiritual",
+   "area": "Nathdwara (48 km)",
+   "lat": 24.938,
+   "lng": 73.822,
+   "open": "05:30",
+   "close": "21:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Famous Krishna temple, home of the Shrinathji idol and pichwai painting.",
+   "tip": "Darshan opens in short windows through the day.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "haldighati",
+   "name": "Haldighati",
+   "cat": "heritage",
+   "area": "Haldighati (40 km)",
+   "lat": 24.892,
+   "lng": 73.698,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 150,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Site of the 1576 battle with a museum on Maharana Pratap and his horse Chetak.",
+   "tip": "Visit in spring for the rose-water stalls.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chittorgarhfort",
+   "name": "Chittorgarh Fort",
+   "cat": "heritage",
+   "area": "Chittorgarh (115 km)",
+   "lat": 24.887,
+   "lng": 74.646,
+   "open": "09:30",
+   "close": "17:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "India's largest fort, with the Tower of Victory and Rani Padmini's palace.",
+   "tip": "A full day trip; hire a guide at the gate.",
+   "fee": 40,
+   "gem": 1,
+   "steps": 1
+  }
+ ]
 }

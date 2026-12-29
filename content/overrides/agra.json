@@ -180,6 +180,119 @@
    ],
    "price": 1,
    "dish": "Cafe run by acid-attack survivors; pay what you wish."
+  },
+  {
+   "id": "peshawriitcmugha",
+   "name": "Peshawri, ITC Mughal",
+   "area": "Fatehabad Road",
+   "lat": 27.1617,
+   "lng": 78.0446,
+   "hours": [
+    [
+     "19:00",
+     "23:45"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Famous tandoor kitchen: dal bukhara, kebabs and naan baked in clay ovens.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Tandoori chicken"
+  },
+  {
+   "id": "rambabuparathewa",
+   "name": "Ram Babu Parathe Wale",
+   "area": "Belanganj",
+   "lat": 27.196,
+   "lng": 78.0105,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old Agra name for crisp stuffed parathas with aloo sabzi and chutney."
+  },
+  {
+   "id": "shankaravegis",
+   "name": "Shankara Vegis",
+   "area": "Taj Ganj",
+   "lat": 27.1672,
+   "lng": 78.0435,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Small rooftop near the Taj east gate for vegetarian thalis and lassi."
+  },
+  {
+   "id": "lakshmivilas",
+   "name": "Lakshmi Vilas",
+   "area": "Taj Road, Sadar",
+   "lat": 27.1585,
+   "lng": 78.0145,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Long-running South Indian place for dosa, idli and filter coffee."
+  },
+  {
+   "id": "sadarbazaarchaat",
+   "name": "Sadar Bazaar chaat stalls",
+   "area": "Sadar Bazaar",
+   "lat": 27.1595,
+   "lng": 78.015,
+   "hours": [
+    [
+     "16:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Evening stalls for aloo tikki, gol gappe, kachori and kulfi.",
+   "photoDish": "Kachori"
   }
  ],
  "photos": {
