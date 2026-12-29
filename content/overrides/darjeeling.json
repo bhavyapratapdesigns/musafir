@@ -141,6 +141,371 @@
     "chicken",
     "mutton"
    ]
+  },
+  {
+   "id": "sonamskitchen",
+   "name": "Sonam's Kitchen",
+   "area": "Dr Zakir Hussain Road",
+   "lat": 27.043,
+   "lng": 88.266,
+   "hours": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Tiny breakfast spot for pancakes, eggs and Darjeeling tea.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "dekevas",
+   "name": "Dekevas",
+   "area": "Chowrasta",
+   "lat": 27.0412,
+   "lng": 88.2648,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old Tibetan restaurant for momos and thukpa.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Thukpa"
+  },
+  {
+   "id": "lunarrestaurant",
+   "name": "Lunar Restaurant",
+   "area": "Gandhi Road",
+   "lat": 27.04,
+   "lng": 88.263,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Pure-veg restaurant with valley views."
+  },
+  {
+   "id": "joeyspub",
+   "name": "Joey's Pub",
+   "area": "Gandhi Road",
+   "lat": 27.0395,
+   "lng": 88.2635,
+   "hours": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Cosy British-style pub with snacks and a fireplace.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "gattyscafe",
+   "name": "Gatty's Cafe",
+   "area": "Dr Zakir Hussain Road",
+   "lat": 27.0425,
+   "lng": 88.2665,
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Backpacker cafe for coffee, sandwiches and music nights.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "chowrastamomosta",
+   "name": "Chowrasta momo stalls",
+   "area": "Chowrasta",
+   "lat": 27.041,
+   "lng": 88.265,
+   "hours": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Hot momos and laphing from carts around the square.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Momo"
+  },
+  {
+   "id": "chowkbazaarselro",
+   "name": "Chowk Bazaar sel roti stalls",
+   "area": "Chowk Bazaar",
+   "lat": 27.045,
+   "lng": 88.263,
+   "hours": [
+    [
+     "07:00",
+     "12:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Ring-shaped sweet rice bread with alu dum, a Nepali breakfast.",
+   "photoDish": "Sel roti"
+  }
+ ],
+ "food": {
+  "goldentipsteac": null,
+  "nathmullsteaco": null
+ },
+ "add_places": [
+  {
+   "id": "tigerhill",
+   "name": "Tiger Hill",
+   "cat": "nature",
+   "area": "Tiger Hill (11 km)",
+   "lat": 26.995,
+   "lng": 88.286,
+   "open": "04:00",
+   "close": "08:00",
+   "dur": 180,
+   "best": "sunrise",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The famous sunrise point where Kanchenjunga turns pink, with Everest on a clear day.",
+   "tip": "Leave by 4 am and book the viewing gallery.",
+   "fee": 40,
+   "steps": 1
+  },
+  {
+   "id": "darjeelinghimala",
+   "name": "Darjeeling Himalayan Railway joyride",
+   "cat": "experiences",
+   "area": "Darjeeling Station",
+   "lat": 27.037,
+   "lng": 88.263,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "UNESCO toy train ride to Ghum and back, looping round Batasia.",
+   "tip": "Book the steam joyride in advance.",
+   "fee": 1500
+  },
+  {
+   "id": "himalayanmountai",
+   "name": "Himalayan Mountaineering Institute",
+   "cat": "art",
+   "area": "Jawahar Parbat",
+   "lat": 27.057,
+   "lng": 88.255,
+   "open": "09:00",
+   "close": "16:30",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Founded by Tenzing Norgay, with an Everest museum; entry is with the zoo ticket.",
+   "tip": "Closed on Thursdays.",
+   "fee": 0
+  },
+  {
+   "id": "happyvalleyteaes",
+   "name": "Happy Valley Tea Estate",
+   "cat": "experiences",
+   "area": "Lebong Cart Road",
+   "lat": 27.06,
+   "lng": 88.26,
+   "open": "08:00",
+   "close": "16:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of the oldest tea gardens, with factory tours and tastings.",
+   "tip": "Closed on Sundays and Mondays.",
+   "fee": 100
+  },
+  {
+   "id": "chowrasta",
+   "name": "Chowrasta",
+   "cat": "markets",
+   "area": "Mall",
+   "lat": 27.041,
+   "lng": 88.265,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 45,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The open square at the top of the Mall, Darjeeling's living room.",
+   "tip": "Ride a pony or sit with tea and watch the town.",
+   "fee": 0
+  },
+  {
+   "id": "senchallake",
+   "name": "Senchal Lake",
+   "cat": "nature",
+   "area": "Senchal (10 km)",
+   "lat": 27.005,
+   "lng": 88.276,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Misty reservoir in a wildlife sanctuary near Tiger Hill.",
+   "tip": "Stop on the way back from sunrise.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "mirik",
+   "name": "Mirik",
+   "cat": "nature",
+   "area": "Mirik (49 km)",
+   "lat": 26.888,
+   "lng": 88.188,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 360,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Lake town among tea gardens and orange orchards.",
+   "tip": "Boat on Sumendu Lake and walk the bridge.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "tenzingrock",
+   "name": "Tenzing Rock",
+   "cat": "experiences",
+   "area": "Lebong Cart Road",
+   "lat": 27.048,
+   "lng": 88.26,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Giant boulder where Tenzing Norgay trained; climbers practise here.",
+   "tip": "Try a short rock-climbing session.",
+   "fee": 0,
+   "gem": 1
   }
  ]
 }

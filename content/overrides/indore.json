@@ -2,7 +2,8 @@
  "places": {
   "abhayprashalin": null,
   "regionalpark": null,
-  "sapnasangeetar": null
+  "sapnasangeetar": null,
+  "chhatris": null
  },
  "add_places": [
   {
@@ -193,6 +194,406 @@
    "tip": "Closed on Mondays; good with children.",
    "fee": 30,
    "gem": 1
+  },
+  {
+   "id": "mandu",
+   "name": "Mandu",
+   "cat": "heritage",
+   "area": "Mandu (95 km)",
+   "lat": 22.355,
+   "lng": 75.396,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 360,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop ruins of a Malwa sultanate: Jahaz Mahal, Hindola Mahal and Rani Roopmati's pavilion.",
+   "tip": "Best just after the monsoon when the plateau turns green.",
+   "fee": 40,
+   "gem": 1
+  },
+  {
+   "id": "maheshwarfortand",
+   "name": "Maheshwar Fort and Ghats",
+   "cat": "heritage",
+   "area": "Maheshwar (91 km)",
+   "lat": 22.176,
+   "lng": 75.586,
+   "open": "07:00",
+   "close": "19:00",
+   "dur": 300,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Ahilyabai Holkar's riverside fort on the Narmada, home of Maheshwari handloom.",
+   "tip": "Take a boat at sunset and visit the weavers.",
+   "fee": 0,
+   "gem": 1,
+   "steps": 1
+  },
+  {
+   "id": "omkareshwartempl",
+   "name": "Omkareshwar Temple",
+   "cat": "spiritual",
+   "area": "Omkareshwar (78 km)",
+   "lat": 22.245,
+   "lng": 76.151,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Jyotirlinga temple on an island in the Narmada shaped like the sacred Om.",
+   "tip": "Cross the hanging bridge early to beat the queues.",
+   "fee": 0
+  },
+  {
+   "id": "mahakaleshwartem",
+   "name": "Mahakaleshwar Temple, Ujjain",
+   "cat": "spiritual",
+   "area": "Ujjain (55 km)",
+   "lat": 23.1828,
+   "lng": 75.7682,
+   "open": "04:00",
+   "close": "23:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of the twelve Jyotirlingas, famous for its dawn Bhasma Aarti.",
+   "tip": "Book the Bhasma Aarti online days ahead.",
+   "fee": 0
+  },
+  {
+   "id": "bijasanmatatempl",
+   "name": "Bijasan Mata Temple",
+   "cat": "spiritual",
+   "area": "Airport Road",
+   "lat": 22.722,
+   "lng": 75.81,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 45,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hilltop goddess temple with wide views over the city.",
+   "tip": "Lovely at dusk; busy during Navratri.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "meghdootgarden",
+   "name": "Meghdoot Garden",
+   "cat": "nature",
+   "area": "Vijay Nagar",
+   "lat": 22.747,
+   "lng": 75.893,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Large city garden with fountains and lawns, a favourite evening walk.",
+   "tip": "The musical fountain runs after sunset.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "gurudwaraimlisah",
+   "name": "Gurudwara Imli Sahib",
+   "cat": "spiritual",
+   "area": "Imli Bazaar",
+   "lat": 22.714,
+   "lng": 75.856,
+   "open": "04:00",
+   "close": "22:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Historic gurudwara where Guru Nanak is said to have rested under a tamarind tree.",
+   "tip": "Langar is served all day.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "choraldam",
+   "name": "Choral Dam",
+   "cat": "nature",
+   "area": "Choral (40 km)",
+   "lat": 22.43,
+   "lng": 75.85,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Forest-ringed reservoir popular for picnics and monsoon drives.",
+   "tip": "Go after the rains for the greenery.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "nehrupark",
+   "name": "Nehru Park",
+   "cat": "nature",
+   "area": "Bhawarkuan",
+   "lat": 22.703,
+   "lng": 75.867,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 45,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old city park with a toy train and play areas.",
+   "tip": "Good with children in the evening.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "sukhniwaspalace",
+   "name": "Sukhniwas Palace",
+   "cat": "heritage",
+   "area": "Rau (12 km)",
+   "lat": 22.642,
+   "lng": 75.827,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Holkar-era palace on the banks of a lake, quiet and rarely crowded.",
+   "tip": "Pair it with a drive to Patalpani.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "pitruparvat",
+   "name": "Pitru Parvat",
+   "cat": "spiritual",
+   "area": "Dhar Road",
+   "lat": 22.708,
+   "lng": 75.8,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Hill planted with trees in memory of ancestors, topped by a giant Hanuman statue.",
+   "tip": "Climb for sunset over the city.",
+   "fee": 0,
+   "gem": 1
+  }
+ ],
+ "food": {
+  "citycentre": null
+ },
+ "add_food": [
+  {
+   "id": "johnyhotdog",
+   "name": "Johny Hot Dog",
+   "area": "Chappan Dukan",
+   "lat": 22.7243,
+   "lng": 75.884,
+   "hours": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Famous egg and mutton \"hot dogs\" from a small counter at Chappan Dukan.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "vijaychaathouse",
+   "name": "Vijay Chaat House",
+   "area": "Chappan Dukan",
+   "lat": 22.724,
+   "lng": 75.8845,
+   "hours": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Crisp khopra patties and poha, an Indore staple.",
+   "photoDish": "Poha"
+  },
+  {
+   "id": "joshidahivadahou",
+   "name": "Joshi Dahi Vada House",
+   "area": "Sarafa Bazaar",
+   "lat": 22.718,
+   "lng": 75.857,
+   "hours": [
+    [
+     "10:00",
+     "00:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Dahi vada tossed in the air with a showman's flourish.",
+   "photoDish": "Dahi vada"
+  },
+  {
+   "id": "nagorikishikanji",
+   "name": "Nagori ki Shikanji",
+   "area": "Kothari Market",
+   "lat": 22.719,
+   "lng": 75.864,
+   "hours": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Thick, nutty shikanji that is more dessert than drink.",
+   "photoDish": "Shikanji"
+  },
+  {
+   "id": "rajwadapohastall",
+   "name": "Rajwada poha stalls",
+   "area": "Rajwada",
+   "lat": 22.718,
+   "lng": 75.855,
+   "hours": [
+    [
+     "06:30",
+     "11:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Morning poha with jalebi and sev around the old palace.",
+   "photoDish": "Jalebi"
+  },
+  {
+   "id": "madhuramsweets",
+   "name": "Madhuram Sweets",
+   "area": "Vijay Nagar",
+   "lat": 22.752,
+   "lng": 75.893,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Popular Indore chain for sweets, namkeen and chaat.",
+   "photoDish": "Kachori"
   }
  ]
 }

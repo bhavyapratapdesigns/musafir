@@ -129,6 +129,200 @@
    ],
    "price": 2,
    "dish": "Organic garden cafe that supports a children's home."
+  },
+  {
+   "id": "freedomcafe",
+   "name": "Freedom Cafe",
+   "area": "Lakshman Jhula",
+   "lat": 30.1262,
+   "lng": 78.33,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Cafe with river views and a long global menu."
+  },
+  {
+   "id": "pyramidcafe",
+   "name": "Pyramid Cafe",
+   "area": "Tapovan",
+   "lat": 30.132,
+   "lng": 78.324,
+   "hours": [
+    [
+     "08:00",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Pyramid-shaped huts in a garden, known for healthy bowls."
+  },
+  {
+   "id": "thesittingelepha",
+   "name": "The Sitting Elephant",
+   "area": "Tapovan",
+   "lat": 30.131,
+   "lng": 78.326,
+   "hours": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Rooftop restaurant with hill views and Indian and global food."
+  },
+  {
+   "id": "tavasya",
+   "name": "Tavasya",
+   "area": "Tapovan",
+   "lat": 30.13,
+   "lng": 78.327,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Riverside cafe for wood-fired pizza and coffee."
+  },
+  {
+   "id": "the60scafe",
+   "name": "The 60's Cafe",
+   "area": "Tapovan",
+   "lat": 30.1315,
+   "lng": 78.3255,
+   "hours": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Hippie-era themed cafe near the Beatles Ashram trail."
+  },
+  {
+   "id": "devrajcoffeecorn",
+   "name": "Devraj Coffee Corner",
+   "area": "Lakshman Jhula",
+   "lat": 30.1255,
+   "lng": 78.3305,
+   "hours": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Old bakery-cafe by the bridge for apple pie and coffee."
+  },
+  {
+   "id": "pumpernickelgerm",
+   "name": "Pumpernickel German Bakery",
+   "area": "Lakshman Jhula",
+   "lat": 30.1265,
+   "lng": 78.3295,
+   "hours": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Long-running bakery for brown bread, croissants and breakfasts."
+  },
+  {
+   "id": "ramjhulachaatsta",
+   "name": "Ram Jhula chaat stalls",
+   "area": "Ram Jhula",
+   "lat": 30.1238,
+   "lng": 78.316,
+   "hours": [
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Aloo tikki, gol gappe and samosa near the bridge.",
+   "photoDish": "Aloo tikki"
+  },
+  {
+   "id": "trivenighatsweet",
+   "name": "Triveni Ghat sweet stalls",
+   "area": "Triveni Ghat",
+   "lat": 30.103,
+   "lng": 78.297,
+   "hours": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Hot jalebi and kachori around the ghat before and after the aarti.",
+   "photoDish": "Jalebi"
   }
  ],
  "places": {
@@ -399,6 +593,248 @@
    "tip": "Visit before crossing the bridge in the morning.",
    "fee": 0,
    "gem": 1
+  },
+  {
+   "id": "bungeejumpingmoh",
+   "name": "Bungee jumping, Mohan Chatti",
+   "cat": "experiences",
+   "area": "Mohan Chatti (25 km)",
+   "lat": 30.168,
+   "lng": 78.417,
+   "open": "08:00",
+   "close": "16:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 3,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "India's highest fixed-platform bungee, 83 metres over a forest gorge.",
+   "tip": "Book online; weight limits apply.",
+   "fee": 3700
+  },
+  {
+   "id": "garudchattiwater",
+   "name": "Garud Chatti Waterfall",
+   "cat": "nature",
+   "area": "Neelkanth Road",
+   "lat": 30.14,
+   "lng": 78.35,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Short forest walk to a tiered waterfall on the Neelkanth road.",
+   "tip": "Wear shoes with grip.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "patnawaterfall",
+   "name": "Patna Waterfall",
+   "cat": "nature",
+   "area": "Neelkanth Road",
+   "lat": 30.145,
+   "lng": 78.36,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet waterfall with limestone caves on the way.",
+   "tip": "Pair it with Garud Chatti.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "sivanandaashram",
+   "name": "Sivananda Ashram",
+   "cat": "spiritual",
+   "area": "Muni Ki Reti",
+   "lat": 30.121,
+   "lng": 78.305,
+   "open": "05:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The Divine Life Society's riverside ashram, open for satsang and meditation.",
+   "tip": "Join the evening satsang.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "shivpuririversid",
+   "name": "Shivpuri riverside camping",
+   "cat": "experiences",
+   "area": "Shivpuri (16 km)",
+   "lat": 30.143,
+   "lng": 78.388,
+   "open": "14:00",
+   "close": "11:00",
+   "dur": 720,
+   "best": "evening",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Tented camps on white-sand beaches, with bonfires and rafting the next morning.",
+   "tip": "Choose a camp with a licence and river access.",
+   "fee": 1500
+  },
+  {
+   "id": "harkipauriaartih",
+   "name": "Har Ki Pauri aarti, Haridwar",
+   "cat": "spiritual",
+   "area": "Haridwar (25 km)",
+   "lat": 29.956,
+   "lng": 78.171,
+   "open": "17:30",
+   "close": "19:30",
+   "dur": 180,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The great evening Ganga aarti at Haridwar, with thousands of floating lamps.",
+   "tip": "Reach by 5 pm for a spot on the steps.",
+   "fee": 0
+  },
+  {
+   "id": "yogaclassatanash",
+   "name": "Yoga class at an ashram",
+   "cat": "experiences",
+   "area": "Tapovan",
+   "lat": 30.13,
+   "lng": 78.325,
+   "open": "06:00",
+   "close": "08:00",
+   "dur": 90,
+   "best": "sunrise",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Drop-in morning yoga in the town that calls itself the yoga capital of the world.",
+   "tip": "Many ashrams take drop-ins; ask the day before.",
+   "fee": 500
+  },
+  {
+   "id": "ramjhulamarket",
+   "name": "Ram Jhula market",
+   "cat": "markets",
+   "area": "Swarg Ashram",
+   "lat": 30.1235,
+   "lng": 78.3165,
+   "open": "08:00",
+   "close": "21:00",
+   "dur": 60,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Lanes of rudraksha beads, books, Ayurveda and woollens by the bridge.",
+   "tip": "Bargain gently.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "kaudiyala",
+   "name": "Kaudiyala",
+   "cat": "nature",
+   "area": "Kaudiyala (36 km)",
+   "lat": 30.075,
+   "lng": 78.5,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 240,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Starting point for the longest rafting runs, with forested gorges.",
+   "tip": "Combine with rafting down to Rishikesh.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "jhilmilgufa",
+   "name": "Jhilmil Gufa",
+   "cat": "spiritual",
+   "area": "Neelkanth (30 km)",
+   "lat": 30.082,
+   "lng": 78.342,
+   "open": "06:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Cave shrine in the forest beyond Neelkanth Mahadev.",
+   "tip": "A short trek from the Neelkanth road.",
+   "fee": 0,
+   "gem": 1
   }
- ]
+ ],
+ "food": {
+  "chotiwalasasli": null,
+  "chotiwalas": null,
+  "littlebuddha": null,
+  "dosaplaza": null
+ }
 }

@@ -308,6 +308,122 @@
    "price": 1,
    "dish": "Morning poha with jalebi, Bhopal's breakfast.",
    "photoDish": "Jalebi"
+  },
+  {
+   "id": "peergatekebabsta",
+   "name": "Peer Gate kebab stalls",
+   "area": "Peer Gate",
+   "lat": 23.26,
+   "lng": 77.401,
+   "hours": [
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Street food",
+   "meals": [
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Evening seekh and boti kebabs grilled on charcoal in the old city.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Seekh kebab"
+  },
+  {
+   "id": "chowksheermalbak",
+   "name": "Chowk sheermal bakeries",
+   "area": "Chowk Bazaar",
+   "lat": 23.263,
+   "lng": 77.4,
+   "hours": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Snacks & sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Saffron sheermal and bakarkhani straight from old tandoors."
+  },
+  {
+   "id": "newmarketchaatst",
+   "name": "New Market chaat stalls",
+   "area": "New Market",
+   "lat": 23.233,
+   "lng": 77.4,
+   "hours": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Pani puri, chaat and kulfi in Bhopal's busiest market.",
+   "photoDish": "Kulfi"
+  },
+  {
+   "id": "bhopalhaatfoodst",
+   "name": "Bhopal Haat food stalls",
+   "area": "Bhopal Haat",
+   "lat": 23.237,
+   "lng": 77.427,
+   "hours": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "snack",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Regional food stalls that change with each craft fair.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "upperlakecafes",
+   "name": "Upper Lake cafes",
+   "area": "VIP Road",
+   "lat": 23.264,
+   "lng": 77.387,
+   "hours": [
+    [
+     "16:00",
+     "23:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "snack",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Lake-facing cafes and kiosks along VIP Road, busy at sunset.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
   }
  ],
  "photos": {
@@ -329,5 +445,294 @@
  },
  "food": {
   "manohardairyan": null
- }
+ },
+ "places": {
+  "unioncarbidech": null,
+  "laxminarayante": null
+ },
+ "add_places": [
+  {
+   "id": "goharmahal",
+   "name": "Gohar Mahal",
+   "cat": "heritage",
+   "area": "Upper Lake",
+   "lat": 23.261,
+   "lng": 77.396,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "19th-century palace of Bhopal's first woman ruler, mixing Hindu and Mughal styles.",
+   "tip": "Look for craft fairs held in its courtyard.",
+   "fee": 0
+  },
+  {
+   "id": "sadarmanzil",
+   "name": "Sadar Manzil",
+   "cat": "heritage",
+   "area": "Old City",
+   "lat": 23.262,
+   "lng": 77.398,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Red-fronted palace once used as the Nawabs' public hall, now a museum.",
+   "tip": "Combine with Gohar Mahal next door.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "shaukatmahal",
+   "name": "Shaukat Mahal",
+   "cat": "heritage",
+   "area": "Chowk",
+   "lat": 23.2625,
+   "lng": 77.3985,
+   "open": "09:00",
+   "close": "18:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Odd and lovely mix of Gothic and Mughal styles at the entrance to the walled city.",
+   "tip": "See it from the street; it is not open inside.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "bhimbetkarockshe",
+   "name": "Bhimbetka rock shelters",
+   "cat": "heritage",
+   "area": "Bhimbetka (45 km)",
+   "lat": 22.937,
+   "lng": 77.612,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "UNESCO site of cave paintings up to 10,000 years old.",
+   "tip": "Go early; there is little shade.",
+   "fee": 25
+  },
+  {
+   "id": "sanchistupa",
+   "name": "Sanchi Stupa",
+   "cat": "heritage",
+   "area": "Sanchi (46 km)",
+   "lat": 23.479,
+   "lng": 77.74,
+   "open": "06:30",
+   "close": "18:30",
+   "dur": 180,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "The great Buddhist stupa built by Ashoka, with finely carved gateways.",
+   "tip": "Visit the site museum before the stupa.",
+   "fee": 40
+  },
+  {
+   "id": "kerwadam",
+   "name": "Kerwa Dam",
+   "cat": "nature",
+   "area": "Kerwa (15 km)",
+   "lat": 23.16,
+   "lng": 77.35,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 120,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Forested dam and reservoir popular for picnics in the monsoon.",
+   "tip": "Go after the rains.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "boatclubupperlak",
+   "name": "Boat Club, Upper Lake",
+   "cat": "experiences",
+   "area": "Shymala Hills",
+   "lat": 23.251,
+   "lng": 77.378,
+   "open": "09:00",
+   "close": "20:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Boating and water sports on Bhopal's big lake.",
+   "tip": "Take a shikara ride at sunset.",
+   "fee": 100
+  },
+  {
+   "id": "manuabhankitekri",
+   "name": "Manua Bhan ki Tekri",
+   "cat": "spiritual",
+   "area": "Lalghati",
+   "lat": 23.29,
+   "lng": 77.36,
+   "open": "06:00",
+   "close": "19:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Jain hilltop temple reached by ropeway, with city-wide views.",
+   "tip": "Ride up for sunset.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "birlamuseum",
+   "name": "Birla Museum",
+   "cat": "art",
+   "area": "Arera Hills",
+   "lat": 23.231,
+   "lng": 77.414,
+   "open": "09:00",
+   "close": "17:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Sculptures and artefacts from across Madhya Pradesh, beside the Lakshmi Narayan Temple.",
+   "tip": "Closed on Mondays.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "rajabhojstatue",
+   "name": "Raja Bhoj Statue",
+   "cat": "heritage",
+   "area": "Upper Lake",
+   "lat": 23.254,
+   "lng": 77.391,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 20,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Tall statue of the 11th-century king who founded the lake, standing in the water.",
+   "tip": "Lit up at night.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chowkbazaar",
+   "name": "Chowk Bazaar",
+   "cat": "markets",
+   "area": "Old City",
+   "lat": 23.263,
+   "lng": 77.4,
+   "open": "10:00",
+   "close": "21:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Old market of zari bags, silver, sheermal and attar.",
+   "tip": "Look for Bhopali batuas (beaded purses).",
+   "fee": 0
+  },
+  {
+   "id": "gufamandir",
+   "name": "Gufa Mandir",
+   "cat": "spiritual",
+   "area": "Lalghati",
+   "lat": 23.285,
+   "lng": 77.365,
+   "open": "05:00",
+   "close": "21:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Cave temple of Shiva on a small hill.",
+   "tip": "Quiet early in the morning.",
+   "fee": 0,
+   "gem": 1
+  }
+ ]
 }

@@ -230,6 +230,125 @@
     "mutton"
    ],
    "photoDish": "Momo"
+  },
+  {
+   "id": "wildflowerhallre",
+   "name": "Wildflower Hall restaurant",
+   "area": "Mashobra (13 km)",
+   "lat": 31.118,
+   "lng": 77.254,
+   "hours": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "diet": "both",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 3,
+   "dish": "Fine dining at the Oberoi's forest palace hotel in Mashobra.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "cafesol",
+   "name": "Cafe Sol",
+   "area": "Mall Road",
+   "lat": 31.104,
+   "lng": 77.1725,
+   "hours": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Cafe",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Cafe at Hotel Combermere on the Mall, popular for coffee and sizzlers.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ]
+  },
+  {
+   "id": "lowerbazaarchana",
+   "name": "Lower Bazaar chana-bhatura stalls",
+   "area": "Lower Bazaar",
+   "lat": 31.103,
+   "lng": 77.172,
+   "hours": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "price": 1,
+   "dish": "Chole bhature and chana kulcha in the busy bazaar below the Mall.",
+   "photoDish": "Chana masala"
+  },
+  {
+   "id": "ridgemomostalls",
+   "name": "Ridge momo stalls",
+   "area": "The Ridge",
+   "lat": 31.105,
+   "lng": 77.175,
+   "hours": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "diet": "both",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Steamed and fried momos with fiery chutney, perfect in the cold.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Momo"
+  },
+  {
+   "id": "lakkarbazaarsnac",
+   "name": "Lakkar Bazaar snack stalls",
+   "area": "Lakkar Bazaar",
+   "lat": 31.1062,
+   "lng": 77.1772,
+   "hours": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Hot kachori, softy ice cream and chai near the wooden-craft shops.",
+   "photoDish": "Kachori"
   }
  ],
  "places": {
@@ -375,6 +494,243 @@
    ],
    "desc": "Kali temple built in 1845 by Bengali settlers, above Scandal Point.",
    "tip": "Lovely morning view of the valley.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "mallroad",
+   "name": "Mall Road",
+   "cat": "markets",
+   "area": "Mall Road",
+   "lat": 31.1043,
+   "lng": 77.1735,
+   "open": "09:00",
+   "close": "22:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Shimla's car-free main street of colonial buildings, cafes and shops.",
+   "tip": "The evening stroll is the best part of a Shimla day.",
+   "fee": 0
+  },
+  {
+   "id": "lakkarbazaar",
+   "name": "Lakkar Bazaar",
+   "cat": "markets",
+   "area": "Lakkar Bazaar",
+   "lat": 31.106,
+   "lng": 77.1775,
+   "open": "10:00",
+   "close": "20:30",
+   "dur": 60,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Market of wooden crafts, walking sticks and woollens just off the Ridge.",
+   "tip": "Pick up a carved walking stick.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "kalkashimlatoytr",
+   "name": "Kalka-Shimla toy train",
+   "cat": "experiences",
+   "area": "Shimla Railway Station",
+   "lat": 31.1,
+   "lng": 77.163,
+   "open": "06:00",
+   "close": "18:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "UNESCO mountain railway through 102 tunnels and over 800 bridges.",
+   "tip": "Book seats on the right side going down for views.",
+   "fee": 500
+  },
+  {
+   "id": "jakhooropeway",
+   "name": "Jakhoo Ropeway",
+   "cat": "experiences",
+   "area": "Ridge to Jakhoo",
+   "lat": 31.104,
+   "lng": 77.183,
+   "open": "09:30",
+   "close": "18:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Cable car up to Jakhoo Temple, skipping the steep climb.",
+   "tip": "Hold on to your glasses; the monkeys are bold.",
+   "fee": 500
+  },
+  {
+   "id": "himalayanbirdpar",
+   "name": "Himalayan Bird Park",
+   "cat": "nature",
+   "area": "Summer Hill Road",
+   "lat": 31.103,
+   "lng": 77.142,
+   "open": "10:00",
+   "close": "17:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Small aviary with pheasants including the monal, Himachal's state bird.",
+   "tip": "Near the Viceregal Lodge.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "glenforestwalk",
+   "name": "Glen forest walk",
+   "cat": "nature",
+   "area": "The Glen",
+   "lat": 31.108,
+   "lng": 77.134,
+   "open": "08:00",
+   "close": "17:00",
+   "dur": 120,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Shady deodar forest walk down to a stream below Annandale.",
+   "tip": "Wear trainers; the path is steep.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "greenvalleyviewp",
+   "name": "Green Valley viewpoint",
+   "cat": "nature",
+   "area": "Kufri Road",
+   "lat": 31.099,
+   "lng": 77.23,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Roadside view over a deep valley of pines on the way to Kufri.",
+   "tip": "Stop for photos on the drive.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "fagu",
+   "name": "Fagu",
+   "cat": "nature",
+   "area": "Fagu (22 km)",
+   "lat": 31.07,
+   "lng": 77.28,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 180,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Quiet hilltop of apple orchards and potato fields, often in the clouds.",
+   "tip": "Best on a clear morning.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "hatupeak",
+   "name": "Hatu Peak",
+   "cat": "nature",
+   "area": "Narkanda (65 km)",
+   "lat": 31.281,
+   "lng": 77.457,
+   "open": "07:00",
+   "close": "17:00",
+   "dur": 300,
+   "best": "morning",
+   "price": 2,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "High peak above Narkanda with an old wooden temple and Himalayan views.",
+   "tip": "Snow from December to February.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "tattapanihotspri",
+   "name": "Tattapani hot springs",
+   "cat": "nature",
+   "area": "Tattapani (51 km)",
+   "lat": 31.25,
+   "lng": 77.09,
+   "open": "07:00",
+   "close": "18:00",
+   "dur": 240,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Natural sulphur springs on the Sutlej river bank.",
+   "tip": "Combine with river rafting in season.",
    "fee": 0,
    "gem": 1
   }

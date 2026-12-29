@@ -115,6 +115,419 @@
    ],
    "price": 1,
    "dish": "Tea with bun-makhan and samosa, a morning ritual."
+  },
+  {
+   "id": "wahidbiryani",
+   "name": "Wahid Biryani",
+   "area": "Aminabad",
+   "lat": 26.847,
+   "lng": 80.929,
+   "hours": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Old shop for Awadhi mutton biryani and korma.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Biryani"
+  },
+  {
+   "id": "mubeens",
+   "name": "Mubeen's",
+   "area": "Chowk",
+   "lat": 26.87,
+   "lng": 80.912,
+   "hours": [
+    [
+     "07:00",
+     "00:00"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Chowk favourite for nihari, kebabs and sheermal.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Nihari"
+  },
+  {
+   "id": "rattilalskhasta",
+   "name": "Ratti Lal's Khasta",
+   "area": "Aminabad",
+   "lat": 26.8475,
+   "lng": 80.931,
+   "hours": [
+    [
+     "07:00",
+     "12:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Street food",
+   "meals": [
+    "breakfast"
+   ],
+   "price": 1,
+   "dish": "Crisp khasta kachori with aloo, a Lucknow breakfast since decades."
+  },
+  {
+   "id": "chhappanbhog",
+   "name": "Chhappan Bhog",
+   "area": "Sadar",
+   "lat": 26.832,
+   "lng": 80.942,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Sweets",
+   "meals": [
+    "snack"
+   ],
+   "price": 1,
+   "dish": "Big sweet shop known for malai gilori and seasonal makhan malai.",
+   "photoDish": "Makhan malai"
+  },
+  {
+   "id": "motimahalrestaur",
+   "name": "Moti Mahal Restaurant",
+   "area": "Hazratganj",
+   "lat": 26.8505,
+   "lng": 80.9455,
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "diet": "veg",
+   "type": "Restaurant",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "price": 1,
+   "dish": "Vegetarian Hazratganj landmark for chole bhature and sweets."
+  },
+  {
+   "id": "naushijaan",
+   "name": "Naushijaan",
+   "area": "Kapoorthala",
+   "lat": 26.88,
+   "lng": 80.942,
+   "hours": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "diet": "nonveg",
+   "type": "Restaurant",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2,
+   "dish": "Awadhi restaurant for galouti, kakori kebabs and biryani.",
+   "nv": [
+    "chicken",
+    "mutton"
+   ],
+   "photoDish": "Galouti kebab"
+  }
+ ],
+ "places": {
+  "ekanacricketst": null,
+  "kdsinghbabusta": null
+ },
+ "food": {
+  "dastarkhwantul": null,
+  "lalbagh": null
+ },
+ "add_places": [
+  {
+   "id": "hazratganj",
+   "name": "Hazratganj",
+   "cat": "markets",
+   "area": "Hazratganj",
+   "lat": 26.85,
+   "lng": 80.946,
+   "open": "10:00",
+   "close": "22:00",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Lucknow's Victorian-era shopping street; \"ganjing\" means strolling here in the evening.",
+   "tip": "Try basket chaat at Royal Cafe.",
+   "fee": 0
+  },
+  {
+   "id": "aminabadmarket",
+   "name": "Aminabad Market",
+   "cat": "markets",
+   "area": "Aminabad",
+   "lat": 26.848,
+   "lng": 80.93,
+   "open": "11:00",
+   "close": "21:30",
+   "dur": 90,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Crowded old market for chikankari, bangles and kebabs.",
+   "tip": "Shop for chikan kurtas here.",
+   "fee": 0
+  },
+  {
+   "id": "chowkheritagewal",
+   "name": "Chowk heritage walk",
+   "cat": "experiences",
+   "area": "Chowk",
+   "lat": 26.869,
+   "lng": 80.91,
+   "open": "07:00",
+   "close": "10:00",
+   "dur": 150,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Morning walk through old Lucknow: Akbari Gate, chikan workshops, nihari and kachori.",
+   "tip": "Start at sunrise before the crowds.",
+   "fee": 0
+  },
+  {
+   "id": "gomtiriverfrontp",
+   "name": "Gomti Riverfront Park",
+   "cat": "nature",
+   "area": "Gomti Nagar",
+   "lat": 26.862,
+   "lng": 80.965,
+   "open": "05:00",
+   "close": "22:00",
+   "dur": 60,
+   "best": "sunset",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Long riverside promenade with fountains and lawns.",
+   "tip": "Best at sunset and after dark.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "lucknowzoo",
+   "name": "Lucknow Zoo",
+   "cat": "nature",
+   "area": "Hazratganj",
+   "lat": 26.842,
+   "lng": 80.954,
+   "open": "08:30",
+   "close": "17:30",
+   "dur": 150,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "One of India's oldest zoos, with a museum and toy train.",
+   "tip": "Closed on Mondays.",
+   "fee": 80,
+   "gem": 1
+  },
+  {
+   "id": "statemuseumluckn",
+   "name": "State Museum Lucknow",
+   "cat": "art",
+   "area": "Zoo campus",
+   "lat": 26.841,
+   "lng": 80.952,
+   "open": "10:30",
+   "close": "16:30",
+   "dur": 90,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Sculptures, coins and an Egyptian mummy inside the zoo grounds.",
+   "tip": "Closed on Mondays.",
+   "fee": 10,
+   "gem": 1
+  },
+  {
+   "id": "kaiserbaghpalace",
+   "name": "Kaiserbagh Palace",
+   "cat": "heritage",
+   "area": "Kaiserbagh",
+   "lat": 26.857,
+   "lng": 80.93,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Remains of the last Nawab's vast palace complex, with Lal Baradari and white baradari.",
+   "tip": "See it on the way to Aminabad.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "begumhazratmahal",
+   "name": "Begum Hazrat Mahal Park",
+   "cat": "nature",
+   "area": "Hazratganj",
+   "lat": 26.853,
+   "lng": 80.943,
+   "open": "06:00",
+   "close": "21:00",
+   "dur": 30,
+   "best": "evening",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Park named after the queen who led Awadh in 1857, with a memorial.",
+   "tip": "Hosts the Lucknow Mahotsav in winter.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "chattarmanzil",
+   "name": "Chattar Manzil",
+   "cat": "heritage",
+   "area": "Gomti bank",
+   "lat": 26.863,
+   "lng": 80.941,
+   "open": "00:00",
+   "close": "23:59",
+   "dur": 30,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Umbrella-domed palace of the Nawabs on the river bank.",
+   "tip": "Seen from outside; it is being restored.",
+   "fee": 0,
+   "gem": 1
+  },
+  {
+   "id": "indiragandhiplan",
+   "name": "Indira Gandhi Planetarium",
+   "cat": "experiences",
+   "area": "Suraj Kund Park",
+   "lat": 26.865,
+   "lng": 80.915,
+   "open": "11:00",
+   "close": "18:00",
+   "dur": 60,
+   "best": "afternoon",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Saturn-shaped planetarium with sky shows.",
+   "tip": "Check show times at the counter.",
+   "fee": 60,
+   "gem": 1
+  },
+  {
+   "id": "husainabadpictur",
+   "name": "Husainabad Picture Gallery",
+   "cat": "art",
+   "area": "Husainabad",
+   "lat": 26.871,
+   "lng": 80.905,
+   "open": "08:00",
+   "close": "18:00",
+   "dur": 45,
+   "best": "morning",
+   "price": 1,
+   "fit": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "business"
+   ],
+   "desc": "Portraits of the Nawabs of Awadh in a 19th-century baradari.",
+   "tip": "Entry is on the combined Imambara ticket.",
+   "fee": 0,
+   "gem": 1
   }
  ]
 }
